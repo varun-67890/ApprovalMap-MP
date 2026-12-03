@@ -6,7 +6,6 @@ from dotenv import load_dotenv
 from openai import OpenAI
 
 
-# Load environment variables from backend/.env
 ENV_PATH = Path(__file__).resolve().parents[1] / ".env"
 load_dotenv(dotenv_path=ENV_PATH)
 
@@ -14,6 +13,7 @@ api_key = os.getenv("OPENROUTER_API_KEY")
 
 if not api_key:
     raise ValueError("OPENROUTER_API_KEY is missing from backend/.env")
+
 
 client = OpenAI(
     api_key=api_key,
@@ -51,6 +51,8 @@ USER QUESTION:
 {question}
 """
 
+    print("Sending request to OpenRouter...")
+
     response = client.chat.completions.create(
         model=MODEL,
         messages=[
@@ -61,17 +63,40 @@ USER QUESTION:
         ],
         temperature=0.2,
         max_tokens=700,
-        stream=True,
+        stream=False,
     )
 
-    for chunk in response:
-        if not chunk.choices:
-            continue
+    if not response.choices:
+        raise RuntimeError("OpenRouter returned no choices.")
 
-        text = chunk.choices[0].delta.content
+    choice = response.choices[0]
+    message = choice.message
+    answer = message.content
 
-        if text:
-            yield text
+    print("OpenRouter model:", response.model)
+    print("Finish reason:", choice.finish_reason)
+
+    if not answer:
+        print("OpenRouter refusal:", message.refusal)
+        raise RuntimeError(
+            f"OpenRouter returned an empty answer. "
+            f"Model: {response.model}, "
+            f"Finish reason: {choice.finish_reason}"
+        )
+
+    if isinstance(answer, list):
+        answer = "".join(
+            part.text
+            for part in answer
+            if getattr(part, "text", None)
+        )
+
+    answer = answer.strip()
+
+    if not answer:
+        raise RuntimeError("OpenRouter returned no readable text.")
+
+    yield answer
 
 
 def generate_answer(question, context):

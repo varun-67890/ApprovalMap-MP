@@ -1,5 +1,6 @@
 ﻿
 import json
+import traceback
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -50,18 +51,37 @@ def chat(request: ChatRequest):
 
     def generate():
         try:
+            print("Received question:", question, flush=True)
+
+            print("Retrieving knowledge base context...", flush=True)
             context, sources = retrieve_context(question)
 
-            for text in generate_answer_stream(question, context):
-                yield f"data: {json.dumps({'type': 'chunk', 'text': text})}\n\n"
+            print("Retrieved sources:", len(sources), flush=True)
+            print("Generating AI response...", flush=True)
 
-            yield f"data: {json.dumps({'type': 'sources', 'sources': sources})}\n\n"
+            for text in generate_answer_stream(question, context):
+                yield (
+                    f"data: {json.dumps({'type': 'chunk', 'text': text})}\n\n"
+                )
+
+            yield (
+                f"data: {json.dumps({'type': 'sources', 'sources': sources})}\n\n"
+            )
 
             yield "data: [DONE]\n\n"
 
         except Exception as error:
-            print("Chat streaming error:", error)
-            yield f"data: {json.dumps({'type': 'error', 'message': 'Unable to generate an answer. Please try again.'})}\n\n"
+            print(
+                "CHAT STREAMING ERROR:",
+                repr(error),
+                flush=True
+            )
+
+            traceback.print_exc()
+
+            yield (
+                f"data: {json.dumps({'type': 'error', 'message': str(error)})}\n\n"
+            )
 
     return StreamingResponse(
         generate(),
