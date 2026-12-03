@@ -3,31 +3,28 @@ import os
 from pathlib import Path
 
 from dotenv import load_dotenv
-from openai import OpenAI
+from google import genai
+from google.genai import types
 
 
+# Load Gemini API key
 ENV_PATH = Path(__file__).resolve().parents[1] / ".env"
 load_dotenv(dotenv_path=ENV_PATH)
 
-api_key = os.getenv("OPENROUTER_API_KEY")
+api_key = os.getenv("GEMINI_API_KEY")
 
 if not api_key:
-    raise ValueError("OPENROUTER_API_KEY is missing from backend/.env")
+    raise ValueError("GEMINI_API_KEY is missing from backend/.env")
 
 
-client = OpenAI(
-    api_key=api_key,
-    base_url="https://openrouter.ai/api/v1",
-    default_headers={
-        "HTTP-Referer": "https://approval-map-mp.vercel.app",
-        "X-OpenRouter-Title": "ApprovalMap MP",
-    },
-)
+# Initialize Gemini client
+client = genai.Client(api_key=api_key)
 
-MODEL = "openrouter/free"
+MODEL = "gemini-3.5-flash-lite"
 
 
 def generate_answer_stream(question, context):
+
     prompt = f"""
 You are ApprovalMap AI, an assistant for entrepreneurs in Madhya Pradesh.
 
@@ -43,6 +40,7 @@ Rules:
 4. Explain answers in simple, beginner-friendly language.
 5. Mention relevant source document names and page numbers when available.
 6. Remind users to verify important requirements with official authorities.
+7. Give a direct answer before providing detailed explanations.
 
 KNOWLEDGE BASE CONTEXT:
 {context}
@@ -51,52 +49,26 @@ USER QUESTION:
 {question}
 """
 
-    print("Sending request to OpenRouter...")
+    print("Sending request to Gemini:", MODEL, flush=True)
 
-    response = client.chat.completions.create(
+    response = client.models.generate_content_stream(
         model=MODEL,
-        messages=[
-            {
-                "role": "user",
-                "content": prompt,
-            }
-        ],
-        temperature=0.2,
-        max_tokens=700,
-        stream=False,
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            temperature=0.2,
+            max_output_tokens=1500,
+        ),
     )
 
-    if not response.choices:
-        raise RuntimeError("OpenRouter returned no choices.")
+    received_text = False
 
-    choice = response.choices[0]
-    message = choice.message
-    answer = message.content
+    for chunk in response:
+        if chunk.text:
+            received_text = True
+            yield chunk.text
 
-    print("OpenRouter model:", response.model)
-    print("Finish reason:", choice.finish_reason)
-
-    if not answer:
-        print("OpenRouter refusal:", message.refusal)
-        raise RuntimeError(
-            f"OpenRouter returned an empty answer. "
-            f"Model: {response.model}, "
-            f"Finish reason: {choice.finish_reason}"
-        )
-
-    if isinstance(answer, list):
-        answer = "".join(
-            part.text
-            for part in answer
-            if getattr(part, "text", None)
-        )
-
-    answer = answer.strip()
-
-    if not answer:
-        raise RuntimeError("OpenRouter returned no readable text.")
-
-    yield answer
+    if not received_text:
+        raise RuntimeError("Gemini returned an empty response.")
 
 
 def generate_answer(question, context):

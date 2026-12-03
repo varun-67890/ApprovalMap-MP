@@ -60,28 +60,17 @@ def chat(request: ChatRequest):
             print("Generating AI response...", flush=True)
 
             for text in generate_answer_stream(question, context):
-                yield (
-                    f"data: {json.dumps({'type': 'chunk', 'text': text})}\n\n"
-                )
+                yield f"data: {json.dumps({'type': 'chunk', 'text': text})}\n\n"
 
-            yield (
-                f"data: {json.dumps({'type': 'sources', 'sources': sources})}\n\n"
-            )
+            yield f"data: {json.dumps({'type': 'sources', 'sources': sources})}\n\n"
 
             yield "data: [DONE]\n\n"
 
         except Exception as error:
-            print(
-                "CHAT STREAMING ERROR:",
-                repr(error),
-                flush=True
-            )
-
+            print("CHAT STREAMING ERROR:", repr(error), flush=True)
             traceback.print_exc()
 
-            yield (
-                f"data: {json.dumps({'type': 'error', 'message': str(error)})}\n\n"
-            )
+            yield f"data: {json.dumps({'type': 'error', 'message': str(error)})}\n\n"
 
     return StreamingResponse(
         generate(),
