@@ -3,6 +3,15 @@ import { useState } from "react";
 
 const API_URL = `${import.meta.env.VITE_API_URL}/chat`;
 
+const suggestedQuestions = [
+  "What registrations are needed to start a food business in Madhya Pradesh?",
+  "How can I get an FSSAI licence for my restaurant?",
+  "What permissions are required for a street food cart?",
+  "What approvals are needed to start a manufacturing business?",
+  "What government schemes are available for MSMEs in Madhya Pradesh?",
+  "What documents are required to register a small business?",
+];
+
 function Chat({ onBack }) {
   const [question, setQuestion] = useState("");
   const [messages, setMessages] = useState([]);
@@ -140,23 +149,30 @@ function Chat({ onBack }) {
               <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl border border-blue-400/30 bg-blue-500/10 text-2xl text-blue-300">
                 ?
               </div>
+
               <h2 className="text-xl font-medium">
                 How can I help your business?
               </h2>
+
               <p className="mt-3 max-w-md text-sm leading-7 text-gray-400">
-                Ask a question in your own words. I'll search the available
-                ApprovalMap knowledge base and provide an answer with sources.
+                Ask a question in your own words or choose one of the suggested
+                questions below to get started.
               </p>
-              <button
-                onClick={() =>
-                  setQuestion(
-                    "What registrations and approvals may be needed to start a manufacturing business in Madhya Pradesh?"
-                  )
-                }
-                className="mt-7 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-left text-sm text-gray-300 transition hover:border-blue-400/40"
-              >
-                What approvals may be needed for a manufacturing business?
-              </button>
+
+              <div className="mt-7 grid w-full max-w-2xl gap-3 sm:grid-cols-2">
+                {suggestedQuestions.map((prompt, index) => (
+                  <button
+                    key={index}
+                    onClick={() => setQuestion(prompt)}
+                    className="rounded-xl border border-white/10 bg-white/[0.03] p-4 text-left text-sm text-gray-300 transition hover:border-blue-400/50 hover:bg-blue-500/5"
+                  >
+                    <span className="mb-2 block text-xs text-blue-300">
+                      Suggested question {index + 1}
+                    </span>
+                    {prompt}
+                  </button>
+                ))}
+              </div>
             </div>
           )}
 
