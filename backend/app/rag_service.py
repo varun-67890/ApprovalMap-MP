@@ -22,17 +22,45 @@ def tokenize(text):
 
 
 @lru_cache(maxsize=1)
-def get_documents():
-    print("Loading PDF documents...")
-    return load_documents()
+def get_indexed_documents():
+    print("Loading and indexing PDF documents...")
+
+    documents = load_documents()
+    indexed_documents = []
+    document_frequency = Counter()
+
+    for document in documents:
+        content = document.get("text", "")
+        words = tokenize(content)
+
+        if not words:
+            continue
+
+        word_counts = Counter(words)
+
+        indexed_documents.append({
+            "document": document,
+            "word_counts": word_counts,
+            "length": len(words)
+        })
+
+        document_frequency.update(set(words))
+
+    total_documents = len(indexed_documents)
+
+    print(f"Indexed {total_documents} PDF pages.")
+
+    return indexed_documents, document_frequency, total_documents
 
 
-def retrieve_context(question, top_k=5):
-    print("Searching documents using keywords...")
+def retrieve_context(question, top_k=3):
+    print("Searching indexed documents...")
 
-    documents = get_documents()
+    indexed_documents, document_frequency, total_documents = (
+        get_indexed_documents()
+    )
 
-    if not documents:
+    if not indexed_documents:
         return "", []
 
     query_words = set(tokenize(question))
@@ -42,30 +70,35 @@ def retrieve_context(question, top_k=5):
 
     scored_documents = []
 
-    for document in documents:
-        content = document.get("text", "")
-        document_words = tokenize(content)
+    for item in indexed_documents:
+        word_counts = item["word_counts"]
+        length = item["length"]
 
-        if not document_words:
-            continue
+        score = 0
 
-        word_counts = Counter(document_words)
+        for word in query_words:
+            frequency = word_counts.get(word, 0)
 
-        score = sum(
-            (1 + math.log(1 + len(documents) / (1 + sum(
-                1 for other in documents
-                if word in set(tokenize(other.get("text", "")))
-            )))) * word_counts[word]
-            for word in query_words
-            if word in word_counts
-        )
+            if frequency:
+                df = document_frequency[word]
 
-        score = score / math.sqrt(len(document_words))
+                idf = math.log(
+                    1 + total_documents / (1 + df)
+                )
+
+                score += (1 + math.log(frequency)) * idf
+
+        score /= math.sqrt(length)
 
         if score > 0:
-            scored_documents.append((score, document))
+            scored_documents.append(
+                (score, item["document"])
+            )
 
-    scored_documents.sort(key=lambda item: item[0], reverse=True)
+    scored_documents.sort(
+        key=lambda item: item[0],
+        reverse=True
+    )
 
     selected = scored_documents[:top_k]
 
@@ -78,7 +111,7 @@ def retrieve_context(question, top_k=5):
     for score, document in selected:
         source = document.get("source", "Unknown source")
         page = document.get("page", "Unknown page")
-        content = document.get("text", "")[:4500]
+        content = document.get("text", "")[:3000]
 
         context_parts.append(
             f"Source: {source}\n"
