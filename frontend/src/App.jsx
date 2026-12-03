@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { requirementsBySector } from "./data/requirements";
 import RequirementDetails from "./RequirementDetails";
+import Chat from "./Chat";
 
 const ArrowUpRight = () => (
   <svg
@@ -440,7 +441,8 @@ function App() {
               </a>
             </div>
 
-            <button
+            <button onClick={() => setPage("chat")} className="mr-3 rounded-full border border-blue-400/40 px-5 py-2.5 text-sm text-blue-300 transition hover:bg-blue-500/10">AI Assistant</button>
+<button
               onClick={() => openProfile()}
               className="flex items-center gap-2 rounded-full border border-white/25 px-5 py-2.5 text-sm transition hover:bg-white hover:text-black"
             >
@@ -449,7 +451,7 @@ function App() {
           </>
         ) : (
           <span className="text-xs tracking-widest text-gray-400">
-            BUSINESS REQUIREMENTS
+            {page === "chat" ? "AI ASSISTANT" : "BUSINESS REQUIREMENTS"}
           </span>
         )}
       </nav>
@@ -493,7 +495,8 @@ function App() {
                 </p>
 
                 <div className="mt-10 flex flex-wrap gap-4">
-                  <button
+                  <button onClick={() => setPage("chat")} className="mr-3 rounded-full border border-blue-400/40 px-5 py-2.5 text-sm text-blue-300 transition hover:bg-blue-500/10">AI Assistant</button>
+<button
                     onClick={() => openProfile()}
                     className="flex items-center gap-3 rounded-full bg-blue-500 px-7 py-4 text-sm font-medium transition hover:bg-blue-400"
                   >
@@ -1201,6 +1204,9 @@ function App() {
             onBack={() => setSelectedRequirement(null)}
           />
         </section>
+      )}
+      {page === "chat" && (
+        <Chat onBack={() => goBack("home")} />
       )}
     </main>
   );

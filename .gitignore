@@ -21,3 +21,9 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Ignore old root-level RAG experiment
+/rag/
+
+# Ignore unrelated file in the documents folder
+/backend/rag/documents/noir-parfum.tsx
