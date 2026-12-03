@@ -1,10 +1,13 @@
 ﻿
+import json
+
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
 
 from backend.app.rag_service import retrieve_context
-from backend.app.gemini_client import generate_answer
+from backend.app.gemini_client import generate_answer_stream
 
 
 app = FastAPI(
@@ -13,8 +16,6 @@ app = FastAPI(
     version="1.0.0"
 )
 
-
-# Allow frontend connections
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
@@ -34,14 +35,11 @@ class ChatRequest(BaseModel):
 
 @app.get("/")
 def home():
-    return {
-        "message": "ApprovalMap MP API is running!"
-    }
+    return {"message": "ApprovalMap MP API is running!"}
 
 
 @app.post("/chat")
 def chat(request: ChatRequest):
-
     question = request.question.strip()
 
     if not question:
@@ -50,24 +48,26 @@ def chat(request: ChatRequest):
             detail="Question cannot be empty."
         )
 
-    try:
-        # Step 1: Retrieve relevant information
-        context, sources = retrieve_context(question)
+    def generate():
+        try:
+            context, sources = retrieve_context(question)
 
-        # Step 2: Generate Gemini answer
-        answer = generate_answer(question, context)
+            for text in generate_answer_stream(question, context):
+                yield f"data: {json.dumps({'type': 'chunk', 'text': text})}\n\n"
 
-        # Step 3: Return response
-        return {
-            "question": question,
-            "answer": answer,
-            "sources": sources
+            yield f"data: {json.dumps({'type': 'sources', 'sources': sources})}\n\n"
+
+            yield "data: [DONE]\n\n"
+
+        except Exception as error:
+            print("Chat streaming error:", error)
+            yield f"data: {json.dumps({'type': 'error', 'message': 'Unable to generate an answer. Please try again.'})}\n\n"
+
+    return StreamingResponse(
+        generate(),
+        media_type="text/event-stream",
+        headers={
+            "Cache-Control": "no-cache",
+            "X-Accel-Buffering": "no",
         }
-
-    except Exception as error:
-        print("Chat error:", error)
-
-        raise HTTPException(
-            status_code=500,
-            detail="Unable to generate an answer. Please try again."
-        )
+    )

@@ -5,7 +5,6 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
-# Load API key
 ENV_PATH = Path(__file__).resolve().parents[1] / ".env"
 load_dotenv(dotenv_path=ENV_PATH)
 
@@ -17,30 +16,27 @@ if not api_key:
 client = genai.Client(api_key=api_key)
 
 
-def generate_answer(question, context):
-
+def generate_answer_stream(question, context):
     prompt = f"""
 You are ApprovalMap MP, an AI assistant for business compliance
 in Madhya Pradesh, India.
 
-Instructions:
-- Give direct, concise and useful answers.
+Rules:
 - Prioritize the provided context.
-- Never invent laws, fees, deadlines or requirements.
-- Clearly mention when information is unavailable.
+- Never invent government rules, fees or deadlines.
+- Clearly identify missing information.
 - Use simple language.
-- Include relevant authorities and official portals.
+- Mention relevant authorities and official portals.
+- Keep answers focused and useful.
 
 CONTEXT:
 {context}
 
 QUESTION:
 {question}
-
-Keep the answer focused. Use headings and bullet points where useful.
 """
 
-    response = client.models.generate_content(
+    stream = client.models.generate_content_stream(
         model="gemini-3.5-flash-lite",
         contents=prompt,
         config=types.GenerateContentConfig(
@@ -49,4 +45,6 @@ Keep the answer focused. Use headings and bullet points where useful.
         )
     )
 
-    return response.text or "Sorry, I couldn't generate an answer. Please try again."
+    for chunk in stream:
+        if chunk.text:
+            yield chunk.text

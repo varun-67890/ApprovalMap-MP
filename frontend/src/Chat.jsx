@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 
 const API_URL = `${import.meta.env.VITE_API_URL}/chat`;
@@ -16,9 +17,21 @@ function Chat({ onBack }) {
     setMessages((previous) => [
       ...previous,
       { role: "user", content: currentQuestion },
+      { role: "assistant", content: "", sources: [] },
     ]);
+
     setQuestion("");
     setLoading(true);
+
+    const updateAssistant = (update) => {
+      setMessages((previous) =>
+        previous.map((message, index) =>
+          index === previous.length - 1
+            ? { ...message, ...update }
+            : message
+        )
+      );
+    };
 
     try {
       const response = await fetch(API_URL, {
@@ -29,29 +42,68 @@ function Chat({ onBack }) {
         body: JSON.stringify({ question: currentQuestion }),
       });
 
-      const data = await response.json();
-
       if (!response.ok) {
-        throw new Error(data.detail || "Unable to get a response.");
+        const errorData = await response.json();
+        throw new Error(errorData.detail || "Unable to get a response.");
       }
 
-      setMessages((previous) => [
-        ...previous,
-        {
-          role: "assistant",
-          content: data.answer,
-          sources: data.sources || [],
-        },
-      ]);
+      if (!response.body) {
+        throw new Error("Streaming is not supported by this connection.");
+      }
+
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder();
+      let buffer = "";
+
+      while (true) {
+        const { value, done } = await reader.read();
+
+        if (done) break;
+
+        buffer += decoder.decode(value, { stream: true });
+
+        const events = buffer.split("\n\n");
+        buffer = events.pop() || "";
+
+        for (const event of events) {
+          const line = event
+            .split("\n")
+            .find((item) => item.startsWith("data: "));
+
+          if (!line) continue;
+
+          const payload = line.slice(6);
+
+          if (payload === "[DONE]") continue;
+
+          const data = JSON.parse(payload);
+
+          if (data.type === "chunk") {
+            setMessages((previous) =>
+              previous.map((message, index) =>
+                index === previous.length - 1
+                  ? {
+                      ...message,
+                      content: message.content + data.text,
+                    }
+                  : message
+              )
+            );
+          }
+
+          if (data.type === "sources") {
+            updateAssistant({ sources: data.sources || [] });
+          }
+
+          if (data.type === "error") {
+            throw new Error(data.message);
+          }
+        }
+      }
     } catch (error) {
-      setMessages((previous) => [
-        ...previous,
-        {
-          role: "assistant",
-          content: `Sorry, something went wrong: ${error.message}. Make sure the ApprovalMap backend is running.`,
-          sources: [],
-        },
-      ]);
+      updateAssistant({
+        content: `Sorry, something went wrong: ${error.message}`,
+      });
     } finally {
       setLoading(false);
     }
@@ -127,7 +179,15 @@ function Chat({ onBack }) {
                 </p>
 
                 <p className="whitespace-pre-wrap text-sm leading-7">
-                  {message.content}
+                  {message.content ||
+                    (loading && index === messages.length - 1
+                      ? "Searching documents..."
+                      : "")}
+                  {loading &&
+                    index === messages.length - 1 &&
+                    message.content && (
+                      <span className="ml-1 animate-pulse">▍</span>
+                    )}
                 </p>
 
                 {message.sources?.length > 0 && (
@@ -154,12 +214,6 @@ function Chat({ onBack }) {
               </div>
             </div>
           ))}
-
-          {loading && (
-            <div className="text-sm text-blue-300">
-              ApprovalMap AI is searching and preparing an answer...
-            </div>
-          )}
         </div>
 
         <form
