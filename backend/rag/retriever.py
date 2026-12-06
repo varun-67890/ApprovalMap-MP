@@ -1,19 +1,22 @@
 
-"""Persistent LangChain-Chroma storage and semantic retrieval.
+"""Persistent LangChain-Qdrant storage and semantic retrieval.
 
-Uses stable document IDs, batch-level recovery, and existing-ID checks
-to safely resume interrupted Gemini embedding jobs.
+Uses stable UUID document IDs, batch-level recovery, and existing-ID
+checks to safely resume interrupted Gemini embedding jobs.
 """
 
 import hashlib
 import os
 import time
+import uuid
+from functools import lru_cache
 from pathlib import Path
 
 from dotenv import load_dotenv
-from langchain_chroma import Chroma
 from langchain_core.documents import Document
 from langchain_core.retrievers import BaseRetriever
+from langchain_qdrant import QdrantVectorStore
+from qdrant_client import QdrantClient, models
 
 from backend.rag.embedding_model import get_embedding_model
 
@@ -21,17 +24,15 @@ from backend.rag.embedding_model import get_embedding_model
 ENV_PATH = Path(__file__).resolve().parents[1] / ".env"
 load_dotenv(ENV_PATH)
 
-DB_PATH = Path(
-    os.getenv(
-        "RAG_VECTORSTORE_PATH",
-        str(Path(__file__).parent / "vectorstore_langchain_gemini"),
-    )
-)
+QDRANT_URL = os.getenv("QDRANT_URL")
+QDRANT_API_KEY = os.getenv("QDRANT_API_KEY")
 
 COLLECTION_NAME = os.getenv(
-    "RAG_COLLECTION_NAME",
+    "QDRANT_COLLECTION_NAME",
     "approvalmap_documents_gemini",
 )
+
+VECTOR_SIZE = 3072
 
 BATCH_SIZE = 16
 BATCH_DELAY = 10
@@ -40,19 +41,53 @@ MAX_RETRIES = 3
 DEFAULT_TOP_K = 5
 
 
-def get_vector_store() -> Chroma:
-    """Connect to the persistent Chroma collection."""
-    DB_PATH.mkdir(parents=True, exist_ok=True)
+@lru_cache(maxsize=1)
+def get_qdrant_client() -> QdrantClient:
+    """Connect to the configured Qdrant Cloud cluster."""
+    if not QDRANT_URL or not QDRANT_API_KEY:
+        raise RuntimeError(
+            "QDRANT_URL and QDRANT_API_KEY must be configured "
+            "in backend/.env or the deployment environment."
+        )
 
-    return Chroma(
+    return QdrantClient(
+        url=QDRANT_URL,
+        api_key=QDRANT_API_KEY,
+        timeout=60,
+    )
+
+
+def _ensure_collection(client: QdrantClient) -> None:
+    """Create the collection if it does not already exist."""
+    if client.collection_exists(COLLECTION_NAME):
+        return
+
+    client.create_collection(
         collection_name=COLLECTION_NAME,
-        embedding_function=get_embedding_model(),
-        persist_directory=str(DB_PATH),
+        vectors_config=models.VectorParams(
+            size=VECTOR_SIZE,
+            distance=models.Distance.COSINE,
+        ),
+    )
+
+    print(f"Created Qdrant collection: {COLLECTION_NAME}")
+
+
+@lru_cache(maxsize=1)
+def get_vector_store() -> QdrantVectorStore:
+    """Connect to the persistent Qdrant collection."""
+    client = get_qdrant_client()
+    _ensure_collection(client)
+
+    return QdrantVectorStore(
+        client=client,
+        collection_name=COLLECTION_NAME,
+        embedding=get_embedding_model(),
     )
 
 
 def _document_id(document: Document) -> str:
-    """Generate a stable ID for each document chunk."""
+    """Generate a stable UUID for each document chunk."""
     metadata = document.metadata or {}
 
     stable = (
@@ -62,29 +97,55 @@ def _document_id(document: Document) -> str:
         f"{document.page_content}"
     )
 
-    return hashlib.sha256(stable.encode("utf-8")).hexdigest()
+    digest = hashlib.sha256(
+        stable.encode("utf-8")
+    ).hexdigest()
+
+    # Qdrant point IDs must be UUIDs or unsigned integers.
+    return str(uuid.UUID(hex=digest[:32]))
 
 
-def _get_existing_ids(store: Chroma) -> set[str]:
-    """Retrieve all IDs already stored in ChromaDB."""
-    result = store.get(include=["metadatas"])
-    return set(result.get("ids", []))
+def _get_existing_ids(store: QdrantVectorStore) -> set[str]:
+    """Retrieve all IDs already stored in Qdrant."""
+    client = store.client
+    existing_ids = set()
+    offset = None
+
+    while True:
+        points, next_offset = client.scroll(
+            collection_name=COLLECTION_NAME,
+            limit=1000,
+            offset=offset,
+            with_payload=False,
+            with_vectors=False,
+        )
+
+        existing_ids.update(str(point.id) for point in points)
+
+        if next_offset is None:
+            break
+
+        offset = next_offset
+
+    return existing_ids
 
 
 def _get_existing_batch_ids(
-    store: Chroma,
+    store: QdrantVectorStore,
     batch_ids: list[str],
 ) -> set[str]:
     """Check which IDs from a batch are already stored."""
     if not batch_ids:
         return set()
 
-    result = store.get(
+    points = store.client.retrieve(
+        collection_name=COLLECTION_NAME,
         ids=batch_ids,
-        include=["metadatas"],
+        with_payload=False,
+        with_vectors=False,
     )
 
-    return set(result.get("ids", []))
+    return {str(point.id) for point in points}
 
 
 def _is_daily_quota_error(error: Exception) -> bool:
@@ -116,14 +177,14 @@ def _is_rate_limit_error(error: Exception) -> bool:
 
 
 def store_documents(chunks: list[Document]) -> int:
-    """Store new chunks while preserving existing ChromaDB records."""
+    """Store new chunks while preserving existing Qdrant records."""
     if not chunks:
         print("No documents to store.")
         return 0
 
     store = get_vector_store()
 
-    print("Checking existing ChromaDB document IDs...")
+    print("Checking existing Qdrant document IDs...")
 
     existing_ids = _get_existing_ids(store)
 
@@ -158,8 +219,6 @@ def store_documents(chunks: list[Document]) -> int:
         batch_ids = new_ids[start:start + BATCH_SIZE]
 
         for attempt in range(1, MAX_RETRIES + 1):
-            # Refresh IDs before every attempt. This protects against
-            # chunks that may have been stored before an interruption.
             existing_batch_ids = _get_existing_batch_ids(
                 store,
                 batch_ids,
@@ -203,9 +262,9 @@ def store_documents(chunks: list[Document]) -> int:
                 if _is_daily_quota_error(error):
                     raise RuntimeError(
                         "Gemini daily embedding quota is exhausted. "
-                        "Ingestion has stopped. Previously stored chunks "
-                        "are preserved. Run --ingest again after the "
-                        "quota resets."
+                        "Ingestion has stopped. Previously stored Qdrant "
+                        "chunks are preserved. Run --ingest again after "
+                        "the quota resets."
                     ) from error
 
                 if not _is_rate_limit_error(error):
@@ -221,7 +280,7 @@ def store_documents(chunks: list[Document]) -> int:
                 wait_time = 60 * attempt
 
                 print(
-                    f"Temporary Gemini rate limit. "
+                    f"Temporary rate limit. "
                     f"Retry {attempt}/{MAX_RETRIES} "
                     f"after {wait_time} seconds."
                 )
@@ -233,7 +292,7 @@ def store_documents(chunks: list[Document]) -> int:
 
     print("\nINGESTION SUMMARY")
     print(f"New chunks stored in this run: {stored}")
-    print("Existing ChromaDB records were preserved.")
+    print("Existing Qdrant records were preserved.")
 
     return stored
 
@@ -255,7 +314,7 @@ def search_documents(
     query: str,
     top_k: int = DEFAULT_TOP_K,
 ) -> list[tuple[Document, float]]:
-    """Search ChromaDB and return relevant documents with scores."""
+    """Search Qdrant and return relevant documents with scores."""
     if not query or not query.strip():
         raise ValueError("Search query cannot be empty.")
 
