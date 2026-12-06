@@ -21,3 +21,5 @@ chromadb>=0.5
 pydantic>=2.0
 
 langchain-qdrant>=0.2.0
+
+qdrant-client>=1.20,<2
