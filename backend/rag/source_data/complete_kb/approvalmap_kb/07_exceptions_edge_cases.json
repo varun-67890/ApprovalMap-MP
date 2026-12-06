@@ -1,0 +1,512 @@
+{
+  "meta": {
+    "project": "ApprovalMap MP",
+    "as_of": "2026-12-06",
+    "scope": "Additional knowledge base (gap-filling). Existing FAQ database was NOT available to this run; see related_existing handling.",
+    "id_scheme": "ADD-<CAT>-NNN; related_existing.record_ids left empty for later join on topic_keys",
+    "status_values": [
+      "REQUIRED",
+      "CONDITIONAL",
+      "NEEDS_VERIFICATION",
+      "NOT_APPLICABLE",
+      "INFORMATIONAL"
+    ]
+  },
+  "count": 22,
+  "items": [
+    {
+      "id": "ADD-EXC-001",
+      "area": "pollution",
+      "title": "White category industries",
+      "rule_summary": "Exempt from Consent to Establish and Consent to Operate under Water/Air Acts; other laws still apply.",
+      "applicability_conditions": "Only if the activity is officially White; MP-specific list and any self-certification step not verified.",
+      "official_sources": [
+        {
+          "id": "S17",
+          "url": "https://eparlib.sansad.in/bitstream/123456789/2986200/1/AS288_gUTqy2.pdf"
+        },
+        {
+          "id": "S18",
+          "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/22.1.25%20OA%20215-ATR%2C%20VKT.pdf"
+        }
+      ],
+      "requirement_status": "CONDITIONAL",
+      "related_faq_ids": [
+        "ADD-RUR-005",
+        "ADD-MIS-007"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-002",
+      "area": "pollution",
+      "title": "Jaggery (gur) units",
+      "rule_summary": "MPPCB told the NGT that jaggery units are White category, but units operating boilers have taken Consent to Establish/Operate.",
+      "applicability_conditions": "Whether your unit uses a boiler decides which statement fits you; confirm in writing with MPPCB.",
+      "official_sources": [
+        {
+          "id": "S18",
+          "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/22.1.25%20OA%20215-ATR%2C%20VKT.pdf"
+        }
+      ],
+      "requirement_status": "CONDITIONAL",
+      "related_faq_ids": [
+        "ADD-UNR-005"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-003",
+      "area": "state_policy",
+      "title": "MP 2023 simplification Act exemption",
+      "rule_summary": "Eligible units in notified industrial areas may commence with an Acknowledgement Certificate and be exempt from listed approvals for a limited period.",
+      "applicability_conditions": "Notified industrial areas only; time-bound; inspections continue; eligibility of existing units unverified.",
+      "official_sources": [
+        {
+          "id": "S07",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/EODB-Brochure-text.pdf"
+        },
+        {
+          "id": "S08",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/List-of-approvals-under-Act.pdf"
+        },
+        {
+          "id": "S22",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2025/01/Best-Practice-02_Exemption-to-Industries-from-taking-approvals-for-a-period-of-3-years.pdf"
+        }
+      ],
+      "requirement_status": "CONDITIONAL",
+      "related_faq_ids": [
+        "ADD-UNR-006",
+        "ADD-MIS-009"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-004",
+      "area": "fssai",
+      "title": "Central licence irrespective of turnover for certain activities",
+      "rule_summary": "Some activity types need a Central licence even below the Rs 50 crore limit.",
+      "applicability_conditions": "Check each activity row in the FoSCoS eligibility matrix.",
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "requirement_status": "CONDITIONAL",
+      "related_faq_ids": [
+        "ADD-RUR-001"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-005",
+      "area": "fssai",
+      "title": "Turnover exactly at a boundary",
+      "rule_summary": "Registration is 'up to' Rs 1.5 crore and State licence is 'above' Rs 1.5 crore up to Rs 50 crore.",
+      "applicability_conditions": "Exactly Rs 1.5 crore = registration by the wording; confirm how the portal counts turnover.",
+      "official_sources": [
+        {
+          "id": "S01",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf"
+        },
+        {
+          "id": "S02",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf"
+        }
+      ],
+      "requirement_status": "CONDITIONAL",
+      "related_faq_ids": [
+        "ADD-MUL-005"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-006",
+      "area": "fssai",
+      "title": "100% export oriented units",
+      "rule_summary": "The eligibility matrix has a separate row for 100% export oriented units.",
+      "applicability_conditions": "Read the row for your product kind before applying.",
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "requirement_status": "CONDITIONAL",
+      "related_faq_ids": [
+        "ADD-MUL-003"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-007",
+      "area": "fssai",
+      "title": "Petty milk vendors",
+      "rule_summary": "The matrix notes registration for petty milkmen and milk vendors with licence for the rest by eligibility.",
+      "applicability_conditions": "Applies to the dairy kind of business.",
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "requirement_status": "CONDITIONAL",
+      "related_faq_ids": [],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-008",
+      "area": "labour",
+      "title": "Factory worker thresholds",
+      "rule_summary": "OSH Code materials give 20 workers with power or 40 without; the MP Amendment Act is reported to match. Conflicting instruments exist.",
+      "applicability_conditions": "Confirm with MP Labour Dept / IH&S office.",
+      "official_sources": [
+        {
+          "id": "S11",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf"
+        },
+        {
+          "id": "S13",
+          "url": "https://www.mondaq.com/india/employment-litigation-tribunals/1734428/elb-e-bulletin-december-2025-%7c-volume-vii-%7c-issue-xii"
+        },
+        {
+          "id": "S15",
+          "url": "https://labour.mponline.gov.in/Portal/Services/Shram/DMS/Citizen/Display_Documents.aspx?Sid=18"
+        }
+      ],
+      "requirement_status": "NEEDS_VERIFICATION",
+      "related_faq_ids": [
+        "ADD-CNF-002"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-009",
+      "area": "labour",
+      "title": "Contract labour threshold",
+      "rule_summary": "The contract labour provisions now apply from 50 contract workers (earlier 20).",
+      "applicability_conditions": "Applies to establishments engaging contract labour.",
+      "official_sources": [
+        {
+          "id": "S11",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf"
+        },
+        {
+          "id": "S13",
+          "url": "https://www.mondaq.com/india/employment-litigation-tribunals/1734428/elb-e-bulletin-december-2025-%7c-volume-vii-%7c-issue-xii"
+        }
+      ],
+      "requirement_status": "CONDITIONAL",
+      "related_faq_ids": [
+        "ADD-PRO-007"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-010",
+      "area": "labour",
+      "title": "S&E registration with no employees",
+      "rule_summary": "A third-party fee guide says MP sets no employee threshold; not confirmed on an official page.",
+      "applicability_conditions": "Verify on the Shram Seva portal.",
+      "official_sources": [
+        {
+          "id": "S24",
+          "url": "https://labour.mponline.gov.in/"
+        }
+      ],
+      "requirement_status": "NEEDS_VERIFICATION",
+      "related_faq_ids": [
+        "ADD-UNR-004"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-011",
+      "area": "labour",
+      "title": "Auto-generated S&E registrations on false documents",
+      "rule_summary": "The Labour Commissioner circular of 9 April 2026 provides for cancellation.",
+      "applicability_conditions": "Applies to registrations granted on incorrect documents.",
+      "official_sources": [
+        {
+          "id": "S19",
+          "url": "https://labour.mponline.gov.in/Portal/Services/Shram/DMS/Citizen/Display_Documents.aspx?Sid=4"
+        }
+      ],
+      "requirement_status": "CONDITIONAL",
+      "related_faq_ids": [
+        "ADD-UNR-004"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-012",
+      "area": "fssai",
+      "title": "Legal challenge to the new FSSAI limits",
+      "rule_summary": "A state government has challenged the revised limits in court (Nov 2026 report).",
+      "applicability_conditions": "Outcome not checked; verify before relying.",
+      "official_sources": [
+        {
+          "id": "S05",
+          "url": "https://www.business-standard.com/industry/news/maharashtra-government-bombay-hc-fssai-food-safety-regulations-india-rules-126110300975_1.html"
+        }
+      ],
+      "requirement_status": "NEEDS_VERIFICATION",
+      "related_faq_ids": [
+        "ADD-CNF-001"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-013",
+      "area": "fssai",
+      "title": "Existing State licence holders under the old limits",
+      "rule_summary": "Treatment on transition not verified.",
+      "applicability_conditions": "Check FoSCoS dashboard and FSSAI advisories.",
+      "official_sources": [
+        {
+          "id": "S02",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf"
+        }
+      ],
+      "requirement_status": "NEEDS_VERIFICATION",
+      "related_faq_ids": [
+        "ADD-UNR-003"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-014",
+      "area": "state_policy",
+      "title": "Low-risk self-declaration under 2026 EoDB Rules",
+      "rule_summary": "The 2026 Rules are reported to allow self-declaration for low-risk enterprises.",
+      "applicability_conditions": "Primary text not read; scope and conditions unknown.",
+      "official_sources": [
+        {
+          "id": "S10",
+          "url": "https://teamleaseregtech.com/updates/article/60599/madhya-pradesh-ease-of-doing-business-rules-2026"
+        }
+      ],
+      "requirement_status": "NEEDS_VERIFICATION",
+      "related_faq_ids": [
+        "ADD-CNF-003"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-015",
+      "area": "land",
+      "title": "Plot allotted by MPIDC/industrial area vs private land",
+      "rule_summary": "Permissions can differ for industrial-area plots versus private/agricultural land.",
+      "applicability_conditions": "Check the allotment letter and authority.",
+      "official_sources": [
+        {
+          "id": "S08",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/List-of-approvals-under-Act.pdf"
+        }
+      ],
+      "requirement_status": "CONDITIONAL",
+      "related_faq_ids": [
+        "ADD-RUR-003",
+        "ADD-RUR-004"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-016",
+      "area": "land",
+      "title": "Home-based or residential premises",
+      "rule_summary": "Zoning may restrict industrial activity.",
+      "applicability_conditions": "Not verified for MP.",
+      "official_sources": [],
+      "requirement_status": "NEEDS_VERIFICATION",
+      "related_faq_ids": [
+        "ADD-UNR-007"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-017",
+      "area": "scope",
+      "title": "Cooperatives, SHGs, FPOs",
+      "rule_summary": "Special exemptions or schemes may exist; none were verified here.",
+      "applicability_conditions": "Ask DTIC / relevant department.",
+      "official_sources": [],
+      "requirement_status": "NEEDS_VERIFICATION",
+      "related_faq_ids": [],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-018",
+      "area": "scope",
+      "title": "Startups",
+      "rule_summary": "MP has a StartUp MP policy portal; benefits and recognition rules were not verified.",
+      "applicability_conditions": "Check the portal.",
+      "official_sources": [
+        {
+          "id": "P07",
+          "url": "https://startup.mp.gov.in/"
+        }
+      ],
+      "requirement_status": "NEEDS_VERIFICATION",
+      "related_faq_ids": [
+        "ADD-PRO-006"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-019",
+      "area": "scope",
+      "title": "Special zones (SEZ, EOU, eco-sensitive, forest-adjacent)",
+      "rule_summary": "Different regimes can apply; not researched.",
+      "applicability_conditions": "Ask the zone authority.",
+      "official_sources": [],
+      "requirement_status": "NEEDS_VERIFICATION",
+      "related_faq_ids": [],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-020",
+      "area": "scope",
+      "title": "Seasonal and mobile operations",
+      "rule_summary": "Compliance for seasonal units, mobile stalls and transporters was not verified beyond FSSAI categories.",
+      "applicability_conditions": "See FoSCoS eligibility matrix for transporter and vendor rows.",
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "requirement_status": "NEEDS_VERIFICATION",
+      "related_faq_ids": [
+        "ADD-CHG-006"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-021",
+      "area": "naming",
+      "title": "MPCB vs MPPCB",
+      "rule_summary": "mpcb.gov.in is Maharashtra's board, not Madhya Pradesh's.",
+      "applicability_conditions": "Never use Maharashtra material for MP.",
+      "official_sources": [
+        {
+          "id": "P06",
+          "url": "https://mppcb.mp.gov.in/"
+        }
+      ],
+      "requirement_status": "INFORMATIONAL",
+      "related_faq_ids": [
+        "ADD-CNF-004"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "ADD-EXC-022",
+      "area": "sources",
+      "title": "Older sector guides (2021 INVEST DBG guides)",
+      "rule_summary": "Pre-2023 procedures and timelines may be outdated.",
+      "applicability_conditions": "Use current portal.",
+      "official_sources": [
+        {
+          "id": "S21",
+          "url": "https://invest.mp.gov.in/old_portal/wp-content/uploads/2021/06/Service.pdf"
+        }
+      ],
+      "requirement_status": "NEEDS_VERIFICATION",
+      "related_faq_ids": [
+        "ADD-CNF-003"
+      ],
+      "related_existing": {
+        "topic_keys": [],
+        "record_ids": []
+      },
+      "last_verified": "2026-12-06"
+    }
+  ]
+}

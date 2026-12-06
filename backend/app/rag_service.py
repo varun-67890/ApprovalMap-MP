@@ -1,127 +1,65 @@
-﻿
-import re
-import math
+
+"""Retrieve and format grounded knowledge for ApprovalMap AI."""
+
 from functools import lru_cache
-from collections import Counter
 
-from backend.rag.document_loader import load_documents
-
-
-STOP_WORDS = {
-    "the", "is", "are", "was", "were", "what", "which", "how",
-    "when", "where", "why", "who", "can", "could", "should",
-    "would", "for", "and", "or", "of", "in", "on", "to", "a",
-    "an", "do", "does", "with", "my", "i", "me", "it", "this",
-    "that", "about", "from", "by", "be", "have", "has"
-}
+from backend.rag.retriever import get_retriever
 
 
-def tokenize(text):
-    words = re.findall(r"[a-zA-Z0-9]{2,}", text.lower())
-    return [word for word in words if word not in STOP_WORDS]
+DEFAULT_TOP_K = 5
 
 
 @lru_cache(maxsize=1)
-def get_indexed_documents():
-    print("Loading and indexing PDF documents...")
-
-    documents = load_documents()
-    indexed_documents = []
-    document_frequency = Counter()
-
-    for document in documents:
-        content = document.get("text", "")
-        words = tokenize(content)
-
-        if not words:
-            continue
-
-        word_counts = Counter(words)
-
-        indexed_documents.append({
-            "document": document,
-            "word_counts": word_counts,
-            "length": len(words)
-        })
-
-        document_frequency.update(set(words))
-
-    total_documents = len(indexed_documents)
-
-    print(f"Indexed {total_documents} PDF pages.")
-
-    return indexed_documents, document_frequency, total_documents
+def _get_cached_retriever():
+    """Cache the default LangChain retriever."""
+    return get_retriever(top_k=DEFAULT_TOP_K)
 
 
-def retrieve_context(question, top_k=3):
-    print("Searching indexed documents...")
+def retrieve_context(
+    question: str,
+    top_k: int = DEFAULT_TOP_K,
+) -> tuple[str, list[dict]]:
+    """Return relevant knowledge-base context and unique source references."""
 
-    indexed_documents, document_frequency, total_documents = (
-        get_indexed_documents()
+    question = question.strip()
+
+    if not question:
+        return "", []
+
+    if top_k < 1:
+        raise ValueError("top_k must be at least 1.")
+
+    retriever = (
+        _get_cached_retriever()
+        if top_k == DEFAULT_TOP_K
+        else get_retriever(top_k=top_k)
     )
 
-    if not indexed_documents:
-        return "", []
-
-    query_words = set(tokenize(question))
-
-    if not query_words:
-        return "", []
-
-    scored_documents = []
-
-    for item in indexed_documents:
-        word_counts = item["word_counts"]
-        length = item["length"]
-
-        score = 0
-
-        for word in query_words:
-            frequency = word_counts.get(word, 0)
-
-            if frequency:
-                df = document_frequency[word]
-
-                idf = math.log(
-                    1 + total_documents / (1 + df)
-                )
-
-                score += (1 + math.log(frequency)) * idf
-
-        score /= math.sqrt(length)
-
-        if score > 0:
-            scored_documents.append(
-                (score, item["document"])
-            )
-
-    scored_documents.sort(
-        key=lambda item: item[0],
-        reverse=True
-    )
-
-    selected = scored_documents[:top_k]
-
-    if not selected:
-        return "", []
+    documents = retriever.invoke(question)
 
     context_parts = []
     sources = []
+    seen_sources = set()
 
-    for score, document in selected:
-        source = document.get("source", "Unknown source")
-        page = document.get("page", "Unknown page")
-        content = document.get("text", "")[:3000]
+    for document in documents:
+        metadata = document.metadata or {}
+
+        source = metadata.get("source", "Unknown source")
+        page = metadata.get("page", "Unknown page")
 
         context_parts.append(
-            f"Source: {source}\n"
-            f"Page: {page}\n"
-            f"Content: {content}"
+            f"SOURCE DOCUMENT: {source}\n"
+            f"PAGE NUMBER: {page}\n"
+            f"CONTENT:\n{document.page_content}"
         )
 
-        sources.append({
-            "source": source,
-            "page": page
-        })
+        source_key = (str(source), str(page))
 
-    return "\n\n".join(context_parts), sources
+        if source_key not in seen_sources:
+            sources.append({
+                "source": source,
+                "page": page,
+            })
+            seen_sources.add(source_key)
+
+    return "\n\n---\n\n".join(context_parts), sources

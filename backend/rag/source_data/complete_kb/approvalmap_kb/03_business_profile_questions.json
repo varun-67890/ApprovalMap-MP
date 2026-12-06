@@ -1,0 +1,1113 @@
+{
+  "meta": {
+    "project": "ApprovalMap MP",
+    "as_of": "2026-12-06",
+    "scope": "Additional knowledge base (gap-filling). Existing FAQ database was NOT available to this run; see related_existing handling.",
+    "id_scheme": "ADD-<CAT>-NNN; related_existing.record_ids left empty for later join on topic_keys",
+    "status_values": [
+      "REQUIRED",
+      "CONDITIONAL",
+      "NEEDS_VERIFICATION",
+      "NOT_APPLICABLE",
+      "INFORMATIONAL"
+    ]
+  },
+  "questions": [
+    {
+      "id": "PRF-001",
+      "key": "activity_type",
+      "question_en": "What does your business mainly do?",
+      "question_hi": "आपका व्यवसाय मुख्य रूप से क्या करता है?",
+      "answer_type": "single_select",
+      "options": [
+        "Food processing",
+        "Manufacturing (non-food)",
+        "Agro-processing",
+        "Trading/retail",
+        "Services",
+        "Not sure"
+      ],
+      "why_asked": "Different activities have different licences",
+      "determines": [
+        "FSSAI",
+        "PCB",
+        "LABOUR",
+        "LOCAL_BODY"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-002",
+      "key": "food_category",
+      "question_en": "If food: which kind (bakery, dairy, oil, spices, meat/fish, beverages, other)?",
+      "question_hi": "यदि खाद्य है तो किस प्रकार का (बेकरी, डेयरी, तेल, मसाले, मांस/मछली, पेय, अन्य)?",
+      "answer_type": "single_select",
+      "options": [
+        "Bakery/snacks",
+        "Dairy",
+        "Edible oil",
+        "Spices/flour",
+        "Meat/fish",
+        "Beverages",
+        "Other"
+      ],
+      "why_asked": "Some food kinds have special FSSAI rows",
+      "determines": [
+        "FSSAI"
+      ],
+      "skip_if": "activity not food",
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-003",
+      "key": "products",
+      "question_en": "Which products will you make or sell?",
+      "question_hi": "आप कौन से उत्पाद बनाएँगे या बेचेंगे?",
+      "answer_type": "free_text",
+      "options": [],
+      "why_asked": "Needed to match product category and pollution list",
+      "determines": [
+        "FSSAI",
+        "PCB"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-004",
+      "key": "entity_type",
+      "question_en": "How is the business legally set up?",
+      "question_hi": "व्यवसाय कानूनी रूप से कैसे बना है?",
+      "answer_type": "single_select",
+      "options": [
+        "Proprietorship",
+        "Partnership",
+        "LLP",
+        "Private Ltd",
+        "Cooperative/FPO/SHG",
+        "Not yet decided"
+      ],
+      "why_asked": "Affects registrations and changes",
+      "determines": [
+        "ENTITY"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-005",
+      "key": "stage",
+      "question_en": "Where are you now: idea, building, or already running?",
+      "question_hi": "आप अभी किस चरण में हैं: विचार, निर्माण, या चल रहा है?",
+      "answer_type": "single_select",
+      "options": [
+        "Idea/planning",
+        "Under construction",
+        "Already running",
+        "Closed/closing"
+      ],
+      "why_asked": "Existing units have different questions",
+      "determines": [
+        "ALL"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-006",
+      "key": "start_date",
+      "question_en": "If already running, since when?",
+      "question_hi": "यदि चल रहा है तो कब से?",
+      "answer_type": "month_year",
+      "options": [],
+      "why_asked": "Late-registration questions",
+      "determines": [
+        "UNREGISTERED"
+      ],
+      "skip_if": "stage != running",
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-007",
+      "key": "turnover",
+      "question_en": "What is your expected or actual yearly turnover?",
+      "question_hi": "आपका अपेक्षित या वास्तविक वार्षिक टर्नओवर कितना है?",
+      "answer_type": "single_select",
+      "options": [
+        "Up to Rs 1.5 crore",
+        "Above 1.5 crore up to 50 crore",
+        "Above 50 crore",
+        "Not sure"
+      ],
+      "why_asked": "Decides FSSAI category",
+      "determines": [
+        "FSSAI"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-008",
+      "key": "turnover_basis",
+      "question_en": "Is that a past-year figure or an estimate?",
+      "question_hi": "यह पिछले वर्ष का आँकड़ा है या अनुमान?",
+      "answer_type": "single_select",
+      "options": [
+        "Actual last year",
+        "Estimate"
+      ],
+      "why_asked": "Near-boundary cases need caution",
+      "determines": [
+        "FSSAI"
+      ],
+      "skip_if": "turnover not near limit",
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-009",
+      "key": "plant_machinery",
+      "question_en": "Approx. investment in plant and machinery?",
+      "question_hi": "संयंत्र और मशीनरी में लगभग कितना निवेश?",
+      "answer_type": "number_inr",
+      "options": [],
+      "why_asked": "MSME class and incentives",
+      "determines": [
+        "MSME",
+        "INCENTIVES"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-010",
+      "key": "total_investment",
+      "question_en": "Total project investment including building?",
+      "question_hi": "भवन सहित कुल परियोजना निवेश?",
+      "answer_type": "number_inr",
+      "options": [],
+      "why_asked": "Pollution consent type and incentives",
+      "determines": [
+        "PCB",
+        "INCENTIVES"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-011",
+      "key": "district",
+      "question_en": "Which district is the unit in?",
+      "question_hi": "इकाई किस जिले में है?",
+      "answer_type": "single_select_district",
+      "options": [],
+      "why_asked": "Selects local offices",
+      "determines": [
+        "ALL"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-012",
+      "key": "location_type",
+      "question_en": "Is it in a city, a village, or an industrial area?",
+      "question_hi": "यह शहर में है, गाँव में, या औद्योगिक क्षेत्र में?",
+      "answer_type": "single_select",
+      "options": [
+        "City/town",
+        "Village",
+        "Notified industrial area",
+        "Not sure"
+      ],
+      "why_asked": "Decides local authority and exemptions",
+      "determines": [
+        "LOCAL_BODY",
+        "BUILDING",
+        "MP_ACT_2023"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-013",
+      "key": "local_body",
+      "question_en": "Which local body covers the site (municipal body or panchayat)?",
+      "question_hi": "स्थल किस स्थानीय निकाय में आता है (नगर निकाय या पंचायत)?",
+      "answer_type": "single_select",
+      "options": [
+        "Municipal Corporation",
+        "Municipal Council",
+        "Nagar Parishad",
+        "Gram Panchayat",
+        "Not sure"
+      ],
+      "why_asked": "Local permissions",
+      "determines": [
+        "LOCAL_BODY"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-014",
+      "key": "premises_ownership",
+      "question_en": "Is the premises owned, rented or allotted?",
+      "question_hi": "परिसर अपना है, किराये का या आवंटित?",
+      "answer_type": "single_select",
+      "options": [
+        "Owned",
+        "Rented",
+        "Allotted by authority"
+      ],
+      "why_asked": "Documents and NOCs",
+      "determines": [
+        "LOCAL_BODY",
+        "FSSAI"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-015",
+      "key": "land_use",
+      "question_en": "What is the recorded land use (agricultural, residential, commercial, industrial)?",
+      "question_hi": "भूमि का दर्ज उपयोग क्या है?",
+      "answer_type": "single_select",
+      "options": [
+        "Agricultural",
+        "Residential",
+        "Commercial",
+        "Industrial",
+        "Not sure"
+      ],
+      "why_asked": "Land-use change may be needed",
+      "determines": [
+        "LAND_USE",
+        "BUILDING"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-016",
+      "key": "industrial_area",
+      "question_en": "Is the site inside a notified industrial area? Which one?",
+      "question_hi": "क्या स्थल अधिसूचित औद्योगिक क्षेत्र में है? कौन सा?",
+      "answer_type": "free_text",
+      "options": [],
+      "why_asked": "2023 Act exemption applies only there",
+      "determines": [
+        "MP_ACT_2023"
+      ],
+      "skip_if": "location not industrial",
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-017",
+      "key": "premises_area",
+      "question_en": "Built-up area in square feet?",
+      "question_hi": "निर्मित क्षेत्रफल वर्ग फुट में?",
+      "answer_type": "number",
+      "options": [],
+      "why_asked": "Fire and building",
+      "determines": [
+        "FIRE",
+        "BUILDING"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-018",
+      "key": "workers_total",
+      "question_en": "How many workers will work on any day?",
+      "question_hi": "किसी भी दिन कितने कर्मचारी काम करेंगे?",
+      "answer_type": "number",
+      "options": [],
+      "why_asked": "Factory and labour thresholds",
+      "determines": [
+        "LABOUR"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-019",
+      "key": "power_used",
+      "question_en": "Do you use electric power or motors in production?",
+      "question_hi": "क्या उत्पादन में बिजली/मोटर का उपयोग होता है?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "Factory threshold differs with and without power",
+      "determines": [
+        "LABOUR"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-020",
+      "key": "contract_labour",
+      "question_en": "How many contract workers do you engage?",
+      "question_hi": "कितने ठेका श्रमिक लगाते हैं?",
+      "answer_type": "number",
+      "options": [],
+      "why_asked": "Contract labour threshold",
+      "determines": [
+        "LABOUR"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-021",
+      "key": "women_night_shift",
+      "question_en": "Will women or night shifts be used?",
+      "question_hi": "क्या महिलाएँ या रात की पाली होगी?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "Special workplace conditions",
+      "determines": [
+        "LABOUR"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-022",
+      "key": "process_steps",
+      "question_en": "Which steps: boiling, frying, drying, grinding, fermentation, chemical use?",
+      "question_hi": "कौन सी प्रक्रियाएँ: उबालना, तलना, सुखाना, पीसना, किण्वन, रसायन?",
+      "answer_type": "multi_select",
+      "options": [
+        "Boiling/steam",
+        "Frying",
+        "Drying",
+        "Grinding",
+        "Fermentation",
+        "Chemicals",
+        "Other"
+      ],
+      "why_asked": "Pollution category",
+      "determines": [
+        "PCB"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-023",
+      "key": "boiler",
+      "question_en": "Do you use a boiler or thermic fluid heater? What fuel?",
+      "question_hi": "क्या बॉयलर या थर्मिक फ्लूइड हीटर है? कौन सा ईंधन?",
+      "answer_type": "single_select",
+      "options": [
+        "No",
+        "Yes - fuel known",
+        "Yes - unsure"
+      ],
+      "why_asked": "Boiler changes pollution and safety",
+      "determines": [
+        "PCB",
+        "BOILER"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-024",
+      "key": "dg_set",
+      "question_en": "Will you run a diesel generator?",
+      "question_hi": "क्या डीजल जनरेटर चलाएँगे?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "Air emissions",
+      "determines": [
+        "PCB"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-025",
+      "key": "wastewater",
+      "question_en": "Will you discharge wastewater?",
+      "question_hi": "क्या अपशिष्ट जल निकलेगा?",
+      "answer_type": "single_select",
+      "options": [
+        "None",
+        "Small domestic only",
+        "Process effluent",
+        "Not sure"
+      ],
+      "why_asked": "Water consent",
+      "determines": [
+        "PCB"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-026",
+      "key": "solid_waste",
+      "question_en": "Types of solid or hazardous waste?",
+      "question_hi": "ठोस या खतरनाक अपशिष्ट के प्रकार?",
+      "answer_type": "free_text",
+      "options": [],
+      "why_asked": "Waste authorisation",
+      "determines": [
+        "PCB"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-027",
+      "key": "water_source",
+      "question_en": "Water source: municipal, borewell, other?",
+      "question_hi": "पानी का स्रोत?",
+      "answer_type": "single_select",
+      "options": [
+        "Municipal",
+        "Borewell",
+        "Other"
+      ],
+      "why_asked": "Water permission",
+      "determines": [
+        "WATER"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-028",
+      "key": "electric_load",
+      "question_en": "Expected electricity load (kW/HP)?",
+      "question_hi": "अपेक्षित बिजली भार (kW/HP)?",
+      "answer_type": "number",
+      "options": [],
+      "why_asked": "Connection category",
+      "determines": [
+        "ELECTRICITY"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-029",
+      "key": "sales_channels",
+      "question_en": "Who will buy: shops, wholesalers, consumers, export?",
+      "question_hi": "खरीदार कौन: दुकानें, थोक, उपभोक्ता, निर्यात?",
+      "answer_type": "multi_select",
+      "options": [
+        "Retail",
+        "Wholesale",
+        "Direct consumers",
+        "Online",
+        "Export"
+      ],
+      "why_asked": "Licence type and tax",
+      "determines": [
+        "FSSAI",
+        "GST"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-030",
+      "key": "own_brand_or_contract",
+      "question_en": "Own brand, or making for another brand?",
+      "question_hi": "अपना ब्रांड या दूसरे के लिए निर्माण?",
+      "answer_type": "single_select",
+      "options": [
+        "Own brand",
+        "For another brand",
+        "Both"
+      ],
+      "why_asked": "Labelling duties",
+      "determines": [
+        "FSSAI"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-031",
+      "key": "export_plans",
+      "question_en": "Do you plan to export?",
+      "question_hi": "क्या निर्यात की योजना है?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "Export-related registrations",
+      "determines": [
+        "EXPORT"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-032",
+      "key": "import_inputs",
+      "question_en": "Will you import raw material or machinery?",
+      "question_hi": "क्या कच्चा माल/मशीन आयात करेंगे?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "Import registrations",
+      "determines": [
+        "EXPORT"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-033",
+      "key": "multiple_activities",
+      "question_en": "Will you do more than one activity (make, store, sell, pack)?",
+      "question_hi": "क्या एक से अधिक गतिविधियाँ (बनाना, भंडारण, बेचना, पैक) होंगी?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "Multi-activity handling",
+      "determines": [
+        "FSSAI"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-034",
+      "key": "multiple_locations",
+      "question_en": "Do you have more than one premises?",
+      "question_hi": "क्या एक से अधिक परिसर हैं?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "Per-premises approvals",
+      "determines": [
+        "FSSAI",
+        "PCB",
+        "LABOUR"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-035",
+      "key": "existing_registrations",
+      "question_en": "Which of these do you already have: FSSAI, GST, Udyam, S&E, pollution consent, other?",
+      "question_hi": "इनमें से आपके पास क्या पहले से है?",
+      "answer_type": "multi_select",
+      "options": [
+        "FSSAI",
+        "GST",
+        "Udyam",
+        "S&E",
+        "Pollution consent",
+        "Factory licence",
+        "None"
+      ],
+      "why_asked": "Avoid duplicate or missing steps",
+      "determines": [
+        "ALL"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-036",
+      "key": "prior_rejections",
+      "question_en": "Has any application been rejected or delayed?",
+      "question_hi": "क्या कोई आवेदन अस्वीकृत या विलंबित हुआ?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "Triggers rejection/appeal help",
+      "determines": [
+        "REJECTION"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-037",
+      "key": "change_event",
+      "question_en": "Is there a change coming: move, expand, ownership change, close?",
+      "question_hi": "क्या कोई बदलाव है: स्थानांतरण, विस्तार, स्वामित्व परिवर्तन, बंद करना?",
+      "answer_type": "single_select",
+      "options": [
+        "None",
+        "Relocation",
+        "Expansion",
+        "Ownership change",
+        "Closure"
+      ],
+      "why_asked": "Change-event guidance",
+      "determines": [
+        "CHANGES"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-038",
+      "key": "cold_storage",
+      "question_en": "Will you run cold storage or warehouse?",
+      "question_hi": "क्या कोल्ड स्टोरेज या गोदाम होगा?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "Extra FSSAI/fire rules",
+      "determines": [
+        "FSSAI",
+        "FIRE"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-039",
+      "key": "ecommerce",
+      "question_en": "Will you sell online?",
+      "question_hi": "क्या ऑनलाइन बेचेंगे?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "E-commerce rules",
+      "determines": [
+        "FSSAI"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-040",
+      "key": "incentive_interest",
+      "question_en": "Do you want to know about subsidies or incentives?",
+      "question_hi": "क्या सब्सिडी/प्रोत्साहन की जानकारी चाहिए?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "Only then ask incentive-specific questions",
+      "determines": [
+        "INCENTIVES"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-041",
+      "key": "social_category",
+      "question_en": "For incentives only: do you wish to share a social category (optional)?",
+      "question_hi": "केवल प्रोत्साहन हेतु: क्या सामाजिक श्रेणी बताना चाहेंगे (वैकल्पिक)?",
+      "answer_type": "single_select",
+      "options": [
+        "Prefer not to say",
+        "Share"
+      ],
+      "why_asked": "Some schemes use it; ask only if incentives chosen",
+      "determines": [
+        "INCENTIVES"
+      ],
+      "skip_if": "incentive_interest false",
+      "sensitive_optional": true
+    },
+    {
+      "id": "PRF-042",
+      "key": "startup_recognition",
+      "question_en": "Is the business recognised as a startup?",
+      "question_hi": "क्या व्यवसाय स्टार्टअप के रूप में मान्य है?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "Startup policy",
+      "determines": [
+        "INCENTIVES"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-043",
+      "key": "gst_registered",
+      "question_en": "Are you registered for GST?",
+      "question_hi": "क्या GST पंजीकरण है?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "Tax step status",
+      "determines": [
+        "GST"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-044",
+      "key": "udyam_registered",
+      "question_en": "Do you have Udyam registration?",
+      "question_hi": "क्या उद्यम पंजीकरण है?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "MSME status",
+      "determines": [
+        "MSME"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-045",
+      "key": "fssai_existing",
+      "question_en": "If you have FSSAI: registration or licence, and what validity?",
+      "question_hi": "यदि FSSAI है: पंजीकरण या लाइसेंस, वैधता?",
+      "answer_type": "free_text",
+      "options": [],
+      "why_asked": "Transition and renewal",
+      "determines": [
+        "FSSAI"
+      ],
+      "skip_if": "no FSSAI",
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-046",
+      "key": "building_status",
+      "question_en": "Is the building built, under construction or only planned?",
+      "question_hi": "भवन बना है, निर्माणाधीन है या प्रस्तावित?",
+      "answer_type": "single_select",
+      "options": [
+        "Built",
+        "Under construction",
+        "Planned"
+      ],
+      "why_asked": "Building and fire permission",
+      "determines": [
+        "BUILDING",
+        "FIRE"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-047",
+      "key": "height_floors",
+      "question_en": "Number of floors / building height?",
+      "question_hi": "मंजिलों की संख्या / ऊँचाई?",
+      "answer_type": "number",
+      "options": [],
+      "why_asked": "Fire",
+      "determines": [
+        "FIRE"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-048",
+      "key": "hazardous_storage",
+      "question_en": "Will you store flammable or hazardous materials?",
+      "question_hi": "क्या ज्वलनशील/खतरनाक सामग्री का भंडारण होगा?",
+      "answer_type": "boolean",
+      "options": [],
+      "why_asked": "Fire and hazard rules",
+      "determines": [
+        "FIRE",
+        "PCB"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-049",
+      "key": "packaging",
+      "question_en": "Packaging material type (plastic, paper, glass)?",
+      "question_hi": "पैकेजिंग सामग्री (प्लास्टिक, कागज, काँच)?",
+      "answer_type": "multi_select",
+      "options": [
+        "Plastic",
+        "Paper",
+        "Glass",
+        "Metal"
+      ],
+      "why_asked": "Packaging-waste rules not verified",
+      "determines": [
+        "PACKAGING"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    },
+    {
+      "id": "PRF-050",
+      "key": "raw_material_source",
+      "question_en": "Where do you buy raw produce: farmers, mandi, own farm?",
+      "question_hi": "कच्चा माल कहाँ से: किसान, मंडी, अपना खेत?",
+      "answer_type": "multi_select",
+      "options": [
+        "Farmers",
+        "Mandi",
+        "Own farm",
+        "Traders"
+      ],
+      "why_asked": "Mandi/market rules not verified",
+      "determines": [
+        "AGRO"
+      ],
+      "skip_if": null,
+      "sensitive_optional": false
+    }
+  ],
+  "determination_required_fields": {
+    "FSSAI_CATEGORY": [
+      "PRF-001",
+      "PRF-002",
+      "PRF-003",
+      "PRF-007",
+      "PRF-008",
+      "PRF-030",
+      "PRF-031",
+      "PRF-033",
+      "PRF-034",
+      "PRF-039"
+    ],
+    "PCB_CATEGORY": [
+      "PRF-001",
+      "PRF-003",
+      "PRF-010",
+      "PRF-022",
+      "PRF-023",
+      "PRF-024",
+      "PRF-025",
+      "PRF-026"
+    ],
+    "LABOUR_FACTORY_AND_CONTRACT": [
+      "PRF-018",
+      "PRF-019",
+      "PRF-020",
+      "PRF-022",
+      "PRF-034"
+    ],
+    "LABOUR_SHOPS_ESTABLISHMENT": [
+      "PRF-001",
+      "PRF-018",
+      "PRF-034"
+    ],
+    "LOCAL_BODY_AND_BUILDING": [
+      "PRF-011",
+      "PRF-012",
+      "PRF-013",
+      "PRF-014",
+      "PRF-015",
+      "PRF-016",
+      "PRF-017",
+      "PRF-046"
+    ],
+    "FIRE_SAFETY": [
+      "PRF-017",
+      "PRF-038",
+      "PRF-046",
+      "PRF-047",
+      "PRF-048"
+    ],
+    "ELECTRICITY": [
+      "PRF-011",
+      "PRF-024",
+      "PRF-028"
+    ],
+    "MP_ACT_2023_EXEMPTION": [
+      "PRF-005",
+      "PRF-012",
+      "PRF-016"
+    ],
+    "INCENTIVES": [
+      "PRF-009",
+      "PRF-010",
+      "PRF-012",
+      "PRF-016",
+      "PRF-018",
+      "PRF-040",
+      "PRF-042"
+    ],
+    "EXISTING_UNIT_REMEDIATION": [
+      "PRF-005",
+      "PRF-006",
+      "PRF-035",
+      "PRF-036",
+      "PRF-045"
+    ],
+    "CHANGE_EVENTS": [
+      "PRF-034",
+      "PRF-035",
+      "PRF-037",
+      "PRF-045"
+    ],
+    "EXPORT_IMPORT": [
+      "PRF-003",
+      "PRF-031",
+      "PRF-032"
+    ]
+  },
+  "clarification_playbook": {
+    "rules": [
+      "Ask at most two questions per turn, highest impact first.",
+      "Say why you are asking in one short sentence.",
+      "Never ask for Aadhaar, PAN, bank, OTP or passwords.",
+      "Ask for social category only if the user asks about incentives, and make it optional.",
+      "If the user does not know, continue with a CONDITIONAL answer; do not guess.",
+      "Do not ask for information already given in the chat."
+    ],
+    "items": [
+      {
+        "id": "CLR-001",
+        "trigger": "User asks 'do I need a licence?' with no activity",
+        "ask": "What does your business make or do?",
+        "profile_question_id": "PRF-001",
+        "if_user_does_not_know": "If unsure, give the generic starting list marked CONDITIONAL"
+      },
+      {
+        "id": "CLR-002",
+        "trigger": "FSSAI category requested without turnover",
+        "ask": "Roughly what is your yearly turnover: up to Rs 1.5 crore, Rs 1.5-50 crore, or above?",
+        "profile_question_id": "PRF-007",
+        "if_user_does_not_know": "If unknown, show all three outcomes with conditions"
+      },
+      {
+        "id": "CLR-003",
+        "trigger": "Pollution consent asked without process",
+        "ask": "Do you use a boiler, frying, drying or discharge wastewater?",
+        "profile_question_id": "PRF-022",
+        "if_user_does_not_know": "Say category cannot be decided; refer to MPPCB"
+      },
+      {
+        "id": "CLR-004",
+        "trigger": "District/location missing",
+        "ask": "Which district, and is it a city, village or industrial area?",
+        "profile_question_id": "PRF-011",
+        "if_user_does_not_know": "Give statewide answer and note local offices may differ"
+      },
+      {
+        "id": "CLR-005",
+        "trigger": "Labour question without headcount",
+        "ask": "How many people will work, and do you use power-driven machines?",
+        "profile_question_id": "PRF-018",
+        "if_user_does_not_know": "Show limits and say which one depends on the answer"
+      },
+      {
+        "id": "CLR-006",
+        "trigger": "Numbers look contradictory",
+        "ask": "You mentioned two different figures; which is right?",
+        "profile_question_id": "PRF-007",
+        "if_user_does_not_know": "Do not choose for the user"
+      },
+      {
+        "id": "CLR-007",
+        "trigger": "User quotes hearsay or an old rule",
+        "ask": "Where did you see this and what is the date?",
+        "profile_question_id": "none",
+        "if_user_does_not_know": "State the official current rule with date"
+      },
+      {
+        "id": "CLR-008",
+        "trigger": "Unclear whether new or existing business",
+        "ask": "Have you started operating yet?",
+        "profile_question_id": "PRF-005",
+        "if_user_does_not_know": "Offer both paths"
+      },
+      {
+        "id": "CLR-009",
+        "trigger": "More than one activity",
+        "ask": "Please list each activity and whether it is at the same place.",
+        "profile_question_id": "PRF-033",
+        "if_user_does_not_know": "Treat each activity separately"
+      },
+      {
+        "id": "CLR-010",
+        "trigger": "User refuses to share details",
+        "ask": "No problem. I can give a general answer; it will be marked Conditional.",
+        "profile_question_id": "none",
+        "if_user_does_not_know": "Never pressure; never assume"
+      },
+      {
+        "id": "CLR-011",
+        "trigger": "Word 'licence' is ambiguous",
+        "ask": "Do you mean food licence, factory licence, shop registration or pollution consent?",
+        "profile_question_id": "none",
+        "if_user_does_not_know": "List the options"
+      },
+      {
+        "id": "CLR-012",
+        "trigger": "User says 'company' loosely",
+        "ask": "Is it a registered company or a proprietorship?",
+        "profile_question_id": "PRF-004",
+        "if_user_does_not_know": "Use neutral wording"
+      },
+      {
+        "id": "CLR-013",
+        "trigger": "Registration vs licence confusion",
+        "ask": "Do you mean FSSAI registration or FSSAI licence? They are different.",
+        "profile_question_id": "PRF-007",
+        "if_user_does_not_know": "Explain the difference"
+      },
+      {
+        "id": "CLR-014",
+        "trigger": "Language unclear",
+        "ask": "Would you like the answer in Hindi, English or Hinglish?",
+        "profile_question_id": "none",
+        "if_user_does_not_know": "Reply in the user's language"
+      },
+      {
+        "id": "CLR-015",
+        "trigger": "User mentions a notice or deadline",
+        "ask": "Which authority sent it, on what date, and what does it ask?",
+        "profile_question_id": "PRF-036",
+        "if_user_does_not_know": "Escalate to a professional; do not interpret legal notices"
+      },
+      {
+        "id": "CLR-016",
+        "trigger": "Export mentioned",
+        "ask": "Which products and which countries?",
+        "profile_question_id": "PRF-031",
+        "if_user_does_not_know": "Refer to DGFT"
+      },
+      {
+        "id": "CLR-017",
+        "trigger": "Land status unknown",
+        "ask": "Is the land owned, rented or allotted, and what is its recorded use?",
+        "profile_question_id": "PRF-014",
+        "if_user_does_not_know": "Mark land questions NEEDS_VERIFICATION"
+      },
+      {
+        "id": "CLR-018",
+        "trigger": "Near-threshold turnover",
+        "ask": "Is that the total for the premises for the full year?",
+        "profile_question_id": "PRF-008",
+        "if_user_does_not_know": "Show both categories"
+      },
+      {
+        "id": "CLR-019",
+        "trigger": "Product classification unclear",
+        "ask": "Can you describe the product and what it is made of?",
+        "profile_question_id": "PRF-003",
+        "if_user_does_not_know": "Refer to FSO if still unclear"
+      },
+      {
+        "id": "CLR-020",
+        "trigger": "Workers count at limit",
+        "ask": "Is that the maximum number on any day, including contract workers?",
+        "profile_question_id": "PRF-018",
+        "if_user_does_not_know": "Show nearby thresholds"
+      }
+    ]
+  },
+  "not_covered_by_rules_in_this_run": [
+    "GST thresholds/rules",
+    "Udyam classification limits",
+    "Fire NOC rules in MP",
+    "Legal Metrology",
+    "Boiler Act process",
+    "Mandi/APMC licences",
+    "Packaging-waste (EPR) obligations",
+    "Groundwater permission",
+    "Electricity connection process",
+    "MP incentive policy amounts"
+  ],
+  "status_logic": {
+    "REQUIRED": "Law/official source says it applies given known facts",
+    "CONDITIONAL": "Applies only if a stated condition is true; list the condition",
+    "NEEDS_VERIFICATION": "Source missing, conflicting, outdated or not read; send user to named authority",
+    "NOT_APPLICABLE": "Official source says exempt/not covered given known facts; state why"
+  }
+}

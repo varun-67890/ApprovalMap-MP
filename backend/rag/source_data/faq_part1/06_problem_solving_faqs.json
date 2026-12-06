@@ -1,0 +1,266 @@
+[
+  {
+    "faq_id": "FAQ-PS-001",
+    "business_category": "Problem-Solving",
+    "subcategory": "Compliance gaps",
+    "topic": "Already started without registration",
+    "question": "I have already started my business without registration. What should I do?",
+    "alternative_questions": [
+      "maine bina license ke kaam shuru kar diya",
+      "started factory without pollution consent",
+      "operating without FSSAI what now",
+      "late registration penalty"
+    ],
+    "simple_answer": "Apply for the registrations that apply to you as soon as possible, stop or limit any activity that legally needs a consent you do not yet hold (for example pollution consent to operate), and keep records. Do not backdate documents. For serious gaps (pollution, fire, labour) consider speaking to a qualified professional.",
+    "detailed_answer": "Penalties and compounding rules differ by law (FSS Act, Water/Air Acts, labour laws, GST). Operating a food business without a licence is an offence (FAQ-FP-003). Environmental consents are meant to be obtained before establishment/operation, so unconsented operation can attract closure or compensation (FAQ-MF-003). The assistant should help the user list what applies (FAQ-CB-011) rather than predict outcomes.",
+    "applicability_conditions": [
+      "Depends on which approvals are missing."
+    ],
+    "required_documents": [
+      "Business details and proof of activity start date"
+    ],
+    "application_steps": [
+      "List all activities and applicable approvals.",
+      "Apply for each; start with FSSAI/GST/Udyam as relevant.",
+      "Check whether pollution/fire/labour approvals require pausing operations.",
+      "Keep acknowledgements.",
+      "Seek professional help for notices."
+    ],
+    "responsible_authority": "Relevant departments.",
+    "official_portal": "https://foscos.fssai.gov.in/ ; https://xgn.mp.nic.in/",
+    "fees": "Not verified.",
+    "processing_time": "Not verified.",
+    "validity": "Not applicable.",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "FSS Act 2006; Water Act 1974; Air Act 1981.",
+    "related_faq_ids": [
+      "FAQ-FP-003",
+      "FAQ-MF-003",
+      "FAQ-CB-011"
+    ],
+    "source_urls": [
+      "https://foscos.fssai.gov.in/",
+      "https://www.mppcb.mp.gov.in/"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-PS-002",
+    "business_category": "Problem-Solving",
+    "subcategory": "Corruption",
+    "topic": "Official demands unofficial payment",
+    "question": "An official is demanding an unofficial payment. What should I do?",
+    "alternative_questions": [
+      "official paise maang raha hai licence ke liye",
+      "bribe demand for factory license",
+      "where to complain about corruption MP"
+    ],
+    "simple_answer": "Do not pay. Government fees are paid only through the official portal, challan or treasury channel shown in your application. Note the name, date and what was asked, keep messages, and complain to the department head and the state grievance channels (for example the CM Helpline). Do not offer payments or look for shortcuts.",
+    "detailed_answer": "MPPCB's website lists a CM Helpline among its e-governance links; the helpline number and the contacts of Madhya Pradesh Lokayukta/anti-corruption agencies were not verified in this round - give the user the official names and ask them to confirm contact details on government sites. Paying or offering a bribe is itself an offence.",
+    "applicability_conditions": [
+      "Applies to any approval."
+    ],
+    "required_documents": [
+      "Records of the demand (dates, messages)"
+    ],
+    "application_steps": [
+      "Verify the official fee on the portal.",
+      "Refuse and record.",
+      "Complain to the department head/helpline.",
+      "Escalate to anti-corruption authorities."
+    ],
+    "responsible_authority": "Concerned department; CM Helpline; Madhya Pradesh Lokayukta (verify contact).",
+    "official_portal": "https://www.mppcb.mp.gov.in/",
+    "fees": "Not applicable.",
+    "processing_time": "Not applicable.",
+    "validity": "Not applicable.",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "Prevention of Corruption Act, 1988 (general reference).",
+    "related_faq_ids": [
+      "FAQ-CB-007"
+    ],
+    "source_urls": [
+      "https://www.mppcb.mp.gov.in/"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-PS-003",
+    "business_category": "Problem-Solving",
+    "subcategory": "Portal issues",
+    "topic": "Portal not working / payment deducted but application not submitted",
+    "question": "The portal is not working or my payment was deducted but the application did not go through. What now?",
+    "alternative_questions": [
+      "payment cut gaya application submit nahi hua",
+      "FoSCoS not working",
+      "XGN portal error",
+      "wrong document uploaded how to correct",
+      "forgot portal password"
+    ],
+    "simple_answer": "Save a screenshot and the transaction reference, check the portal for notices, retry later, and contact the portal helpdesk with the transaction details. For a debited payment with no application, ask both the portal and your bank to reconcile it. For a wrong upload or forgotten login, use the portal's correction/forgot-password options or ask the Designated Officer/department.",
+    "detailed_answer": "Refund and reversal timelines and portal-specific correction rules were not verified. Do not tell users a fixed number of days. Keep proofs of every step; this also helps if a deadline is missed.",
+    "applicability_conditions": [
+      "Applies to any online portal."
+    ],
+    "required_documents": [
+      "Transaction ID",
+      "Screenshots",
+      "Application/ARN number"
+    ],
+    "application_steps": [
+      "Note details.",
+      "Check bank statement.",
+      "Raise a helpdesk ticket.",
+      "Escalate to the department's nodal officer if unresolved."
+    ],
+    "responsible_authority": "Portal helpdesk/department.",
+    "official_portal": "https://foscos.fssai.gov.in/ ; https://xgn.mp.nic.in/",
+    "fees": "Not applicable.",
+    "processing_time": "Not verified.",
+    "validity": "Not applicable.",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "Not applicable.",
+    "related_faq_ids": [
+      "FAQ-CB-006"
+    ],
+    "source_urls": [
+      "https://foscos.fssai.gov.in/",
+      "https://xgn.mp.nic.in/"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "low"
+  },
+  {
+    "faq_id": "FAQ-PS-004",
+    "business_category": "Problem-Solving",
+    "subcategory": "Rejections and delays",
+    "topic": "Application rejected or pending",
+    "question": "My application was rejected or is pending for a long time. Can I appeal?",
+    "alternative_questions": [
+      "application reject ho gayi kya karu",
+      "pending application MP licence",
+      "appeal against licence refusal",
+      "inspection notice received what to do",
+      "licence expired can I renew"
+    ],
+    "simple_answer": "Read the rejection reason, fix the defect and resubmit if the portal allows. The rejection order should state who you can appeal to and the time limit - note that date immediately. For delay, quote the application number to the department, use the grievance channels and check the indicative timelines on Invest MP. For inspection or legal notices, respond within the time stated and consider professional advice.",
+    "detailed_answer": "The exact appeal route differs by law and authority (food licences, pollution consent, labour licences and municipal approvals each have their own). Invest MP shows indicative timelines per clearance (for example CTE 30 days), which are portal targets, not legal guarantees. Madhya Pradesh has a service-guarantee law for public services, but whether your service is covered was not verified here.",
+    "applicability_conditions": [
+      "Depends on the authority."
+    ],
+    "required_documents": [
+      "Rejection/notice copy",
+      "Application number",
+      "Supporting documents"
+    ],
+    "application_steps": [
+      "Read the order carefully.",
+      "Cure the defects or file an appeal in time.",
+      "Document all communication.",
+      "Escalate delays to the head of office and grievance channels."
+    ],
+    "responsible_authority": "Issuing authority; its appellate authority.",
+    "official_portal": "https://invest.mp.gov.in/services/",
+    "fees": "Not verified.",
+    "processing_time": "See Invest MP indicative timelines.",
+    "validity": "Not applicable.",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "Depends on the law.",
+    "related_faq_ids": [
+      "FAQ-PS-003",
+      "FAQ-CB-005"
+    ],
+    "source_urls": [
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "low"
+  },
+  {
+    "faq_id": "FAQ-PS-005",
+    "business_category": "Problem-Solving",
+    "subcategory": "Conflicting information",
+    "topic": "FSSAI category changes and the Maharashtra court challenge",
+    "question": "A consultant says the FSSAI limit is Rs 12 lakh but another says Rs 1.5 crore. Which is right?",
+    "alternative_questions": [
+      "fssai 12 lakh ya 1.5 crore",
+      "is FSSAI 1.5 crore limit stayed by court",
+      "FSSAI new turnover limit applicable?"
+    ],
+    "simple_answer": "The official FoSCoS schedule updated on 1 April 2026 uses Rs 1.5 crore (Registration), Rs 1.5 crore to Rs 50 crore (State) and above Rs 50 crore (Central). The old Rs 12 lakh and Rs 20 crore limits are outdated for new applications. Maharashtra has challenged the revision in the Bombay High Court, but the sources found do not report a stay.",
+    "detailed_answer": "A Business Standard explainer dated 3 Nov 2026 reports that the Maharashtra Government went to the Bombay High Court challenging FSSAI's 2023 inspection order and the 13 March 2026 order revising turnover limits on grounds including lack of public consultation, and it also notes uncertainty about how turnover is calculated. We found no report of a stay or a change to FoSCoS. The assistant should use the current FoSCoS schedule and mention that litigation is pending, and advise the user to check FoSCoS or the Designated Officer if their turnover is close to a band edge. Licences issued before April 2026 may be affected differently; unverified.",
+    "applicability_conditions": [
+      "Applies to FSSAI category questions."
+    ],
+    "required_documents": [
+      "Not applicable."
+    ],
+    "application_steps": [
+      "Use the FoSCoS eligibility check.",
+      "If near a band edge, confirm with the Designated Officer."
+    ],
+    "responsible_authority": "FSSAI; Designated Officer.",
+    "official_portal": "https://foscos.fssai.gov.in/",
+    "fees": "See FAQ-FP-001.",
+    "processing_time": "Not applicable.",
+    "validity": "Not applicable.",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "FSSAI order dated 13.03.2026.",
+    "related_faq_ids": [
+      "FAQ-FP-001",
+      "FAQ-FP-004"
+    ],
+    "source_urls": [
+      "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf",
+      "https://fssai.gov.in/upload/uploadfiles/files/Press%20Release_FSSAI%20Reforms_130326.pdf",
+      "SECONDARY: https://www.business-standard.com/industry/news/maharashtra-government-bombay-hc-fssai-food-safety-regulations-india-rules-126110300975_1.html"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-PS-006",
+    "business_category": "Problem-Solving",
+    "subcategory": "Conflicting information",
+    "topic": "Labour code and fire rule changes",
+    "question": "Different advisers give different answers on factory thresholds and fire NOC. How do I know what applies in MP now?",
+    "alternative_questions": [
+      "factory act repealed kya sach hai",
+      "10 workers or 20 workers factory MP",
+      "fire NOC rules changed MP",
+      "consultant is quoting old law"
+    ],
+    "simple_answer": "Both areas changed recently. The OSH Code replaced the Factories Act from 21 Nov 2025 with higher factory thresholds (20 with power / 40 without), but MP's own rules and forms are still being rolled out and sources disagree on their status. MP's new Fire and Emergency Services General Rules, 2026 took effect on 12 Oct 2026. Ask the MP Labour Department and your local body in writing before relying on any adviser's older checklist.",
+    "detailed_answer": "See FAQ-MF-001 and FAQ-CB-010 for the details and sources. When sources conflict, the assistant should present both positions, say which is official, say what is unverified and suggest the user obtains a written reply from the authority.",
+    "applicability_conditions": [
+      "Applies to factories and buildings."
+    ],
+    "required_documents": [
+      "Not applicable."
+    ],
+    "application_steps": [
+      "Write to or visit the Labour Department/local body.",
+      "Keep their reply on file."
+    ],
+    "responsible_authority": "Labour Department; local body fire services.",
+    "official_portal": "https://labour.mponline.gov.in/Portal/Services/Shram/default.aspx ; https://www.mpenagarpalika.gov.in",
+    "fees": "Not applicable.",
+    "processing_time": "Not applicable.",
+    "validity": "Not applicable.",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "OSH Code 2020; MP Fire and Emergency Services General Rules 2026.",
+    "related_faq_ids": [
+      "FAQ-MF-001",
+      "FAQ-CB-010"
+    ],
+    "source_urls": [
+      "SECONDARY: https://omnivoo.com/blog/india-labour-codes-implementation-2026",
+      "SECONDARY: https://aliftechsecure.in/factory-act-attendance-register-mp/",
+      "SECONDARY: https://www.gktoday.in/madhya-pradesh-brings-fire-safety-rules-into-force/"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "low"
+  }
+]

@@ -27,3 +27,31 @@ Thumbs.db
 
 # Ignore unrelated file in the documents folder
 /backend/rag/documents/noir-parfum.tsx
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local ChromaDB storage
+backend/rag/vectorstore/
+backend/rag/vectorstore_langchain_gemini/
+
+# Locally prepared ingestion files
+backend/rag/prepared_chunks.jsonl
+backend/rag/prepared_chunks_backup.jsonl
+backend/rag/*.jsonl.tmp
+
+# Local logs
+*.log
+backend/rag.zip
+backend/rag/source_data/additional/approvalmap_kb.zip
+backend/rag/source_data/files.zip
+backend/rag/source_data/files (1).zip

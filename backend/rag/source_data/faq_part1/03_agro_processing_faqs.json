@@ -1,0 +1,267 @@
+[
+  {
+    "faq_id": "FAQ-AP-001",
+    "business_category": "Agro-Processing",
+    "subcategory": "FSSAI",
+    "topic": "Flour, rice and dal mills",
+    "question": "Which FSSAI licence do flour mills, rice mills and dal mills need?",
+    "alternative_questions": [
+      "atta chakki FSSAI license",
+      "rice mill fssai registration",
+      "dal mill ke liye fssai kaun sa lagta hai",
+      "do grain milling units need state licence"
+    ],
+    "simple_answer": "Grain, cereal and pulse milling units need FSSAI Registration if annual turnover is up to Rs 1.5 crore, and a State Licence above that. The FoSCoS table keeps milling units at State-licence level without a turnover limit, so they do not move to a Central Licence on turnover alone. Confirm the wording inside FoSCoS before filing.",
+    "detailed_answer": "In the FoSCoS eligibility schedule (updated 01.04.2026), the general manufacturing row lists the Central band as 'No Grains, Cereals or Pulses Milling Units' and the State band as 'All Grains, Cereals, Pulses Milling units without any limit on turnover threshold'. Our reading is that milling units are capped at State level; because the extracted PDF text is ambiguous, treat this as medium confidence and verify on the portal. Other activities in the same business (e.g. oil extraction, storage) are classified separately.",
+    "applicability_conditions": [
+      "Applies to grain/cereal/pulse milling. Oil, dairy and storage have their own rows."
+    ],
+    "required_documents": [
+      "See FAQ-FP-002."
+    ],
+    "application_steps": [
+      "Select 'General manufacturing' on FoSCoS and read the milling-unit wording.",
+      "Apply for Registration or State Licence accordingly."
+    ],
+    "responsible_authority": "FSSAI / State Food Safety Department.",
+    "official_portal": "https://foscos.fssai.gov.in/",
+    "fees": "Registration Rs 100; State Licence Rs 5,000 (per annum, FoSCoS schedule 2026).",
+    "processing_time": "Not verified.",
+    "validity": "See FAQ-FP-004.",
+    "renewal_information": "See FAQ-FP-004.",
+    "legal_reference": "FSS Act 2006; FSS (Licensing and Registration) Regulations 2011.",
+    "related_faq_ids": [
+      "FAQ-FP-001",
+      "FAQ-AP-002"
+    ],
+    "source_urls": [
+      "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-AP-002",
+    "business_category": "Agro-Processing",
+    "subcategory": "Scenario B",
+    "topic": "Rice mill in a rural area",
+    "question": "I want to set up a rice mill in a rural area of Madhya Pradesh. What approvals do I need and in what order?",
+    "alternative_questions": [
+      "gaon mein rice mill lagane ke liye kya permission chahiye",
+      "rice mill license MP",
+      "rice mill pollution consent MPPCB",
+      "rice mill on agricultural land"
+    ],
+    "simple_answer": "Typically: secure land with the right land-use status, building permission from the Panchayat (outside planning areas), pollution consent from MPPCB, FSSAI, power connection, tax/MSME registrations, and labour registrations if workers/thresholds apply. The order and applicability depend on land type and process (for example parboiling).",
+    "detailed_answer": "Land: for non-planning areas outside MP industrial areas, Invest MP lists diversion of agricultural land by the Commissioner of Land Records under the MP Revenue Code, 1959 (15 days indicative); in planning areas change of land use is with the Directorate of Town and Country Planning. Building permission in rural non-planning areas is with the Panchayat and Rural Development Department (45 days). Pollution: an NGT inspection record shows MPPCB granting a rice unit a Consent to Establish (Fresh) in March 2024, so assume consent is needed until you confirm the category for your process on MPPCB's list. FSSAI: FAQ-AP-001. Fire NOC from the district administration in non-planning areas (30 days) - note the new MP fire rules (FAQ-CB-010). Procurement: mandi fee/licence rules are unverified (FAQ-AP-006). Incentives: Agriculture Infrastructure Fund for primary processing (FAQ-GS-005) and MP policies (FAQ-GS-001/002). Missing information: plot status (agricultural/industrial/planning area), capacity and process, workers and power load.",
+    "applicability_conditions": [
+      "Depends on land classification and process."
+    ],
+    "required_documents": [
+      "Land records (khasra/Bhu-abhilekh) and ownership/lease",
+      "Diversion/CLU order",
+      "Building plan",
+      "Project report",
+      "ID and constitution documents"
+    ],
+    "application_steps": [
+      "1. Confirm land status and apply for diversion/CLU if agricultural.",
+      "2. Building and fire permissions.",
+      "3. CTE from MPPCB before construction/installation.",
+      "4. Power connection and inspections.",
+      "5. CTO, FSSAI, GST (if applicable), Udyam.",
+      "6. Apply for AIF/subsidies as eligible before committing funds."
+    ],
+    "responsible_authority": "Revenue Dept (diversion); Panchayat and Rural Development / DTCP; MPPCB; FSSAI; Discom.",
+    "official_portal": "https://invest.mp.gov.in/services/ ; https://xgn.mp.nic.in/ ; https://foscos.fssai.gov.in/",
+    "fees": "Not verified.",
+    "processing_time": "Indicative from Invest MP: diversion 15 days; building permission 45 days; fire NOC 30 days; CTE 30 days.",
+    "validity": "Not verified.",
+    "renewal_information": "Not verified.",
+    "legal_reference": "MP Revenue Code 1959; MP Panchayat Raj and Gram Swaraj Adhiniyam 1993 s.55; Water Act 1974; Air Act 1981; FSS Act 2006.",
+    "related_faq_ids": [
+      "FAQ-AP-001",
+      "FAQ-AP-003",
+      "FAQ-AP-006",
+      "FAQ-MF-003",
+      "FAQ-GS-005"
+    ],
+    "source_urls": [
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf",
+      "https://www.greentribunal.gov.in/sites/default/files/news_updates/7.5.2026%20OA%204-26-ATR_pagenumber.pdf",
+      "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-AP-003",
+    "business_category": "Agro-Processing",
+    "subcategory": "Land",
+    "topic": "Agricultural land",
+    "question": "Can I set up a processing unit on agricultural land?",
+    "alternative_questions": [
+      "kheti ki zameen par factory laga sakte hain?",
+      "agricultural land conversion for factory MP",
+      "diversion of land for industry Madhya Pradesh",
+      "do I need industrial land"
+    ],
+    "simple_answer": "Not automatically. A processing unit generally needs the land's use to be changed or diverted to an industrial/commercial purpose before building. You do not always need industrial-estate land, but land-use permission is a pre-establishment step.",
+    "detailed_answer": "Invest MP lists Change of Land Use in planning areas (outside MP industrial areas) with the Directorate of Town and Country Planning under s.23-A of the MP Nagar Tatha Gram Nivesh Adhiniyam, 1973, and diversion in non-planning areas with the Commissioner of Land Records under the MP Revenue Code, 1959 (15 days indicative). Land in MP industrial areas is allotted by MPIDC. Fees, premiums and any recent simplification of diversion rules were not verified.",
+    "applicability_conditions": [
+      "Depends on whether the plot is in a planning area, a non-planning area or an MP industrial area."
+    ],
+    "required_documents": [
+      "Land ownership/lease documents",
+      "Khasra/map",
+      "Site plan"
+    ],
+    "application_steps": [
+      "Check plot status.",
+      "Apply for CLU/diversion.",
+      "Then apply for building permission."
+    ],
+    "responsible_authority": "Directorate of Town and Country Planning; Commissioner of Land Records / Revenue Department; MPIDC.",
+    "official_portal": "Geoportal link in Invest MP list; mpbhulekh portal (as listed by Invest MP).",
+    "fees": "Not verified.",
+    "processing_time": "Indicative 15 days (diversion).",
+    "validity": "Not applicable.",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "MP Nagar Tatha Gram Nivesh Adhiniyam 1973 s.23-A; MP Revenue Code 1959.",
+    "related_faq_ids": [
+      "FAQ-AP-002",
+      "FAQ-MF-002"
+    ],
+    "source_urls": [
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-AP-004",
+    "business_category": "Agro-Processing",
+    "subcategory": "Cold storage",
+    "topic": "Cold storage and warehouse",
+    "question": "What approvals and support are available for a cold storage or warehouse unit?",
+    "alternative_questions": [
+      "cold storage license MP",
+      "warehouse FSSAI registration",
+      "cold storage subsidy",
+      "godown kholne ke liye registration"
+    ],
+    "simple_answer": "For food storage, FSSAI applies by turnover: Registration up to Rs 1.5 crore, State Licence above Rs 1.5 crore up to Rs 50 crore, Central above Rs 50 crore (cold/refrigerated, controlled-atmosphere and ordinary storage are separate Kinds of Business). Building, power, fire and pollution items follow the general sequence; financing support includes the Agriculture Infrastructure Fund.",
+    "detailed_answer": "The FoSCoS schedule lists Storage (cold/refrigerated), Storage (controlled atmosphere + cold) and Storage (other) with the same turnover bands and fees. Cold storage and cold chain are eligible project types under the Agriculture Infrastructure Fund (interest subvention 3% on loans up to Rs 2 crore - see FAQ-GS-005). Whether a state warehouse registration or licence applies in MP was not verified.",
+    "applicability_conditions": [
+      "Depends on whether storage is part of your own processing or a separate storage business."
+    ],
+    "required_documents": [
+      "See FAQ-FP-002."
+    ],
+    "application_steps": [
+      "Select the correct storage Kind of Business on FoSCoS.",
+      "Follow FAQ-MF-002 for building, fire, power.",
+      "Apply for finance under AIF if eligible."
+    ],
+    "responsible_authority": "FSSAI; local body; MPPCB (if applicable); banks.",
+    "official_portal": "https://foscos.fssai.gov.in/",
+    "fees": "FSSAI per annum: Rs 100 / Rs 5,000 / Rs 7,500.",
+    "processing_time": "Not verified.",
+    "validity": "See FAQ-FP-004.",
+    "renewal_information": "See FAQ-FP-004.",
+    "legal_reference": "FSS Act 2006.",
+    "related_faq_ids": [
+      "FAQ-FP-001",
+      "FAQ-GS-005",
+      "FAQ-AP-005"
+    ],
+    "source_urls": [
+      "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf",
+      "https://cdnbbsr.s3waas.gov.in/s30fe473396242072e84af286632d3f0ff/uploads/2025/02/202502191615350052.pdf"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-AP-005",
+    "business_category": "Agro-Processing",
+    "subcategory": "Scenario D",
+    "topic": "Dairy processing unit with cold storage",
+    "question": "I want to set up a dairy processing unit with cold storage. What approvals should I plan for?",
+    "alternative_questions": [
+      "dairy plant license MP",
+      "milk processing unit registration",
+      "dairy aur cold storage ke liye kya approval chahiye"
+    ],
+    "simple_answer": "FSSAI (dairy units follow the same turnover bands; petty milkmen/vendors register), plus the usual building, power, fire and pollution items, plus a separate FSSAI entry for cold storage if it is a distinct storage activity. Pollution category and any milk-handling capacity thresholds must be checked.",
+    "detailed_answer": "FoSCoS lists 'Dairy units (handling and processing milk/milk products including milk producers and vendors)' with Registration up to Rs 1.5 crore, State Licence above Rs 1.5 crore to Rs 50 crore and Central above Rs 50 crore; 'Registration for Petty Milkman, Milk Vendors, Licence for rest according to eligibility criteria'. MPPCB category for dairy and the treatment of effluent were not verified. Food and dairy processing is a focus sector in MP's Industrial Promotion Policy 2025 (FAQ-GS-002) and MP MSME policy (FAQ-GS-001). Missing information: milk volume per day, products, turnover, number of premises.",
+    "applicability_conditions": [
+      "Depends on milk volume, product mix and turnover."
+    ],
+    "required_documents": [
+      "See FAQ-FP-002; project report; effluent arrangements."
+    ],
+    "application_steps": [
+      "Follow FAQ-MF-002 sequence; add FSSAI dairy Kind of Business and storage."
+    ],
+    "responsible_authority": "FSSAI; MPPCB; local body; Discom.",
+    "official_portal": "https://foscos.fssai.gov.in/ ; https://xgn.mp.nic.in/",
+    "fees": "FSSAI per annum: Rs 100 / Rs 5,000 / Rs 7,500.",
+    "processing_time": "Not verified.",
+    "validity": "See FAQ-FP-004.",
+    "renewal_information": "See FAQ-FP-004.",
+    "legal_reference": "FSS Act 2006; Water Act 1974; Air Act 1981.",
+    "related_faq_ids": [
+      "FAQ-FP-001",
+      "FAQ-AP-004",
+      "FAQ-MF-002",
+      "FAQ-GS-002"
+    ],
+    "source_urls": [
+      "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf",
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-AP-006",
+    "business_category": "Agro-Processing",
+    "subcategory": "Mandi",
+    "topic": "Mandi permissions and fees",
+    "question": "Do I need a mandi licence or pay mandi fee to buy grain or produce directly from farmers?",
+    "alternative_questions": [
+      "mandi license processing unit",
+      "mandi tax rice mill",
+      "direct farmer se kharid par mandi fee"
+    ],
+    "simple_answer": "Not verified in this round. Do not tell a user that mandi licences or fees do or do not apply. The answer depends on the produce, where and how it is bought, and the MP agricultural-marketing rules in force.",
+    "detailed_answer": "MP's Industrial Promotion Policy 2025 includes a special incentive for 100% mandi fee reimbursement for agri/dairy/food processing units (capped at 50% of plant and machinery investment or five years, per a secondary summary), which shows mandi fee is a real cost for some processors. The governing law and licensing rules were not retrieved. Suggested next step for the user: ask the District Industries Centre or the MP State Agricultural Marketing Board (Mandi Board).",
+    "applicability_conditions": [
+      "Depends on produce and mode of purchase."
+    ],
+    "required_documents": [
+      "Not verified."
+    ],
+    "application_steps": [
+      "Contact the Mandi Board/DIC; keep purchase records."
+    ],
+    "responsible_authority": "State Agricultural Marketing Board (Mandi Board) - name to be verified.",
+    "official_portal": "Not verified.",
+    "fees": "Not verified in this research round - confirm on the official portal/department before relying on it.",
+    "processing_time": "Not verified in this research round - confirm on the official portal/department before relying on it.",
+    "validity": "Not verified in this research round - confirm on the official portal/department before relying on it.",
+    "renewal_information": "Not verified in this research round - confirm on the official portal/department before relying on it.",
+    "legal_reference": "MP agricultural marketing law (not retrieved).",
+    "related_faq_ids": [
+      "FAQ-AP-002",
+      "FAQ-GS-002"
+    ],
+    "source_urls": [
+      "https://invest.mp.gov.in/wp-content/uploads/2025/02/IPP_2025_Policy.pdf",
+      "SECONDARY: https://www.bookmyca.in/subsidy/state-schemes/madhya-pradesh/industrial-promotion-policy-2025"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "low"
+  }
+]

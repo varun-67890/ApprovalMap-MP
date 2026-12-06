@@ -1,21 +1,28 @@
-﻿
+
+"""FastAPI application for ApprovalMap MP."""
+
 import json
-import traceback
+import logging
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
-from pydantic import BaseModel
+from pydantic import BaseModel, Field, field_validator
 
 from backend.app.rag_service import retrieve_context
 from backend.app.gemini_client import generate_answer_stream
 
 
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
+
+
 app = FastAPI(
     title="ApprovalMap MP API",
-    description="AI-powered business compliance assistant",
-    version="1.0.0"
+    description="AI-powered business compliance information assistant",
+    version="2.1.0",
 )
+
 
 app.add_middleware(
     CORSMiddleware,
@@ -31,46 +38,86 @@ app.add_middleware(
 
 
 class ChatRequest(BaseModel):
-    question: str
+    question: str = Field(min_length=1, max_length=10000)
+
+    @field_validator("question")
+    @classmethod
+    def validate_question(cls, value: str) -> str:
+        value = value.strip()
+
+        if not value:
+            raise ValueError("Question cannot be empty.")
+
+        return value
 
 
 @app.get("/")
 def home():
-    return {"message": "ApprovalMap MP API is running!"}
+    return {
+        "message": "ApprovalMap MP API is running!",
+        "service": "ApprovalMap AI",
+        "rag": "LangChain + Gemini + ChromaDB",
+    }
+
+
+@app.get("/health")
+def health():
+    return {
+        "status": "ok",
+        "service": "ApprovalMap MP API",
+    }
 
 
 @app.post("/chat")
 def chat(request: ChatRequest):
-    question = request.question.strip()
-
-    if not question:
-        raise HTTPException(
-            status_code=400,
-            detail="Question cannot be empty."
-        )
+    question = request.question
 
     def generate():
         try:
-            print("Received question:", question, flush=True)
+            logger.info("Received a chat request.")
 
-            print("Retrieving knowledge base context...", flush=True)
             context, sources = retrieve_context(question)
 
-            print("Retrieved sources:", len(sources), flush=True)
-            print("Generating AI response...", flush=True)
+            logger.info(
+                "Retrieved %s unique source references.",
+                len(sources),
+            )
 
-            for text in generate_answer_stream(question, context):
-                yield f"data: {json.dumps({'type': 'chunk', 'text': text})}\n\n"
+            for chunk in generate_answer_stream(question, context):
+                payload = {
+                    "type": "chunk",
+                    "text": chunk,
+                }
 
-            yield f"data: {json.dumps({'type': 'sources', 'sources': sources})}\n\n"
+                yield (
+                    f"data: {json.dumps(payload, ensure_ascii=False)}\n\n"
+                )
+
+            source_payload = {
+                "type": "sources",
+                "sources": sources,
+            }
+
+            yield (
+                f"data: {json.dumps(source_payload, ensure_ascii=False)}\n\n"
+            )
 
             yield "data: [DONE]\n\n"
 
-        except Exception as error:
-            print("CHAT STREAMING ERROR:", repr(error), flush=True)
-            traceback.print_exc()
+        except Exception:
+            logger.exception("ApprovalMap chat request failed.")
 
-            yield f"data: {json.dumps({'type': 'error', 'message': str(error)})}\n\n"
+            error_payload = {
+                "type": "error",
+                "message": (
+                    "Sorry, I could not process your question right now. "
+                    "Please try again later."
+                ),
+            }
+
+            yield (
+                f"data: {json.dumps(error_payload, ensure_ascii=False)}\n\n"
+            )
 
     return StreamingResponse(
         generate(),
@@ -78,5 +125,6 @@ def chat(request: ChatRequest):
         headers={
             "Cache-Control": "no-cache",
             "X-Accel-Buffering": "no",
-        }
+            "Connection": "keep-alive",
+        },
     )

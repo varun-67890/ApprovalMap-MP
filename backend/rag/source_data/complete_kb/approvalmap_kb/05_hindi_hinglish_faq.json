@@ -1,0 +1,919 @@
+{
+  "meta": {
+    "project": "ApprovalMap MP",
+    "as_of": "2026-12-06",
+    "scope": "Additional knowledge base (gap-filling). Existing FAQ database was NOT available to this run; see related_existing handling.",
+    "id_scheme": "ADD-<CAT>-NNN; related_existing.record_ids left empty for later join on topic_keys",
+    "status_values": [
+      "REQUIRED",
+      "CONDITIONAL",
+      "NEEDS_VERIFICATION",
+      "NOT_APPLICABLE",
+      "INFORMATIONAL"
+    ]
+  },
+  "count": 36,
+  "items": [
+    {
+      "id": "ADD-HIN-001",
+      "faq_id": "ADD-CNF-001",
+      "question_hi": "FSSAI के लिए 12 लाख और 20 करोड़ की सीमा अब भी है या बदल गई?",
+      "question_hinglish": "FSSAI ki 12 lakh aur 20 crore wali limit abhi bhi hai ya badal gayi?",
+      "informal_variants": [
+        "bhai fssai ka naya limit kya hai",
+        "12 lakh wala rule chalta hai kya"
+      ],
+      "answer_hi": "1 अप्रैल 2026 से आधिकारिक सीमा: ₹1.5 करोड़ तक पंजीकरण, ₹1.5 करोड़ से ₹50 करोड़ तक राज्य लाइसेंस, ₹50 करोड़ से ऊपर केंद्रीय लाइसेंस। पुरानी सीमा (12 लाख/20 करोड़) कई वेबसाइटों पर बिना अपडेट के दिख रही है। एक राज्य ने नियमों को अदालत में चुनौती दी है, इसलिए आवेदन से पहले FoSCoS पर दोबारा जाँच करें।",
+      "answer_hinglish": "1 April 2026 se official limit: Rs 1.5 crore tak registration, 1.5 se 50 crore tak State licence, 50 crore se upar Central licence. Purani limit kai websites par abhi bhi dikhti hai. Ek state ne court me challenge kiya hai, isliye apply karne se pehle FoSCoS par dobara check karein.",
+      "requirement_status": "REQUIRED",
+      "official_sources": [
+        {
+          "id": "S01",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf"
+        },
+        {
+          "id": "S02",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf"
+        },
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        },
+        {
+          "id": "S04",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Press%20Release_FSSAI%20Reforms_130326.pdf"
+        },
+        {
+          "id": "S05",
+          "url": "https://www.business-standard.com/industry/news/maharashtra-government-bombay-hc-fssai-food-safety-regulations-india-rules-126110300975_1.html"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-002",
+      "faq_id": "ADD-MIS-005",
+      "question_hi": "टर्नओवर ₹1.5 करोड़ से कम है तो क्या FSSAI की जरूरत नहीं?",
+      "question_hinglish": "Turnover 1.5 crore se kam hai to kya FSSAI ki zarurat nahi?",
+      "informal_variants": [
+        "chhota kaam hai, kuch nahi lagega na?"
+      ],
+      "answer_hi": "जरूरत है। इस सीमा के नीचे भी FSSAI पंजीकरण (लाइसेंस नहीं) चाहिए, जिसकी फीस मैट्रिक्स के अनुसार ₹100 प्रति वर्ष है। कुछ गतिविधियों में टर्नओवर की परवाह किए बिना अलग श्रेणी लगती है।",
+      "answer_hinglish": "Zarurat hai. Limit ke neeche bhi FSSAI registration (licence nahi) chahiye, jiski fees matrix ke hisaab se Rs 100 per year hai. Kuch activities me turnover chahe jo ho, alag category lagti hai.",
+      "requirement_status": "REQUIRED",
+      "official_sources": [
+        {
+          "id": "S01",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf"
+        },
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-003",
+      "faq_id": "ADD-MIS-003",
+      "question_hi": "घर से छोटा खाद्य व्यवसाय चलाऊँ तो कुछ नहीं चाहिए?",
+      "question_hinglish": "Ghar se chhota food business chalau to kuch nahi chahiye?",
+      "informal_variants": [
+        "home kitchen ka kya rule hai"
+      ],
+      "answer_hi": "ऐसा नहीं है। किसी भी आकार के खाद्य व्यवसाय को आम तौर पर कम से कम FSSAI पंजीकरण चाहिए। अपनी गतिविधि की श्रेणी FoSCoS पर जाँचें। घर के परिसर पर जोनिंग का नियम अलग से देखना होगा, जो हमने सत्यापित नहीं किया है।",
+      "answer_hinglish": "Aisa nahi hai. Kisi bhi size ke food business ko aam taur par kam se kam FSSAI registration chahiye. Ghar ke premises par zoning ka rule alag se dekhna hoga, jo humne verify nahi kiya hai.",
+      "requirement_status": "REQUIRED",
+      "official_sources": [
+        {
+          "id": "S01",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf"
+        },
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-004",
+      "faq_id": "ADD-MIS-002",
+      "question_hi": "FSSAI मिल गया तो क्या सब कुछ कानूनी हो गया?",
+      "question_hinglish": "FSSAI mil gaya to kya sab legal ho gaya?",
+      "informal_variants": [
+        "ek licence kaafi hai na?"
+      ],
+      "answer_hi": "नहीं। FSSAI केवल खाद्य सुरक्षा के लिए है। आपकी इकाई के अनुसार प्रदूषण नियंत्रण सहमति, श्रम/फैक्ट्री नियम, स्थानीय निकाय और भवन अनुमति, अग्नि सुरक्षा, बिजली और कर पंजीकरण भी लग सकते हैं।",
+      "answer_hinglish": "Nahi. FSSAI sirf food safety ke liye hai. Aapki unit ke hisaab se pollution consent, labour/factory rules, local body aur building permission, fire safety, bijli aur tax registration bhi lag sakte hain.",
+      "requirement_status": "INFORMATIONAL",
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        },
+        {
+          "id": "S17",
+          "url": "https://eparlib.sansad.in/bitstream/123456789/2986200/1/AS288_gUTqy2.pdf"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-005",
+      "faq_id": "ADD-MIS-001",
+      "question_hi": "उद्यम पंजीकरण ही क्या चलाने का लाइसेंस है?",
+      "question_hinglish": "Udyam registration hi kya chalane ka licence hai?",
+      "informal_variants": [
+        "udyam certificate se kaam chal jayega?"
+      ],
+      "answer_hi": "नहीं। उद्यम पंजीकरण MSME के रूप में पहचान और योजनाओं के लाभ के लिए है। यह उत्पादन या बिक्री की अनुमति नहीं है और FSSAI, प्रदूषण, श्रम या स्थानीय अनुमतियों की जगह नहीं लेता।",
+      "answer_hinglish": "Nahi. Udyam registration MSME ki pehchaan aur scheme benefits ke liye hai. Ye production ya bikri ki permission nahi hai aur FSSAI, pollution, labour ya local approvals ki jagah nahi leta.",
+      "requirement_status": "INFORMATIONAL",
+      "official_sources": [
+        {
+          "id": "P02",
+          "url": "https://udyamregistration.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-006",
+      "faq_id": "ADD-RUR-001",
+      "question_hi": "गाँव में खाद्य इकाई के लिए भी FSSAI चाहिए?",
+      "question_hinglish": "Gaon me food unit ke liye bhi FSSAI chahiye?",
+      "informal_variants": [
+        "village me kaam hai, tab bhi lagega?"
+      ],
+      "answer_hi": "हाँ। FSSAI के नियम गतिविधि और वार्षिक टर्नओवर पर निर्भर हैं, गाँव या शहर पर नहीं।",
+      "answer_hinglish": "Haan. FSSAI ke rules activity aur annual turnover par depend karte hain, gaon ya shehar par nahi.",
+      "requirement_status": "REQUIRED",
+      "official_sources": [
+        {
+          "id": "S01",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf"
+        },
+        {
+          "id": "S02",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf"
+        },
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        },
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-007",
+      "faq_id": "ADD-RUR-002",
+      "question_hi": "गाँव में पंचायत और शहर में नगर निगम से क्या अनुमति लगती है?",
+      "question_hinglish": "Gaon me panchayat aur shehar me nagar nigam se kya permission lagti hai?",
+      "informal_variants": [
+        "panchayat NOC chahiye kya"
+      ],
+      "answer_hi": "आम तौर पर शहर में नगर निगम/परिषद/नगर परिषद और गाँव में ग्राम पंचायत संबंधित होती है। कौन सी अनुमति, फीस और फॉर्म लगेंगे यह हमने सत्यापित नहीं किया है। अपने स्थानीय निकाय या जिला व्यापार एवं उद्योग केंद्र से पूछें।",
+      "answer_hinglish": "Aam taur par shehar me nagar nigam/parishad aur gaon me gram panchayat sambandhit hoti hai. Kaun si permission, fees aur form lagenge ye humne verify nahi kiya. Apne local body ya DTIC se poochein.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "official_sources": [
+        {
+          "id": "S08",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/List-of-approvals-under-Act.pdf"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-008",
+      "faq_id": "ADD-RUR-004",
+      "question_hi": "खेती की जमीन पर प्रोसेसिंग यूनिट लगा सकते हैं?",
+      "question_hinglish": "Kheti ki zameen par processing unit laga sakte hain?",
+      "informal_variants": [
+        "agri land par factory kaise"
+      ],
+      "answer_hi": "अपने आप नहीं। भूमि उपयोग बदलवाना (डायवर्जन) राजस्व प्रशासन से होता है। प्रक्रिया और शुल्क हमने सत्यापित नहीं किए हैं। जमीन खरीदने या निर्माण से पहले तहसीलदार/कलेक्टर कार्यालय या वकील से पूछें।",
+      "answer_hinglish": "Apne aap nahi. Land use badalna (diversion) revenue administration se hota hai. Process aur charges humne verify nahi kiye. Zameen kharidne ya construction se pehle tehsildar/collector office ya vakil se poochein.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "official_sources": [],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-009",
+      "faq_id": "ADD-RUR-005",
+      "question_hi": "प्रदूषण नियंत्रण मंडल की सहमति कब लगती है?",
+      "question_hinglish": "Pollution board ki consent kab lagti hai?",
+      "informal_variants": [
+        "pollution NOC kab chahiye",
+        "white category kya hai"
+      ],
+      "answer_hi": "श्रेणी (लाल, नारंगी, हरी, सफेद) उद्योग के प्रकार पर निर्भर है, ग्रामीण या शहरी होने पर नहीं। सफेद श्रेणी को स्थापना और संचालन की सहमति से छूट है; बाकी श्रेणियों को सहमति चाहिए। आपका काम किस श्रेणी में आता है, यह म.प्र. प्रदूषण नियंत्रण मंडल से लिखित में पूछें।",
+      "answer_hinglish": "Category (Red, Orange, Green, White) industry ke type par depend karti hai, gaon ya shehar par nahi. White category ko establish aur operate ki consent se chhoot hai; baaki ko consent chahiye. Aapka kaam kis category me aata hai, MPPCB se likhit me poochein.",
+      "requirement_status": "CONDITIONAL",
+      "official_sources": [
+        {
+          "id": "S17",
+          "url": "https://eparlib.sansad.in/bitstream/123456789/2986200/1/AS288_gUTqy2.pdf"
+        },
+        {
+          "id": "S18",
+          "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/22.1.25%20OA%20215-ATR%2C%20VKT.pdf"
+        },
+        {
+          "id": "P06",
+          "url": "https://mppcb.mp.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-010",
+      "faq_id": "ADD-CNF-004",
+      "question_hi": "mpcb.gov.in क्या मध्य प्रदेश का बोर्ड है?",
+      "question_hinglish": "mpcb.gov.in kya Madhya Pradesh ka board hai?",
+      "informal_variants": [
+        "MPCB aur MPPCB same hai?"
+      ],
+      "answer_hi": "नहीं। mpcb.gov.in महाराष्ट्र प्रदूषण नियंत्रण मंडल है। मध्य प्रदेश का बोर्ड MPPCB है। महाराष्ट्र की श्रेणियाँ, फीस या समय-सीमाएँ म.प्र. की इकाई के लिए इस्तेमाल न करें।",
+      "answer_hinglish": "Nahi. mpcb.gov.in Maharashtra ka board hai. Madhya Pradesh ka board MPPCB hai. Maharashtra ki categories, fees ya timelines MP ki unit ke liye use na karein.",
+      "requirement_status": "INFORMATIONAL",
+      "official_sources": [
+        {
+          "id": "P06",
+          "url": "https://mppcb.mp.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-011",
+      "faq_id": "ADD-CNF-002",
+      "question_hi": "फैक्ट्री का नियम 10 मजदूर का है या 20 का?",
+      "question_hinglish": "Factory ka rule 10 mazdoor ka hai ya 20 ka?",
+      "informal_variants": [
+        "kitne workers par factory licence"
+      ],
+      "answer_hi": "राष्ट्रीय OSH संहिता के अनुसार सीमा बिजली के साथ 20 और बिना बिजली 40 श्रमिक हो गई है, और म.प्र. संशोधन अधिनियम 2025 भी यही बताया गया है। साथ ही श्रम विभाग की सूची में फैक्ट्री अधिनियम के तहत 27 मार्च 2026 का आदेश भी है। आपके मामले में कौन सा लागू है, यह निश्चित रूप से श्रम विभाग/औद्योगिक स्वास्थ्य एवं सुरक्षा कार्यालय से पुष्टि करें।",
+      "answer_hinglish": "National OSH Code ke hisaab se limit bijli ke saath 20 aur bina bijli 40 workers ho gayi hai, aur MP Amendment Act 2025 bhi yahi bataya gaya hai. Saath hi labour department ki list me Factories Act ke under 27 March 2026 ka order bhi hai. Aapke case me kaun sa lagu hai, ye Labour Dept/Industrial Health & Safety office se confirm karein.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "official_sources": [
+        {
+          "id": "S11",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf"
+        },
+        {
+          "id": "S13",
+          "url": "https://www.mondaq.com/india/employment-litigation-tribunals/1734428/elb-e-bulletin-december-2025-%7c-volume-vii-%7c-issue-xii"
+        },
+        {
+          "id": "S15",
+          "url": "https://labour.mponline.gov.in/Portal/Services/Shram/DMS/Citizen/Display_Documents.aspx?Sid=18"
+        },
+        {
+          "id": "S23",
+          "url": "https://www.khaitanco.com/sites/default/files/2026-02/ELB%20Bulletin-January%202026.pdf"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-012",
+      "faq_id": "ADD-UNR-004",
+      "question_hi": "दुकान एवं स्थापना पंजीकरण कहाँ और कैसे होगा?",
+      "question_hinglish": "Dukan aur sthapna registration kahan aur kaise hoga?",
+      "informal_variants": [
+        "shram seva portal par registration"
+      ],
+      "answer_hi": "म.प्र. में यह श्रम विभाग के श्रम सेवा पोर्टल पर ऑनलाइन होता है, और 2025 के दूसरे संशोधन से ऑनलाइन पंजीकरण अनिवार्य किया गया है। फीस और समय-सीमा हमने सत्यापित नहीं की; पोर्टल पर देखें। श्रम आयुक्त ने गलत या झूठे दस्तावेजों पर बने स्वतः पंजीकरण रद्द करने का परिपत्र भी दिया है।",
+      "answer_hinglish": "MP me ye Labour Department ke Shram Seva portal par online hota hai, aur 2025 ke Second Amendment se online registration mandatory hai. Fees aur timeline humne verify nahi ki; portal par dekhein. Labour Commissioner ne galat ya jhoothe documents par bane auto registrations cancel karne ka circular bhi diya hai.",
+      "requirement_status": "REQUIRED",
+      "official_sources": [
+        {
+          "id": "S16",
+          "url": "https://www.scconline.com/blog/post/2025/12/19/madhya-pradesh-shops-and-establishments-second-amendment-2025-explained/"
+        },
+        {
+          "id": "S19",
+          "url": "https://labour.mponline.gov.in/Portal/Services/Shram/DMS/Citizen/Display_Documents.aspx?Sid=4"
+        },
+        {
+          "id": "S24",
+          "url": "https://labour.mponline.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-013",
+      "faq_id": "ADD-UNR-001",
+      "question_hi": "बिना FSSAI के सालों से यूनिट चला रहा हूँ, क्या करूँ?",
+      "question_hinglish": "Bina FSSAI ke saalon se unit chala raha hoon, kya karun?",
+      "informal_variants": [
+        "fssai nahi hai, ab kya"
+      ],
+      "answer_hi": "अब FoSCoS पर सही श्रेणी (पंजीकरण, राज्य या केंद्रीय लाइसेंस) के लिए आवेदन करें। बिना लाइसेंस चलाना खाद्य व्यवसाय के लिए अनुमत नहीं है। पुराने संचालन पर जुर्माना है या नहीं, यह हमने सत्यापित नहीं किया। नोटिस मिला हो तो आवेदन से पहले खाद्य सुरक्षा अधिकारी या वकील से बात करें।",
+      "answer_hinglish": "Ab FoSCoS par sahi category (registration, State ya Central licence) ke liye apply karein. Bina licence chalana food business ke liye allowed nahi hai. Purane operation par jurmana hai ya nahi, ye humne verify nahi kiya. Notice mila ho to apply karne se pehle Food Safety Officer ya vakil se baat karein.",
+      "requirement_status": "REQUIRED",
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        },
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-014",
+      "faq_id": "ADD-UNR-002",
+      "question_hi": "देर से पंजीकरण कराने पर जुर्माना लगेगा?",
+      "question_hinglish": "Der se registration karane par jurmana lagega?",
+      "informal_variants": [
+        "late fine kitna"
+      ],
+      "answer_hi": "हम नहीं बता सकते। जुर्माना या विलंब शुल्क लगेगा या नहीं, कानून और आपके मामले पर निर्भर है और हमने इसे सत्यापित नहीं किया। संबंधित प्राधिकरण से लिखित में पूछें और जवाब सुरक्षित रखें।",
+      "answer_hinglish": "Hum nahi bata sakte. Jurmana ya late fee lagega ya nahi, kanoon aur aapke case par depend karta hai aur humne verify nahi kiya. Sambandhit authority se likhit me poochein aur jawab safe rakhein.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "official_sources": [],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-015",
+      "faq_id": "ADD-UNR-005",
+      "question_hi": "पोल्यूशन बोर्ड की सहमति नहीं ली, क्या दिक्कत है?",
+      "question_hinglish": "Pollution board ki consent nahi li, kya dikkat hai?",
+      "informal_variants": [
+        "pollution NOC nahi li"
+      ],
+      "answer_hi": "यह आपकी श्रेणी पर निर्भर है। सफेद श्रेणी को छूट है; बाकी को संचालन की सहमति चाहिए। बोर्ड बंदी के निर्देश दे सकता है और ऐसे निर्देशों के खिलाफ NGT में अपील हुई है। पहले अपनी श्रेणी पता करें, फिर MPPCB क्षेत्रीय कार्यालय से बात करें; नोटिस या निरीक्षण हुआ हो तो वकील की सलाह लें।",
+      "answer_hinglish": "Ye aapki category par depend karta hai. White ko chhoot hai; baaki ko consent to operate chahiye. Board closure direction de sakta hai aur aise directions ke khilaf NGT me appeal hui hai. Pehle apni category pata karein, phir MPPCB regional office se baat karein; notice ya inspection hua ho to vakil ki salah lein.",
+      "requirement_status": "CONDITIONAL",
+      "official_sources": [
+        {
+          "id": "S17",
+          "url": "https://eparlib.sansad.in/bitstream/123456789/2986200/1/AS288_gUTqy2.pdf"
+        },
+        {
+          "id": "S18",
+          "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/22.1.25%20OA%20215-ATR%2C%20VKT.pdf"
+        },
+        {
+          "id": "P06",
+          "url": "https://mppcb.mp.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-016",
+      "faq_id": "ADD-UNR-006",
+      "question_hi": "क्या चालू इकाई को 2023 अधिनियम की 3 साल की छूट मिलेगी?",
+      "question_hinglish": "Kya chalu unit ko 2023 Act ki 3 saal ki chhoot milegi?",
+      "informal_variants": [
+        "acknowledgement certificate kaise milega"
+      ],
+      "answer_hi": "स्पष्ट नहीं है। छूट अधिसूचित औद्योगिक क्षेत्रों में उन इकाइयों के लिए बताई गई है जो आशय-पत्र भरकर पावती प्रमाणपत्र पाती हैं। पहले से चल रही इकाई पात्र है या नहीं, यह आधिकारिक रूप से तय नहीं मिला। MPIDC या जिला व्यापार एवं उद्योग केंद्र से पूछें।",
+      "answer_hinglish": "Clear nahi hai. Chhoot notified industrial areas me un units ke liye batayi gayi hai jo Intention to Invest bharkar Acknowledgement Certificate paati hain. Pehle se chal rahi unit eligible hai ya nahi, ye officially tay nahi mila. MPIDC ya DTIC se poochein.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "official_sources": [
+        {
+          "id": "S07",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/EODB-Brochure-text.pdf"
+        },
+        {
+          "id": "S22",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2025/01/Best-Practice-02_Exemption-to-Industries-from-taking-approvals-for-a-period-of-3-years.pdf"
+        },
+        {
+          "id": "S06",
+          "url": "https://invest.mp.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-017",
+      "faq_id": "ADD-MIS-009",
+      "question_hi": "2023 अधिनियम की छूट हमेशा के लिए है?",
+      "question_hinglish": "2023 Act ki chhoot hamesha ke liye hai?",
+      "informal_variants": [
+        "3 saal ke baad kya"
+      ],
+      "answer_hi": "नहीं। यह समय-सीमित (तीन वर्ष बताई गई), केवल अधिसूचित औद्योगिक क्षेत्रों में है, पावती प्रमाणपत्र जरूरी है और अधिनियम के तहत निरीक्षण होते रहते हैं।",
+      "answer_hinglish": "Nahi. Ye time-limited (teen saal bataya gaya), sirf notified industrial areas me hai, Acknowledgement Certificate zaroori hai aur Act ke under inspections hote rehte hain.",
+      "requirement_status": "CONDITIONAL",
+      "official_sources": [
+        {
+          "id": "S07",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/EODB-Brochure-text.pdf"
+        },
+        {
+          "id": "S22",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2025/01/Best-Practice-02_Exemption-to-Industries-from-taking-approvals-for-a-period-of-3-years.pdf"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-018",
+      "faq_id": "ADD-CHG-001",
+      "question_hi": "यूनिट दूसरी जगह ले जा रहा हूँ, क्या लाइसेंस साथ चलेंगे?",
+      "question_hinglish": "Unit doosri jagah le ja raha hoon, kya licence saath chalenge?",
+      "informal_variants": [
+        "address badalna hai"
+      ],
+      "answer_hi": "मानकर न चलें। FSSAI लाइसेंस विशिष्ट परिसर के लिए होता है, इसलिए नए परिसर के लिए आम तौर पर नया पंजीकरण/लाइसेंस या संशोधन चाहिए। GST, श्रम, प्रदूषण सहमति और स्थानीय अनुमतियों की पता-परिवर्तन प्रक्रिया अलग है, जो हमने सत्यापित नहीं की।",
+      "answer_hinglish": "Maan kar na chalein. FSSAI licence specific premises ke liye hota hai, isliye naye premises ke liye aam taur par naya registration/licence ya modification chahiye. GST, labour, pollution consent aur local permissions ki address-change process alag hai, jo humne verify nahi ki.",
+      "requirement_status": "CONDITIONAL",
+      "official_sources": [
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        },
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-019",
+      "faq_id": "ADD-CHG-002",
+      "question_hi": "क्षमता बढ़ानी है, क्या दोबारा जाँचना होगा?",
+      "question_hinglish": "Capacity badhani hai, kya dobara check karna hoga?",
+      "informal_variants": [
+        "naya machine lagana hai"
+      ],
+      "answer_hi": "इन्हें दोबारा जाँचें: FSSAI श्रेणी (टर्नओवर/गतिविधि बदले तो), प्रदूषण सहमति (संशोधन/विस्तार), श्रमिक संख्या की सीमाएँ, नया निर्माण होने पर अग्नि और भवन अनुमति, और बिजली भार। म.प्र. में हर एक की प्रक्रिया पूरी तरह सत्यापित नहीं है।",
+      "answer_hinglish": "Inhe dobara check karein: FSSAI category (turnover/activity badle to), pollution consent (amendment/expansion), workers ki limits, naya construction ho to fire aur building permission, aur bijli load. MP me har ek ki process poori tarah verify nahi hai.",
+      "requirement_status": "CONDITIONAL",
+      "official_sources": [
+        {
+          "id": "S11",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf"
+        },
+        {
+          "id": "S17",
+          "url": "https://eparlib.sansad.in/bitstream/123456789/2986200/1/AS288_gUTqy2.pdf"
+        },
+        {
+          "id": "S13",
+          "url": "https://www.mondaq.com/india/employment-litigation-tribunals/1734428/elb-e-bulletin-december-2025-%7c-volume-vii-%7c-issue-xii"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-020",
+      "faq_id": "ADD-CHG-005",
+      "question_hi": "व्यवसाय बंद करने की सही प्रक्रिया क्या है?",
+      "question_hinglish": "Business band karne ki sahi process kya hai?",
+      "informal_variants": [
+        "licence surrender kaise kare"
+      ],
+      "answer_hi": "आम तौर पर हर पंजीकरण अलग से सरेंडर/रद्द करना होता है: FSSAI, GST, दुकान एवं स्थापना, प्रदूषण सहमति की सूचना, श्रम/EPF/ESI, बिजली और स्थानीय निकाय। हर एक के फॉर्म और बकाया की प्रक्रिया हमने पूरी तरह सत्यापित नहीं की। पहले बकाया और रिटर्न निपटाएँ, और हर बंदी का प्रमाण रखें। CA से सलाह लें।",
+      "answer_hinglish": "Aam taur par har registration alag se surrender/cancel karna hota hai: FSSAI, GST, S&E, pollution consent ki intimation, labour/EPF/ESI, bijli aur local body. Har ek ke forms aur dues ki process humne poori tarah verify nahi ki. Pehle dues aur returns nipta lein, aur har closure ka proof rakhein. CA se salah lein.",
+      "requirement_status": "CONDITIONAL",
+      "official_sources": [
+        {
+          "id": "S24",
+          "url": "https://labour.mponline.gov.in/"
+        },
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-021",
+      "faq_id": "ADD-REJ-001",
+      "question_hi": "मेरा आवेदन अस्वीकृत हो गया, अब क्या करूँ?",
+      "question_hinglish": "Mera application reject ho gaya, ab kya karun?",
+      "informal_variants": [
+        "reject ho gaya, dobara apply?"
+      ],
+      "answer_hi": "अस्वीकृति का कारण और आदेश ध्यान से पढ़ें; ज्यादातर मामलों में दस्तावेज सुधारकर दोबारा जमा किए जा सकते हैं। असहमत हों तो आदेश या अधिनियम में अपील प्राधिकारी और समय-सीमा दी होती है; तुरंत देखें क्योंकि समय-सीमा कम हो सकती है। सभी रसीदें और स्क्रीनशॉट रखें।",
+      "answer_hinglish": "Rejection ka reason aur order dhyan se padhein; zyadatar cases me documents sudhar kar dobara submit ho sakte hain. Agree na hon to order ya Act me appeal authority aur time limit di hoti hai; turant dekhein kyunki limit kam ho sakti hai. Saari receipts aur screenshots rakhein.",
+      "requirement_status": "INFORMATIONAL",
+      "official_sources": [
+        {
+          "id": "S21",
+          "url": "https://invest.mp.gov.in/old_portal/wp-content/uploads/2021/06/Service.pdf"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-022",
+      "faq_id": "ADD-REJ-002",
+      "question_hi": "तय समय से ज्यादा लग रहा है, क्या मंजूरी मान ली जाएगी?",
+      "question_hinglish": "Tay samay se zyada lag raha hai, kya approval maan liya jayega?",
+      "informal_variants": [
+        "deemed approval kya hota hai"
+      ],
+      "answer_hi": "केवल उन सेवाओं में जहाँ मानित स्वीकृति सचमुच दी गई है। म.प्र. के सुधारों में कुछ सेवाओं के लिए मानित स्वीकृति और स्वतः जारी का उल्लेख है, पर इसे मानकर नियंत्रित गतिविधि शुरू न करें; उस सेवा का नियम जाँचें।",
+      "answer_hinglish": "Sirf un services me jahan deemed approval sach me diya gaya hai. MP ke reforms me kuch services ke liye deemed approval aur auto-generation ka zikr hai, par ise maan kar regulated activity shuru na karein; us service ka rule check karein.",
+      "requirement_status": "CONDITIONAL",
+      "official_sources": [
+        {
+          "id": "S09",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2025/01/Best-Practice-01_Start-Your-Business-in-30-Days.pdf"
+        },
+        {
+          "id": "S21",
+          "url": "https://invest.mp.gov.in/old_portal/wp-content/uploads/2021/06/Service.pdf"
+        },
+        {
+          "id": "S10",
+          "url": "https://teamleaseregtech.com/updates/article/60599/madhya-pradesh-ease-of-doing-business-rules-2026"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-023",
+      "faq_id": "ADD-REJ-003",
+      "question_hi": "फाइल अटकी है तो शिकायत कहाँ करें?",
+      "question_hinglish": "File atki hai to shikayat kahan karein?",
+      "informal_variants": [
+        "complaint kahan kare"
+      ],
+      "answer_hi": "पहले अधिकारी या पोर्टल का शिकायत विकल्प, फिर अगले अधिकारी को। 2026 के म.प्र. ईज ऑफ डूइंग बिजनेस नियमों में शिकायत निवारण और जिला निवेश सुविधा समितियों का उल्लेख है, पर हमने अंतिम पाठ नहीं पढ़ा। हर फॉलो-अप का दिनांकित लिखित प्रमाण रखें।",
+      "answer_hinglish": "Pehle officer ya portal ka grievance option, phir agle officer ko. 2026 ke MP Ease of Doing Business Rules me grievance redressal aur District Investment Facilitation Committees ka zikr hai, par humne final text nahi padha. Har follow-up ka dated written proof rakhein.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "official_sources": [
+        {
+          "id": "S10",
+          "url": "https://teamleaseregtech.com/updates/article/60599/madhya-pradesh-ease-of-doing-business-rules-2026"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-024",
+      "faq_id": "ADD-REJ-006",
+      "question_hi": "क्या RTI से फाइल की स्थिति पता कर सकते हैं?",
+      "question_hinglish": "Kya RTI se file ki status pata kar sakte hain?",
+      "informal_variants": [
+        "rti kaise lagayen"
+      ],
+      "answer_hi": "हाँ। सूचना का अधिकार अधिनियम 2005 में आप सार्वजनिक प्राधिकरण से फाइल की स्थिति और दर्ज कारण पूछ सकते हैं। विभाग के जन सूचना अधिकारी को आवेदन दें। म.प्र. की फीस और तरीका हमने सत्यापित नहीं किया।",
+      "answer_hinglish": "Haan. RTI Act 2005 me aap public authority se file ki status aur recorded reasons pooch sakte hain. Department ke PIO ko application dein. MP ki fees aur tareeka humne verify nahi kiya.",
+      "requirement_status": "INFORMATIONAL",
+      "official_sources": [],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-025",
+      "faq_id": "ADD-REJ-007",
+      "question_hi": "अधिकारी पैसे माँग रहा है, क्या करें?",
+      "question_hinglish": "Adhikari paise maang raha hai, kya karein?",
+      "informal_variants": [
+        "rishwat maangi ja rahi hai"
+      ],
+      "answer_hi": "पैसे न दें। तारीख, नाम और क्या माँगा गया, यह लिखकर रखें और विभाग की सतर्कता शाखा या राज्य की भ्रष्टाचार-निरोधक एजेंसी को शिकायत करें। म.प्र. के विशिष्ट संपर्क माध्यम हमने सत्यापित नहीं किए।",
+      "answer_hinglish": "Paise na dein. Date, naam aur kya maanga gaya, ye likh kar rakhein aur department ki vigilance cell ya state ki anti-corruption agency ko complaint karein. MP ke specific contact channels humne verify nahi kiye.",
+      "requirement_status": "INFORMATIONAL",
+      "official_sources": [],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-026",
+      "faq_id": "ADD-MUL-001",
+      "question_hi": "बनाता भी हूँ और वहीं से बेचता भी हूँ, कितने लाइसेंस?",
+      "question_hinglish": "Banata bhi hoon aur wahin se bechta bhi hoon, kitne licence?",
+      "informal_variants": [
+        "manufacturing aur dukan ek hi jagah"
+      ],
+      "answer_hi": "तय नहीं है। FoSCoS में एक परिसर पर एक या अधिक 'कारोबार के प्रकार' दर्ज होते हैं, पर क्या एक लाइसेंस दोनों को कवर करेगा और टर्नओवर कैसे गिना जाएगा, यह हमने सत्यापित नहीं किया। आवेदन में दोनों गतिविधियाँ ईमानदारी से बताएँ और खाद्य सुरक्षा अधिकारी से पूछें।",
+      "answer_hinglish": "Tay nahi hai. FoSCoS me ek premises par ek ya zyada 'kind of business' darj hote hain, par kya ek licence dono ko cover karega aur turnover kaise ginega, ye humne verify nahi kiya. Application me dono activities imaandari se batayein aur Food Safety Officer se poochein.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        },
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-027",
+      "faq_id": "ADD-MUL-002",
+      "question_hi": "दो जगह यूनिट है, एक लाइसेंस चलेगा?",
+      "question_hinglish": "Do jagah unit hai, ek licence chalega?",
+      "informal_variants": [
+        "do shop ek licence"
+      ],
+      "answer_hi": "नहीं, ऐसा मानें। FSSAI लाइसेंस परिसर के अनुसार मिलता है, और प्रदूषण सहमति, फैक्ट्री/श्रम तथा स्थानीय अनुमतियाँ भी हर इकाई की अलग होती हैं।",
+      "answer_hinglish": "Nahi, aisa maanein. FSSAI licence premises ke hisaab se milta hai, aur pollution consent, factory/labour tatha local permissions bhi har unit ki alag hoti hain.",
+      "requirement_status": "REQUIRED",
+      "official_sources": [
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-028",
+      "faq_id": "ADD-MUL-003",
+      "question_hi": "खाद्य उत्पाद निर्यात करना है, क्या बदलेगा?",
+      "question_hinglish": "Food products export karna hai, kya badlega?",
+      "informal_variants": [
+        "export ke liye kya chahiye"
+      ],
+      "answer_hi": "निर्यात से FSSAI श्रेणी बदल सकती है (मैट्रिक्स में 100% निर्यातोन्मुख इकाइयों की अलग पंक्ति है) और निर्यात पंजीकरण लगते हैं। निर्यात के नियम हमने नहीं जाँचे; DGFT और संबंधित निर्यात संवर्धन परिषद से पूछें।",
+      "answer_hinglish": "Export se FSSAI category badal sakti hai (matrix me 100% export oriented units ki alag row hai) aur export registrations lagte hain. Export ke rules humne nahi jaanche; DGFT aur sambandhit export promotion council se poochein.",
+      "requirement_status": "CONDITIONAL",
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-029",
+      "faq_id": "ADD-MUL-007",
+      "question_hi": "ऑनलाइन बेचना है, कुछ अतिरिक्त चाहिए?",
+      "question_hinglish": "Online bechna hai, kuch extra chahiye?",
+      "informal_variants": [
+        "amazon par food bechna"
+      ],
+      "answer_hi": "ऑनलाइन खाद्य बेचने के लिए आम तौर पर विक्रेता का वैध FSSAI पंजीकरण/लाइसेंस चाहिए, और प्लेटफॉर्म की अपनी शर्तें होती हैं, जो हमने सत्यापित नहीं कीं।",
+      "answer_hinglish": "Online food bechne ke liye aam taur par seller ka valid FSSAI registration/licence chahiye, aur platform ki apni shartein hoti hain, jo humne verify nahi ki.",
+      "requirement_status": "CONDITIONAL",
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-030",
+      "faq_id": "ADD-MIS-011",
+      "question_hi": "आवेदन लंबित है, क्या उत्पादन शुरू कर सकता हूँ?",
+      "question_hinglish": "Application pending hai, kya production shuru kar sakta hoon?",
+      "informal_variants": [
+        "pehle kaam shuru kar du?"
+      ],
+      "answer_hi": "आम तौर पर नहीं। खाद्य व्यवसाय बिना FSSAI पंजीकरण/लाइसेंस के संचालित नहीं होना चाहिए। केवल वहीं शुरू करें जहाँ कोई स्पष्ट नियम (जैसे वैध पावती प्रमाणपत्र) अनुमति देता हो।",
+      "answer_hinglish": "Aam taur par nahi. Food business bina FSSAI registration/licence ke operate nahi hona chahiye. Sirf wahin shuru karein jahan koi clear rule (jaise valid Acknowledgement Certificate) permission deta ho.",
+      "requirement_status": "CONDITIONAL",
+      "official_sources": [
+        {
+          "id": "S07",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/EODB-Brochure-text.pdf"
+        },
+        {
+          "id": "S09",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2025/01/Best-Practice-01_Start-Your-Business-in-30-Days.pdf"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-031",
+      "faq_id": "ADD-CNF-005",
+      "question_hi": "FSSAI की असली फीस कितनी है?",
+      "question_hinglish": "FSSAI ki asli fees kitni hai?",
+      "informal_variants": [
+        "licence fees kitni lagti hai"
+      ],
+      "answer_hi": "केवल FoSCoS और आधिकारिक पात्रता मैट्रिक्स देखें। मैट्रिक्स में पंजीकरण ₹100 प्रति वर्ष है, और राज्य/केंद्रीय लाइसेंस की फीस कारोबार के प्रकार पर निर्भर है (कई विनिर्माण प्रकारों में राज्य ₹5,000 और केंद्रीय ₹7,500)। सभी के लिए एक आँकड़ा न मानें।",
+      "answer_hinglish": "Sirf FoSCoS aur official eligibility matrix dekhein. Matrix me registration Rs 100 per year hai, aur State/Central licence ki fees kind of business par depend karti hai (kai manufacturing kinds me State Rs 5,000 aur Central Rs 7,500). Sabke liye ek figure na maanein.",
+      "requirement_status": "CONDITIONAL",
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        },
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-032",
+      "faq_id": "ADD-CNF-009",
+      "question_hi": "क्या म.प्र. में दुकानें 24x7 खुल सकती हैं?",
+      "question_hinglish": "Kya MP me dukaanein 24x7 khul sakti hain?",
+      "informal_variants": [
+        "24 ghante dukan"
+      ],
+      "answer_hi": "अगस्त 2026 की समाचार रिपोर्टों में 'मध्य प्रदेश कार्यस्थल सशक्तिकरण संहिता 2026' का उल्लेख है। हमने आधिकारिक अधिसूचना नहीं पढ़ी, इसलिए श्रम विभाग से शर्तें पुष्टि होने तक इस पर भरोसा न करें।",
+      "answer_hinglish": "August 2026 ki news reports me 'Madhya Pradesh Workplace Empowerment Code 2026' ka zikr hai. Humne official notification nahi padhi, isliye Labour Department se shartein confirm hone tak is par bharosa na karein.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "official_sources": [
+        {
+          "id": "S20",
+          "url": "https://www.indiatvnews.com/madhya-pradesh/madhya-pradesh-allows-shops-hotels-restaurants-and-malls-to-stay-open-24x7-check-details-here-2026-08-13-1051288"
+        },
+        {
+          "id": "S24",
+          "url": "https://labour.mponline.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-033",
+      "faq_id": "ADD-DIS-001",
+      "question_hi": "मेरे जिले में किस दफ्तर से मिलना होगा?",
+      "question_hinglish": "Mere district me kis office se milna hoga?",
+      "informal_variants": [
+        "jila udyog kendra kahan"
+      ],
+      "answer_hi": "अधिकतर जिलों में मुख्य संपर्क: कलेक्टर कार्यालय, जिला व्यापार एवं उद्योग केंद्र, खाद्य सुरक्षा अधिकारी, म.प्र. प्रदूषण नियंत्रण मंडल का क्षेत्रीय/उप-क्षेत्रीय कार्यालय, श्रम विभाग, स्थानीय निकाय और बिजली वितरण कंपनी। पते और फोन नंबर यहाँ सत्यापित नहीं हैं; आधिकारिक जिला पोर्टल या INVEST पोर्टल से लें।",
+      "answer_hinglish": "Zyadatar districts me main contacts: Collector office, DTIC, Food Safety Officer, MPPCB regional/sub-regional office, Labour Department, local body aur bijli vitran company. Address aur phone number yahan verify nahi hain; official district portal ya INVEST portal se lein.",
+      "requirement_status": "INFORMATIONAL",
+      "official_sources": [
+        {
+          "id": "S06",
+          "url": "https://invest.mp.gov.in/"
+        },
+        {
+          "id": "S08",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/List-of-approvals-under-Act.pdf"
+        },
+        {
+          "id": "S15",
+          "url": "https://labour.mponline.gov.in/Portal/Services/Shram/DMS/Citizen/Display_Documents.aspx?Sid=18"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-034",
+      "faq_id": "ADD-PRO-006",
+      "question_hi": "मुझे कितनी सब्सिडी मिलेगी?",
+      "question_hinglish": "Mujhe kitni subsidy milegi?",
+      "informal_variants": [
+        "mp me food processing subsidy"
+      ],
+      "answer_hi": "राशि लागू नीति, स्थान, क्षेत्र, निवेश और रोजगार पर निर्भर है और बदल सकती है। INVEST पोर्टल का इंसेंटिव कैलकुलेटर और जिला व्यापार एवं उद्योग केंद्र/MPIDC अधिकारी से पूछें। हम राशि का अनुमान नहीं लगाएँगे।",
+      "answer_hinglish": "Amount applicable policy, location, sector, investment aur rozgar par depend karta hai aur badal sakta hai. INVEST portal ka incentive calculator aur DTIC/MPIDC officer se poochein. Hum amount ka andaza nahi lagayenge.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "official_sources": [],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-035",
+      "faq_id": "ADD-MIS-006",
+      "question_hi": "क्या FSSAI एक बार मिलने के बाद नवीनीकरण नहीं करना पड़ता?",
+      "question_hinglish": "Kya FSSAI ek baar milne ke baad renew nahi karna padta?",
+      "informal_variants": [
+        "fssai renewal kab"
+      ],
+      "answer_hi": "ऐसा मानकर न चलें। 2026 की कुछ टिप्पणियाँ स्थायी वैधता की दिशा में बदलाव का जिक्र करती हैं, पर आधिकारिक नियम और आपके लाइसेंस प्रकार पर इसके लागू होने की हमने पुष्टि नहीं की। FoSCoS डैशबोर्ड पर अपनी वैधता देखें।",
+      "answer_hinglish": "Aisa maan kar na chalein. 2026 ki kuch commentary perpetual validity ki taraf badlav ka zikr karti hain, par official rule aur aapke licence type par iske lagu hone ki humne pushti nahi ki. FoSCoS dashboard par apni validity dekhein.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "official_sources": [
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    },
+    {
+      "id": "ADD-HIN-036",
+      "faq_id": "ADD-UNR-003",
+      "question_hi": "पहले से राज्य लाइसेंस है, क्या ₹1.5 करोड़ की नई सीमा से कुछ बदलेगा?",
+      "question_hinglish": "Pehle se State licence hai, kya Rs 1.5 crore ki nayi limit se kuch badlega?",
+      "informal_variants": [
+        "purana licence downgrade"
+      ],
+      "answer_hi": "1 अप्रैल 2026 से श्रेणी की सीमाएँ बदलीं, इसलिए ₹1.5 करोड़ तक टर्नओवर अब पंजीकरण श्रेणी में आता है। मौजूदा राज्य लाइसेंसधारकों का क्या होगा, यह हमने सत्यापित नहीं किया। बदलाव से पहले FoSCoS डैशबोर्ड और FSSAI सूचनाएँ देखें।",
+      "answer_hinglish": "1 April 2026 se category limits badli, isliye Rs 1.5 crore tak turnover ab registration category me aata hai. Maujooda State licence holders ka kya hoga, ye humne verify nahi kiya. Badlav se pehle FoSCoS dashboard aur FSSAI advisories dekhein.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "official_sources": [
+        {
+          "id": "S01",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf"
+        },
+        {
+          "id": "S02",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf"
+        },
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "review_note": "Machine-drafted; needs review by a native Hindi speaker and the department before public release"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "licence / licence",
+      "hi": "लाइसेंस / अनुज्ञप्ति",
+      "variants": "licence, license"
+    },
+    {
+      "en": "registration",
+      "hi": "पंजीकरण / रजिस्ट्रेशन",
+      "variants": "registration"
+    },
+    {
+      "en": "NOC",
+      "hi": "अनापत्ति प्रमाणपत्र",
+      "variants": "NOC"
+    },
+    {
+      "en": "consent to establish",
+      "hi": "स्थापना की सहमति",
+      "variants": "CTE, consent to establish"
+    },
+    {
+      "en": "consent to operate",
+      "hi": "संचालन की सहमति",
+      "variants": "CTO, consent to operate"
+    },
+    {
+      "en": "turnover",
+      "hi": "वार्षिक कारोबार / टर्नओवर",
+      "variants": "turnover"
+    },
+    {
+      "en": "shops and establishment",
+      "hi": "दुकान एवं स्थापना",
+      "variants": "S&E, dukan aur sthapna"
+    },
+    {
+      "en": "factory",
+      "hi": "कारखाना / फैक्ट्री",
+      "variants": "factory"
+    },
+    {
+      "en": "pollution control board",
+      "hi": "प्रदूषण नियंत्रण मंडल",
+      "variants": "MPPCB, pollution board"
+    },
+    {
+      "en": "municipal corporation",
+      "hi": "नगर निगम",
+      "variants": "nagar nigam"
+    },
+    {
+      "en": "gram panchayat",
+      "hi": "ग्राम पंचायत",
+      "variants": "gram panchayat"
+    },
+    {
+      "en": "district trade and industry centre",
+      "hi": "जिला व्यापार एवं उद्योग केंद्र",
+      "variants": "DTIC, jila udyog kendra"
+    },
+    {
+      "en": "food safety officer",
+      "hi": "खाद्य सुरक्षा अधिकारी",
+      "variants": "FSO"
+    },
+    {
+      "en": "single window",
+      "hi": "एकल खिड़की",
+      "variants": "single window"
+    },
+    {
+      "en": "appeal",
+      "hi": "अपील",
+      "variants": "appeal"
+    },
+    {
+      "en": "deemed approval",
+      "hi": "मानित स्वीकृति",
+      "variants": "deemed approval"
+    },
+    {
+      "en": "labour department",
+      "hi": "श्रम विभाग",
+      "variants": "labour department"
+    },
+    {
+      "en": "Collector",
+      "hi": "कलेक्टर / जिलाधीश",
+      "variants": "Collector, DM"
+    }
+  ]
+}

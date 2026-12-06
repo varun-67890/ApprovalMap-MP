@@ -1,0 +1,2551 @@
+{
+  "meta": {
+    "project": "ApprovalMap MP",
+    "as_of": "2026-12-06",
+    "scope": "Additional knowledge base (gap-filling). Existing FAQ database was NOT available to this run; see related_existing handling.",
+    "id_scheme": "ADD-<CAT>-NNN; related_existing.record_ids left empty for later join on topic_keys",
+    "status_values": [
+      "REQUIRED",
+      "CONDITIONAL",
+      "NEEDS_VERIFICATION",
+      "NOT_APPLICABLE",
+      "INFORMATIONAL"
+    ]
+  },
+  "count": 73,
+  "faqs": [
+    {
+      "id": "ADD-RUR-001",
+      "category": "rural_urban",
+      "question_en": "Does a food unit in a village need FSSAI registration or licence like a city unit?",
+      "answer_en": "Yes. FSSAI rules depend on what the business does and its annual turnover, not on whether it is in a village or a city. From 1 April 2026: registration up to Rs 1.5 crore turnover, State licence above Rs 1.5 crore up to Rs 50 crore, Central licence above Rs 50 crore. Some activities need a different category regardless of turnover (check the FoSCoS eligibility matrix).",
+      "requirement_status": "REQUIRED",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to any food business operator, rural or urban",
+        "Category depends on activity and turnover"
+      ],
+      "clarifying_question_ids": [
+        "PRF-001",
+        "PRF-007",
+        "PRF-012"
+      ],
+      "official_sources": [
+        {
+          "id": "S01",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf"
+        },
+        {
+          "id": "S02",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf"
+        },
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        },
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P01",
+          "label": "FoSCoS - FSSAI licensing and registration portal",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "fssai.categories",
+          "rural_urban"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-CNF-001",
+        "ADD-MIS-005"
+      ],
+      "escalate_to": null,
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-RUR-002",
+      "category": "rural_urban",
+      "question_en": "Who gives local permission (trade licence / NOC) in a village versus a city?",
+      "answer_en": "In cities this is usually the Municipal Corporation, Municipal Council or Nagar Parishad; in villages it is usually the Gram Panchayat or Janpad Panchayat. Which local permissions your business actually needs, and their fees and forms, were not verified in this research. Ask your local body office or the District Trade & Industry Centre before relying on any answer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Depends on local body type and the local body's own bye-laws"
+      ],
+      "clarifying_question_ids": [
+        "PRF-011",
+        "PRF-012",
+        "PRF-013"
+      ],
+      "official_sources": [
+        {
+          "id": "S08",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/List-of-approvals-under-Act.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "local_body.trade_licence"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-DIS-001"
+      ],
+      "escalate_to": "local body / DTIC",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-RUR-003",
+      "category": "rural_urban",
+      "question_en": "Is building permission different for rural and urban plots?",
+      "answer_en": "Building permission is governed by the MP Nagar tatha Gram Nivesh Adhiniyam, 1973 and Bhumi Vikas Niyam, 2012, and the authority differs by location: urban development bodies, panchayat/rural development bodies, or the industrial-area authority (MPIDC / MSME department) inside industrial areas. The state's 2023 simplification Act lists building permission in notified industrial areas among exempted approvals.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Differs by planning area vs non-planning area and by industrial area",
+        "Exemption only in notified industrial areas for eligible units"
+      ],
+      "clarifying_question_ids": [
+        "PRF-012",
+        "PRF-015",
+        "PRF-016",
+        "PRF-046"
+      ],
+      "official_sources": [
+        {
+          "id": "S07",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/EODB-Brochure-text.pdf"
+        },
+        {
+          "id": "S08",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/List-of-approvals-under-Act.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "building_permission"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-EXC-003"
+      ],
+      "escalate_to": "local body / town planning office",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-RUR-004",
+      "category": "rural_urban",
+      "question_en": "My plot is agricultural land. Can I set up a processing unit on it?",
+      "answer_en": "Not automatically. Land use rules apply and conversion/diversion of agricultural land for industrial use is handled through the revenue administration. The exact process, charges and eligibility were not verified in this research. Confirm with the Tehsildar / Collector office or a qualified land lawyer before buying or building.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies when land record shows agricultural use"
+      ],
+      "clarifying_question_ids": [
+        "PRF-015",
+        "PRF-014"
+      ],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "land_use.diversion"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-PRO-005"
+      ],
+      "escalate_to": "revenue department / lawyer",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-RUR-005",
+      "category": "rural_urban",
+      "question_en": "Is pollution-control requirement different for a rural unit?",
+      "answer_en": "No. Pollution Control Board categories (Red, Orange, Green, White) depend on the industry type and pollution potential, not on rural or urban location. White category industries are exempt from Consent to Establish and Consent to Operate; all other categories need consent. Whether your exact activity is White needs checking with the MP Pollution Control Board.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies if the activity is not on the White category list"
+      ],
+      "clarifying_question_ids": [
+        "PRF-001",
+        "PRF-022",
+        "PRF-025"
+      ],
+      "official_sources": [
+        {
+          "id": "S17",
+          "url": "https://eparlib.sansad.in/bitstream/123456789/2986200/1/AS288_gUTqy2.pdf"
+        },
+        {
+          "id": "S18",
+          "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/22.1.25%20OA%20215-ATR%2C%20VKT.pdf"
+        },
+        {
+          "id": "P06",
+          "url": "https://mppcb.mp.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P06",
+          "label": "MP Pollution Control Board",
+          "url": "https://mppcb.mp.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "pcb.consent"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-EXC-001",
+        "ADD-CNF-004"
+      ],
+      "escalate_to": "MPPCB regional office",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-RUR-006",
+      "category": "rural_urban",
+      "question_en": "Is electricity connection or tariff different for a rural processing unit?",
+      "answer_en": "Not verified. Electricity supply is by the distribution company for your area and tariff category depends on load and use. Ask the local distribution company office; do not assume agricultural tariff applies to a processing unit.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Depends on load, use and distribution company"
+      ],
+      "clarifying_question_ids": [
+        "PRF-028",
+        "PRF-011"
+      ],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "electricity.connection"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "electricity distribution company",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-RUR-007",
+      "category": "rural_urban",
+      "question_en": "Do I need water or groundwater permission for a rural unit?",
+      "answer_en": "Not verified in this research. Industrial use of groundwater may need permission and a wastewater plan depending on the activity. Ask the Pollution Control Board and the water/groundwater authority for your district.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies if the unit draws groundwater or discharges effluent"
+      ],
+      "clarifying_question_ids": [
+        "PRF-027",
+        "PRF-025"
+      ],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "water.groundwater"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "MPPCB / groundwater authority",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-UNR-001",
+      "category": "existing_unregistered",
+      "question_en": "I have been running a food unit for years without FSSAI. What should I do?",
+      "answer_en": "Apply for the correct category now through FoSCoS (registration, State licence or Central licence depending on activity and turnover). Running without one is not allowed for a food business. What penalty, if any, applies to past operation was not verified and depends on facts; talk to the Food Safety Officer or a lawyer before you apply if you have received any notice.",
+      "requirement_status": "REQUIRED",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to any food business",
+        "Penalty exposure depends on facts and has not been verified"
+      ],
+      "clarifying_question_ids": [
+        "PRF-005",
+        "PRF-006",
+        "PRF-007",
+        "PRF-045"
+      ],
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        },
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P01",
+          "label": "FoSCoS - FSSAI licensing and registration portal",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "fssai.unregistered"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-UNR-002"
+      ],
+      "escalate_to": "Food Safety Officer / lawyer if notice received",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-UNR-002",
+      "category": "existing_unregistered",
+      "question_en": "Will I be fined if I register late?",
+      "answer_en": "I cannot say. Whether a late-registration charge or penalty applies, and how much, depends on the law, the authority and your case, and I have not verified a rule for it. Ask the licensing authority in writing and keep the reply.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies to any late registration"
+      ],
+      "clarifying_question_ids": [
+        "PRF-006"
+      ],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "penalties.late_registration"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-PRO-004"
+      ],
+      "escalate_to": "licensing authority / lawyer",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-UNR-003",
+      "category": "existing_unregistered",
+      "question_en": "I already hold an FSSAI State licence from before April 2026. Does the new Rs 1.5 crore limit change anything for me?",
+      "answer_en": "The category limits changed from 1 April 2026, so a unit with turnover up to Rs 1.5 crore now falls in the registration category. Whether existing State licence holders are moved, can downgrade, or must act was not verified. Check your FoSCoS dashboard and the FSSAI advisories before changing anything.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to licence holders with turnover up to Rs 1.5 crore"
+      ],
+      "clarifying_question_ids": [
+        "PRF-007",
+        "PRF-045"
+      ],
+      "official_sources": [
+        {
+          "id": "S01",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf"
+        },
+        {
+          "id": "S02",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf"
+        },
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P01",
+          "label": "FoSCoS - FSSAI licensing and registration portal",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "fssai.categories",
+          "fssai.transition"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-CNF-001"
+      ],
+      "escalate_to": "FSSAI / FoSCoS helpdesk",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-UNR-004",
+      "category": "existing_unregistered",
+      "question_en": "My Shops & Establishment registration lapsed or I never did it. What now?",
+      "answer_en": "MP S&E registration is done online on the Labour Department's Shram Seva portal, and online registration was made mandatory by the 2025 Second Amendment Act. Check the portal for your status and the current process. Note the Labour Commissioner has circulated that auto-generated registrations based on incorrect or false documents can be cancelled, so verify yours is genuine and visible on the portal.",
+      "requirement_status": "REQUIRED",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to shops/commercial establishments; factories may fall under other labour law",
+        "Fee and timeline not verified"
+      ],
+      "clarifying_question_ids": [
+        "PRF-001",
+        "PRF-018"
+      ],
+      "official_sources": [
+        {
+          "id": "S16",
+          "url": "https://www.scconline.com/blog/post/2025/12/19/madhya-pradesh-shops-and-establishments-second-amendment-2025-explained/"
+        },
+        {
+          "id": "S19",
+          "url": "https://labour.mponline.gov.in/Portal/Services/Shram/DMS/Citizen/Display_Documents.aspx?Sid=4"
+        },
+        {
+          "id": "S24",
+          "url": "https://labour.mponline.gov.in/"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "labour.shops_establishment"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-CNF-008"
+      ],
+      "escalate_to": "Labour Department",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-UNR-005",
+      "category": "existing_unregistered",
+      "question_en": "I run a unit and never took pollution board consent. Is that a problem?",
+      "answer_en": "It depends on your category. White category industries are exempt from consent. All other categories need Consent to Operate. Pollution control boards can and do issue closure directions, and such directions have been appealed to the National Green Tribunal. Find your category first, then talk to the MPPCB regional office; consider legal advice before approaching if you have had an inspection or notice.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Not applicable if White category",
+        "Required for Red, Orange, Green"
+      ],
+      "clarifying_question_ids": [
+        "PRF-001",
+        "PRF-022",
+        "PRF-023",
+        "PRF-025"
+      ],
+      "official_sources": [
+        {
+          "id": "S17",
+          "url": "https://eparlib.sansad.in/bitstream/123456789/2986200/1/AS288_gUTqy2.pdf"
+        },
+        {
+          "id": "S18",
+          "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/22.1.25%20OA%20215-ATR%2C%20VKT.pdf"
+        },
+        {
+          "id": "P06",
+          "url": "https://mppcb.mp.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P06",
+          "label": "MP Pollution Control Board",
+          "url": "https://mppcb.mp.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "pcb.consent",
+          "pcb.unregistered"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-REJ-005",
+        "ADD-EXC-001"
+      ],
+      "escalate_to": "MPPCB / environmental lawyer",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-UNR-006",
+      "category": "existing_unregistered",
+      "question_en": "Can my already-running unit use the 3-year approval exemption under the state's 2023 Act?",
+      "answer_en": "Not clear. The exemption is described for units in notified industrial areas that file an Intention to Invest and receive an Acknowledgement Certificate, and the brochure wording on whether already-operating units qualify is not settled. Ask MPIDC / the DTIC before assuming you qualify.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Notified industrial areas only",
+        "Eligibility of already-operating units unverified"
+      ],
+      "clarifying_question_ids": [
+        "PRF-005",
+        "PRF-016"
+      ],
+      "official_sources": [
+        {
+          "id": "S07",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/EODB-Brochure-text.pdf"
+        },
+        {
+          "id": "S22",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2025/01/Best-Practice-02_Exemption-to-Industries-from-taking-approvals-for-a-period-of-3-years.pdf"
+        },
+        {
+          "id": "S06",
+          "url": "https://invest.mp.gov.in/"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "mp_eodb_act_2023"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-EXC-003",
+        "ADD-MIS-009"
+      ],
+      "escalate_to": "MPIDC / DTIC",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-UNR-007",
+      "category": "existing_unregistered",
+      "question_en": "Can I run a small processing unit from my home or a shop below a residential flat?",
+      "answer_en": "FSSAI treats the premises as part of the licence/registration, and local zoning and building rules may restrict industrial activity in residential areas. I have not verified MP's zoning rule for home-based processing. Ask the local body / town planning office and tell the FSO your premises type when applying.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Depends on zoning of the premises"
+      ],
+      "clarifying_question_ids": [
+        "PRF-014",
+        "PRF-015"
+      ],
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "land_use.residential"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-RUR-003"
+      ],
+      "escalate_to": "local body / town planning",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-CHG-001",
+      "category": "changes",
+      "question_en": "I am moving my unit to a new address. Do my registrations move with me?",
+      "answer_en": "Do not assume so. FSSAI licences are issued for a specific premises, so a new premises generally needs its own registration/licence or a modification process on FoSCoS. GST, labour, pollution consent and local permissions each have their own address-change process which was not verified here.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies when premises change"
+      ],
+      "clarifying_question_ids": [
+        "PRF-037",
+        "PRF-035",
+        "PRF-034"
+      ],
+      "official_sources": [
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        },
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P01",
+          "label": "FoSCoS - FSSAI licensing and registration portal",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "changes.relocation"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-CHG-002"
+      ],
+      "escalate_to": "each issuing authority",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-CHG-002",
+      "category": "changes",
+      "question_en": "I want to expand capacity or add machines. What do I need to recheck?",
+      "answer_en": "Recheck: (1) FSSAI category if turnover or activity changes; (2) pollution board consent, because capacity or investment growth can change the consent type and an amendment/expansion consent may be needed; (3) labour thresholds if worker numbers cross factory limits (20 with power / 40 without); (4) fire and building permission for new construction; (5) electricity load. Rules and timelines for each in MP were not fully verified.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies when capacity, workers, building or process changes"
+      ],
+      "clarifying_question_ids": [
+        "PRF-037",
+        "PRF-009",
+        "PRF-018",
+        "PRF-022"
+      ],
+      "official_sources": [
+        {
+          "id": "S11",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf"
+        },
+        {
+          "id": "S17",
+          "url": "https://eparlib.sansad.in/bitstream/123456789/2986200/1/AS288_gUTqy2.pdf"
+        },
+        {
+          "id": "S13",
+          "url": "https://www.mondaq.com/india/employment-litigation-tribunals/1734428/elb-e-bulletin-december-2025-%7c-volume-vii-%7c-issue-xii"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "changes.expansion"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-MUL-001"
+      ],
+      "escalate_to": "MPPCB / labour dept",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-CHG-003",
+      "category": "changes",
+      "question_en": "I am converting my proprietorship to a company/LLP/partnership. Do I get new licences?",
+      "answer_en": "A new legal entity generally has to obtain or transfer its own registrations; each licence (FSSAI, GST, Udyam, labour, pollution consent) has its own rule for change of constitution and I have not verified them. Plan with a CA/company secretary before you convert so that you do not operate in a gap.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies when the legal entity changes"
+      ],
+      "clarifying_question_ids": [
+        "PRF-004",
+        "PRF-037"
+      ],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "changes.ownership"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-PRO-003"
+      ],
+      "escalate_to": "CA / company secretary",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-CHG-004",
+      "category": "changes",
+      "question_en": "The business owner has died. How do the heirs continue the unit?",
+      "answer_en": "This needs legal and professional help. Transfer of licences and registrations to legal heirs is authority-specific and was not verified. Do not let licences lapse silently; contact each issuing office and a lawyer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies to death of proprietor/partner/director"
+      ],
+      "clarifying_question_ids": [
+        "PRF-037"
+      ],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "changes.death"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "lawyer / CA",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-CHG-005",
+      "category": "changes",
+      "question_en": "How do I close or shut down my unit properly?",
+      "answer_en": "Closure usually means surrendering or cancelling each registration separately: FSSAI, GST, S&E (the Labour portal can update or cancel registration), pollution consent intimation, labour/EPF/ESI wind-up, electricity disconnection and local body. Process, forms and dues for each in MP were not fully verified. Settle dues and returns first and keep proof of each closure.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies when permanently closing"
+      ],
+      "clarifying_question_ids": [
+        "PRF-037",
+        "PRF-035"
+      ],
+      "official_sources": [
+        {
+          "id": "S24",
+          "url": "https://labour.mponline.gov.in/"
+        },
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P01",
+          "label": "FoSCoS - FSSAI licensing and registration portal",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "changes.closure"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-PRO-003"
+      ],
+      "escalate_to": "CA / each authority",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-CHG-006",
+      "category": "changes",
+      "question_en": "My agro-processing unit runs only a few months a year. Can I pause my licences?",
+      "answer_en": "Do not assume seasonal operation pauses compliance. Licence validity, renewals and returns usually continue while the licence is live. Whether a seasonal-use arrangement exists for a specific licence was not verified; ask the issuing authority.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies to seasonal units"
+      ],
+      "clarifying_question_ids": [
+        "PRF-001",
+        "PRF-006"
+      ],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "changes.seasonal"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "issuing authority",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-CHG-007",
+      "category": "changes",
+      "question_en": "I want to add a new product. Is my current FSSAI licence enough?",
+      "answer_en": "Check that the new product falls under the kind of business and product categories on your licence or registration. If not, a modification or a different licence may be needed. Special categories (for example meat, fish, dairy, edible oil) can change the licence type; see the FoSCoS eligibility matrix.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies when product line changes"
+      ],
+      "clarifying_question_ids": [
+        "PRF-002",
+        "PRF-003",
+        "PRF-045"
+      ],
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        },
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P01",
+          "label": "FoSCoS - FSSAI licensing and registration portal",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "changes.new_product",
+          "fssai.categories"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-MUL-005"
+      ],
+      "escalate_to": "FSO / FoSCoS helpdesk",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-CHG-008",
+      "category": "changes",
+      "question_en": "I changed my business name or the authorised signatory. What must I update?",
+      "answer_en": "Update every registration that carries the name or signatory (FSSAI, GST, Udyam, labour, pollution consent, bank and utility accounts). Each has its own modification process which I have not verified.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies when name or signatory changes"
+      ],
+      "clarifying_question_ids": [
+        "PRF-037",
+        "PRF-035"
+      ],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "changes.name_change"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "issuing authorities",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-REJ-001",
+      "category": "rejection_delay_appeal",
+      "question_en": "My application was rejected. What should I do?",
+      "answer_en": "Read the rejection reason and the order carefully; most rejections are for missing or mismatched documents and can be corrected and re-submitted. If you disagree with the decision, the order or the Act usually names an appeal authority and a time limit; check it immediately because limits can be short. Keep all receipts and screenshots.",
+      "requirement_status": "INFORMATIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Appeal path differs by department"
+      ],
+      "clarifying_question_ids": [
+        "PRF-036"
+      ],
+      "official_sources": [
+        {
+          "id": "S21",
+          "url": "https://invest.mp.gov.in/old_portal/wp-content/uploads/2021/06/Service.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "rejection.reapply"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-REJ-003",
+        "ADD-REJ-005"
+      ],
+      "escalate_to": "issuing authority / lawyer for appeal",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-REJ-002",
+      "category": "rejection_delay_appeal",
+      "question_en": "The department is taking longer than the stated time. Is it deemed approved?",
+      "answer_en": "Only for services where deemed approval is actually provided. MP's single-window reforms describe deemed approvals and auto-generation for some services, and the state Public Service Guarantee Act timelines apply to notified services. Do not assume deemed approval and do not start regulated activity on that basis without checking the specific service's rule.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to services covered by deemed approval or a guaranteed timeline"
+      ],
+      "clarifying_question_ids": [
+        "PRF-036"
+      ],
+      "official_sources": [
+        {
+          "id": "S09",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2025/01/Best-Practice-01_Start-Your-Business-in-30-Days.pdf"
+        },
+        {
+          "id": "S21",
+          "url": "https://invest.mp.gov.in/old_portal/wp-content/uploads/2021/06/Service.pdf"
+        },
+        {
+          "id": "S10",
+          "url": "https://teamleaseregtech.com/updates/article/60599/madhya-pradesh-ease-of-doing-business-rules-2026"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "delay.deemed_approval"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-MIS-011"
+      ],
+      "escalate_to": "INVEST portal / DIFC",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-REJ-003",
+      "category": "rejection_delay_appeal",
+      "question_en": "Where can I complain if my application is stuck?",
+      "answer_en": "Start with the officer or the portal's query/grievance option, then escalate to the next authority. The 2026 MP Ease of Doing Business Rules describe a grievance redressal mechanism and District Investment Facilitation Committees; I have not read the final rules text. Keep dated written proof of every follow-up.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies to stuck or delayed applications"
+      ],
+      "clarifying_question_ids": [
+        "PRF-036"
+      ],
+      "official_sources": [
+        {
+          "id": "S10",
+          "url": "https://teamleaseregtech.com/updates/article/60599/madhya-pradesh-ease-of-doing-business-rules-2026"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "grievance.escalation"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-REJ-002"
+      ],
+      "escalate_to": "DIFC / MPIDC",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-REJ-004",
+      "category": "rejection_delay_appeal",
+      "question_en": "My FSSAI application shows 'query raised'. What does that mean?",
+      "answer_en": "The officer has asked for corrections or more documents. Respond on FoSCoS within the stated time and attach what is asked; ignoring it can lead to rejection. If you do not understand the query, contact the Food Safety Officer.",
+      "requirement_status": "INFORMATIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to FoSCoS applications"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P01",
+          "label": "FoSCoS - FSSAI licensing and registration portal",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "fssai.query"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "Food Safety Officer",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-REJ-005",
+      "category": "rejection_delay_appeal",
+      "question_en": "The pollution board issued a closure or refusal order. Can I appeal?",
+      "answer_en": "Yes, such orders have been appealed to the National Green Tribunal, and statutory appeal routes exist, but time limits are strict and I have not verified the exact limit or forum for your order. Take legal advice at once and read the order for the stated appeal route.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to orders under the Water/Air Acts"
+      ],
+      "clarifying_question_ids": [
+        "PRF-036"
+      ],
+      "official_sources": [
+        {
+          "id": "S18",
+          "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/22.1.25%20OA%20215-ATR%2C%20VKT.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pcb.appeal"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-PRO-004"
+      ],
+      "escalate_to": "environmental lawyer",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-REJ-006",
+      "category": "rejection_delay_appeal",
+      "question_en": "Can I use RTI to find out why my file is pending?",
+      "answer_en": "Yes. The Right to Information Act, 2005 lets you ask a public authority for file status and the reasons recorded. Use the department's PIO. Fee and mode in MP were not verified here.",
+      "requirement_status": "INFORMATIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to government departments"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "rti"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": null,
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-REJ-007",
+      "category": "rejection_delay_appeal",
+      "question_en": "An official is asking me for money to clear my file. What should I do?",
+      "answer_en": "Do not pay. Record dates, names and what was asked, and report it to the department's vigilance cell or the state anti-corruption authorities. The specific MP contact channels were not verified here.",
+      "requirement_status": "INFORMATIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to any bribery demand"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "corruption.reporting"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "anti-corruption authority",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-MUL-001",
+      "category": "multiple_activities",
+      "question_en": "I manufacture and also sell directly from the same premises. How many licences?",
+      "answer_en": "Not settled. FoSCoS records one or more 'kinds of business' per premises, but whether one licence covers both and how turnover is counted was not verified. Declare both activities honestly when applying and ask the Food Safety Officer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies to premises with more than one activity"
+      ],
+      "clarifying_question_ids": [
+        "PRF-033",
+        "PRF-007"
+      ],
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        },
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P01",
+          "label": "FoSCoS - FSSAI licensing and registration portal",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "multi_activity.same_premises"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-MUL-005"
+      ],
+      "escalate_to": "Food Safety Officer",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-MUL-002",
+      "category": "multiple_activities",
+      "question_en": "I have two units in different places. Does one licence cover both?",
+      "answer_en": "No, assume not. FSSAI licensing is issued per premises, and pollution consent, factory/labour and local permissions are also per unit. Treat each location as needing its own checks.",
+      "requirement_status": "REQUIRED",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to more than one premises"
+      ],
+      "clarifying_question_ids": [
+        "PRF-034"
+      ],
+      "official_sources": [
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P01",
+          "label": "FoSCoS - FSSAI licensing and registration portal",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "multi_activity.multi_location"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-CHG-001"
+      ],
+      "escalate_to": "each authority",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-MUL-003",
+      "category": "multiple_activities",
+      "question_en": "I process food and also want to export. What changes?",
+      "answer_en": "Export can change your FSSAI category (the eligibility matrix has a row for 100% export oriented units) and adds export registrations. Export-specific rules were not researched; use DGFT and the relevant export promotion body.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies if exporting"
+      ],
+      "clarifying_question_ids": [
+        "PRF-031",
+        "PRF-032"
+      ],
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "export"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-PRO-008"
+      ],
+      "escalate_to": "DGFT / export body",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-MUL-004",
+      "category": "multiple_activities",
+      "question_en": "I farm and also process my own produce. Do farming and processing need different permissions?",
+      "answer_en": "Primary farming and processing are different activities. Processing, packing or selling food may attract FSSAI and other rules even if the raw produce is your own. Exact treatment of farmer-processors was not verified; tell the FSO both activities.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies to farmer-processors"
+      ],
+      "clarifying_question_ids": [
+        "PRF-001",
+        "PRF-033",
+        "PRF-050"
+      ],
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "agro.farmer_processor"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-MUL-001"
+      ],
+      "escalate_to": "Food Safety Officer / agriculture dept",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-MUL-005",
+      "category": "multiple_activities",
+      "question_en": "How is turnover counted if I have several products or activities?",
+      "answer_en": "Not verified. Do not split turnover across products to stay below a limit; use total turnover of the food business at the premises as the safe approach and confirm with the FSO. FSSAI thresholds are on annual turnover.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies near threshold boundaries"
+      ],
+      "clarifying_question_ids": [
+        "PRF-007",
+        "PRF-008",
+        "PRF-033"
+      ],
+      "official_sources": [
+        {
+          "id": "S01",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "fssai.turnover_counting"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-EXC-005"
+      ],
+      "escalate_to": "Food Safety Officer / CA",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-MUL-006",
+      "category": "multiple_activities",
+      "question_en": "I do contract manufacturing/packing for another brand. Who needs which licence?",
+      "answer_en": "Both the manufacturing premises and the brand owner may have obligations, and labelling shows who manufactured and who marketed. Exact split was not verified. Get the FSSAI position in writing before starting.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies to job work / third-party manufacturing"
+      ],
+      "clarifying_question_ids": [
+        "PRF-030"
+      ],
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "contract_manufacturing"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "Food Safety Officer",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-MUL-007",
+      "category": "multiple_activities",
+      "question_en": "I also sell my food products online. Anything extra?",
+      "answer_en": "Selling food online generally requires a valid FSSAI registration/licence of the seller and the platform's own requirements. Platform rules were not verified; check with the platform and FoSCoS.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to online sellers"
+      ],
+      "clarifying_question_ids": [
+        "PRF-039",
+        "PRF-029"
+      ],
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "ecommerce"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "platform / FSO",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-CNF-001",
+      "category": "conflicting_outdated",
+      "question_en": "Websites say Rs 12 lakh and Rs 20 crore for FSSAI. Others say Rs 1.5 crore and Rs 50 crore. Which is right?",
+      "answer_en": "From 1 April 2026 the official limits are: Registration up to Rs 1.5 crore, State licence above Rs 1.5 crore up to Rs 50 crore, Central licence above Rs 50 crore (FSSAI orders of 13 and 27 March 2026). The Rs 12 lakh / Rs 20 crore limits are the older ones and many sites have not updated. A state government has challenged the new rules in court, so recheck FSSAI/FoSCoS before applying.",
+      "requirement_status": "REQUIRED",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies from 1 April 2026"
+      ],
+      "clarifying_question_ids": [
+        "PRF-007"
+      ],
+      "official_sources": [
+        {
+          "id": "S01",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf"
+        },
+        {
+          "id": "S02",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf"
+        },
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        },
+        {
+          "id": "S04",
+          "url": "https://fssai.gov.in/upload/uploadfiles/files/Press%20Release_FSSAI%20Reforms_130326.pdf"
+        },
+        {
+          "id": "S05",
+          "url": "https://www.business-standard.com/industry/news/maharashtra-government-bombay-hc-fssai-food-safety-regulations-india-rules-126110300975_1.html"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "fssai.categories"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-UNR-003"
+      ],
+      "escalate_to": null,
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-CNF-002",
+      "category": "conflicting_outdated",
+      "question_en": "I read that a factory means 10 workers. Others say 20. Which applies in MP?",
+      "answer_en": "National OSH Code materials say the factory licence threshold rose from 10 to 20 workers with power and from 20 to 40 without power, and a law-firm summary reports the MP Labour Laws Amendment Act 2025 sets the same limits. At the same time the MP labour department's notification list still shows an order under the Factories Act dated 27 March 2026 and state rules under the Codes were only in draft in January 2026. I cannot tell you definitively which instrument governs your unit today; confirm with the MP Labour Department / Industrial Health & Safety office.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to units near 10/20/40 worker limits"
+      ],
+      "clarifying_question_ids": [
+        "PRF-018",
+        "PRF-019"
+      ],
+      "official_sources": [
+        {
+          "id": "S11",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf"
+        },
+        {
+          "id": "S13",
+          "url": "https://www.mondaq.com/india/employment-litigation-tribunals/1734428/elb-e-bulletin-december-2025-%7c-volume-vii-%7c-issue-xii"
+        },
+        {
+          "id": "S15",
+          "url": "https://labour.mponline.gov.in/Portal/Services/Shram/DMS/Citizen/Display_Documents.aspx?Sid=18"
+        },
+        {
+          "id": "S23",
+          "url": "https://www.khaitanco.com/sites/default/files/2026-02/ELB%20Bulletin-January%202026.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "labour.factory_threshold"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-EXC-008"
+      ],
+      "escalate_to": "Labour Dept / Industrial Health & Safety",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-CNF-003",
+      "category": "conflicting_outdated",
+      "question_en": "The INVEST portal has old PDFs and a new portal. Which timelines can I trust?",
+      "answer_en": "Use the live INVEST portal and the latest notified rules. Older documents (such as the 2021 service-timeline sheet and sector guides) may be outdated, and the 2026 Ease of Doing Business Rules may change procedures. When sources differ, say so and verify with MPIDC.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to any timeline question"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [
+        {
+          "id": "S06",
+          "url": "https://invest.mp.gov.in/"
+        },
+        {
+          "id": "S21",
+          "url": "https://invest.mp.gov.in/old_portal/wp-content/uploads/2021/06/Service.pdf"
+        },
+        {
+          "id": "S10",
+          "url": "https://teamleaseregtech.com/updates/article/60599/madhya-pradesh-ease-of-doing-business-rules-2026"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "timelines"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "MPIDC",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-CNF-004",
+      "category": "conflicting_outdated",
+      "question_en": "A search shows mpcb.gov.in. Is that the MP Pollution Control Board?",
+      "answer_en": "No. mpcb.gov.in is the Maharashtra Pollution Control Board. Madhya Pradesh's board is MPPCB; confirm its official domain before using any form or fee list. Never use Maharashtra's categories, fees or timelines for an MP unit.",
+      "requirement_status": "INFORMATIONAL",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to any pollution-board search"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [
+        {
+          "id": "P06",
+          "url": "https://mppcb.mp.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P06",
+          "label": "MP Pollution Control Board",
+          "url": "https://mppcb.mp.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "pcb.name_confusion"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-RUR-005"
+      ],
+      "escalate_to": null,
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-CNF-005",
+      "category": "conflicting_outdated",
+      "question_en": "Different sites show different FSSAI fees. What is the real fee?",
+      "answer_en": "Use only the FoSCoS fee display and the official eligibility matrix. The matrix shows Registration Rs 100 per year, and State/Central licence fees depending on the kind of business (for example Rs 5,000 State and Rs 7,500 Central for several manufacturing kinds). Other kinds differ, so do not quote a single figure for all.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Fee depends on kind of business and licence type"
+      ],
+      "clarifying_question_ids": [
+        "PRF-002",
+        "PRF-007"
+      ],
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        },
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P01",
+          "label": "FoSCoS - FSSAI licensing and registration portal",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "fssai.fees"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-CNF-001"
+      ],
+      "escalate_to": null,
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-CNF-006",
+      "category": "conflicting_outdated",
+      "question_en": "The official website is down or the page has moved. What do I do?",
+      "answer_en": "Say so honestly: I cannot confirm that information right now. Try the portal later, use the department's helpline/office, and do not rely on third-party copies for fees, forms or deadlines.",
+      "requirement_status": "INFORMATIONAL",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies when a source is unavailable"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "source_unavailable"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": null,
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-CNF-007",
+      "category": "conflicting_outdated",
+      "question_en": "The officer told me something different from the website. Whom do I follow?",
+      "answer_en": "Ask for the instruction in writing with the rule, order or circular number. Where an official instruction conflicts with the published rule, escalate to the next authority and keep records; do not just follow either blindly.",
+      "requirement_status": "INFORMATIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to oral instructions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "official_conflict"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-REJ-003"
+      ],
+      "escalate_to": "next authority",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-CNF-008",
+      "category": "conflicting_outdated",
+      "question_en": "Are the MP labour rules under the new Labour Codes final yet?",
+      "answer_en": "Central rules under the four Codes were notified on 8 May 2026. MP released draft rules around January 2026 and also passed its own Labour Laws Amendment Act in November 2025; I have not confirmed whether MP's final rules are notified. Check the MP Labour Department notification list.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to labour compliance questions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [
+        {
+          "id": "S14",
+          "url": "https://www.legal500.com/developments/?p=56472"
+        },
+        {
+          "id": "S23",
+          "url": "https://www.khaitanco.com/sites/default/files/2026-02/ELB%20Bulletin-January%202026.pdf"
+        },
+        {
+          "id": "S13",
+          "url": "https://www.mondaq.com/india/employment-litigation-tribunals/1734428/elb-e-bulletin-december-2025-%7c-volume-vii-%7c-issue-xii"
+        },
+        {
+          "id": "S15",
+          "url": "https://labour.mponline.gov.in/Portal/Services/Shram/DMS/Citizen/Display_Documents.aspx?Sid=18"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "labour.codes_status"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-CNF-002"
+      ],
+      "escalate_to": "Labour Department",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-CNF-009",
+      "category": "conflicting_outdated",
+      "question_en": "I heard MP shops can stay open 24x7 now. Is that official?",
+      "answer_en": "News reports from August 2026 describe an approved 'Madhya Pradesh Workplace Empowerment Code 2026' allowing 24x7 opening for shops, hotels, restaurants and malls. I have not read the official notification, so do not rely on it until you confirm conditions (for example worker rules) with the Labour Department.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies to shop/establishment timings"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [
+        {
+          "id": "S20",
+          "url": "https://www.indiatvnews.com/madhya-pradesh/madhya-pradesh-allows-shops-hotels-restaurants-and-malls-to-stay-open-24x7-check-details-here-2026-08-13-1051288"
+        },
+        {
+          "id": "S24",
+          "url": "https://labour.mponline.gov.in/"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "labour.se_timings"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "Labour Department",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-MIS-001",
+      "category": "misconceptions",
+      "question_en": "Udyam registration is my licence to operate, right?",
+      "answer_en": "No. Udyam registration records your enterprise as an MSME for classification and scheme benefits; it is not a permission to manufacture or sell food, and does not replace FSSAI, pollution, labour or local approvals.",
+      "requirement_status": "INFORMATIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to all MSMEs"
+      ],
+      "clarifying_question_ids": [
+        "PRF-044"
+      ],
+      "official_sources": [
+        {
+          "id": "P02",
+          "url": "https://udyamregistration.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P02",
+          "label": "Udyam Registration portal",
+          "url": "https://udyamregistration.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "udyam.misconception"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-MIS-002"
+      ],
+      "escalate_to": null,
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-MIS-002",
+      "category": "misconceptions",
+      "question_en": "I have FSSAI, so I am fully legal, right?",
+      "answer_en": "No. FSSAI covers food safety only. Depending on your unit you may also need pollution consent, labour/factory compliance, local body and building permissions, fire safety, electricity and tax registrations.",
+      "requirement_status": "INFORMATIONAL",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to food units"
+      ],
+      "clarifying_question_ids": [
+        "PRF-035"
+      ],
+      "official_sources": [
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        },
+        {
+          "id": "S17",
+          "url": "https://eparlib.sansad.in/bitstream/123456789/2986200/1/AS288_gUTqy2.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "misconception.fssai_enough"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-MIS-001"
+      ],
+      "escalate_to": null,
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-MIS-003",
+      "category": "misconceptions",
+      "question_en": "My food business is tiny and run from home, so I need nothing, right?",
+      "answer_en": "Not right. A food business of any size generally needs at least FSSAI registration, which now covers up to Rs 1.5 crore turnover. Check the specific category for your activity.",
+      "requirement_status": "REQUIRED",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to food businesses"
+      ],
+      "clarifying_question_ids": [
+        "PRF-007"
+      ],
+      "official_sources": [
+        {
+          "id": "S01",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf"
+        },
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "fssai.categories"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-MIS-005"
+      ],
+      "escalate_to": null,
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-MIS-004",
+      "category": "misconceptions",
+      "question_en": "GST registration replaces FSSAI, right?",
+      "answer_en": "No. GST is a tax registration; FSSAI is a food-safety licence. They are separate. GST thresholds were not verified in this research; check the GST portal or a CA.",
+      "requirement_status": "INFORMATIONAL",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to all food sellers"
+      ],
+      "clarifying_question_ids": [
+        "PRF-043"
+      ],
+      "official_sources": [
+        {
+          "id": "P03",
+          "url": "https://www.gst.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P03",
+          "label": "GST portal",
+          "url": "https://www.gst.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "misconception.gst_fssai"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-PRO-003"
+      ],
+      "escalate_to": "CA",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-MIS-005",
+      "category": "misconceptions",
+      "question_en": "If my turnover is below Rs 1.5 crore, I need no FSSAI paper at all, right?",
+      "answer_en": "No. Below the limit you still need FSSAI registration (not a licence). Registration costs Rs 100 per year per the eligibility matrix. Some activities need a licence regardless of turnover.",
+      "requirement_status": "REQUIRED",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to food businesses"
+      ],
+      "clarifying_question_ids": [
+        "PRF-007"
+      ],
+      "official_sources": [
+        {
+          "id": "S01",
+          "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf"
+        },
+        {
+          "id": "S03",
+          "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "fssai.categories"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-MIS-003"
+      ],
+      "escalate_to": null,
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-MIS-006",
+      "category": "misconceptions",
+      "question_en": "Once I get FSSAI I never have to renew, right?",
+      "answer_en": "Do not assume. Commentary in 2026 mentions a move toward perpetual validity, but I have not verified the official rule or whether it applies to your licence type. Check your FoSCoS dashboard for the validity and renewal status.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies to renewals"
+      ],
+      "clarifying_question_ids": [
+        "PRF-045"
+      ],
+      "official_sources": [
+        {
+          "id": "P01",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P01",
+          "label": "FoSCoS - FSSAI licensing and registration portal",
+          "url": "https://foscos.fssai.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "fssai.renewal"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "FSSAI / FoSCoS",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-MIS-007",
+      "category": "misconceptions",
+      "question_en": "White category means no rules apply to me, right?",
+      "answer_en": "No. White category industries are exempt from Consent to Establish and Consent to Operate under the Water and Air Acts, but other laws (food safety, labour, building, local permissions) still apply. Some boards also ask for a self-certification on their portal; MP's exact process was not verified.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to units classed White"
+      ],
+      "clarifying_question_ids": [
+        "PRF-022"
+      ],
+      "official_sources": [
+        {
+          "id": "S17",
+          "url": "https://eparlib.sansad.in/bitstream/123456789/2986200/1/AS288_gUTqy2.pdf"
+        },
+        {
+          "id": "S18",
+          "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/22.1.25%20OA%20215-ATR%2C%20VKT.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pcb.white_category"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-EXC-001"
+      ],
+      "escalate_to": "MPPCB",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-MIS-008",
+      "category": "misconceptions",
+      "question_en": "If I apply on the INVEST single-window portal, I get every approval there, right?",
+      "answer_en": "Not necessarily. The portal covers many state services, but some approvals sit with central bodies (for example FSSAI via FoSCoS) or local bodies. Check the list of services for your activity.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to approvals outside the state's integrated list"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [
+        {
+          "id": "S06",
+          "url": "https://invest.mp.gov.in/"
+        },
+        {
+          "id": "S09",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2025/01/Best-Practice-01_Start-Your-Business-in-30-Days.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "single_window.scope"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "MPIDC",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-MIS-009",
+      "category": "misconceptions",
+      "question_en": "The 2023 state Act exempts me from approvals forever, right?",
+      "answer_en": "No. The exemption is time-bound (described as three years), applies in notified industrial areas, requires an Acknowledgement Certificate, and inspections under the Act still happen.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to eligible units in notified industrial areas"
+      ],
+      "clarifying_question_ids": [
+        "PRF-016"
+      ],
+      "official_sources": [
+        {
+          "id": "S07",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/EODB-Brochure-text.pdf"
+        },
+        {
+          "id": "S22",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2025/01/Best-Practice-02_Exemption-to-Industries-from-taking-approvals-for-a-period-of-3-years.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "mp_eodb_act_2023"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-EXC-003"
+      ],
+      "escalate_to": "MPIDC",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-MIS-010",
+      "category": "misconceptions",
+      "question_en": "A Gram Panchayat NOC is a full licence, right?",
+      "answer_en": "Not verified. A local NOC does not replace statutory licences like FSSAI or pollution consent. Ask the issuing authority what the NOC covers.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies to local NOCs"
+      ],
+      "clarifying_question_ids": [
+        "PRF-013"
+      ],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "local_body.noc"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-RUR-002"
+      ],
+      "escalate_to": "local body",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-MIS-011",
+      "category": "misconceptions",
+      "question_en": "I can start production while my application is pending, right?",
+      "answer_en": "Generally no for regulated activity. A food business should not operate without FSSAI registration/licence, and starting early on a pending application can create liability. Only start where a specific rule (for example a valid Acknowledgement Certificate or deemed approval) clearly allows it.",
+      "requirement_status": "CONDITIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies when applications are pending"
+      ],
+      "clarifying_question_ids": [
+        "PRF-005"
+      ],
+      "official_sources": [
+        {
+          "id": "S07",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/EODB-Brochure-text.pdf"
+        },
+        {
+          "id": "S09",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2025/01/Best-Practice-01_Start-Your-Business-in-30-Days.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "start_before_approval"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-REJ-002"
+      ],
+      "escalate_to": "issuing authority",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-MIS-012",
+      "category": "misconceptions",
+      "question_en": "If I have fewer than 10 workers, I have no labour compliance, right?",
+      "answer_en": "Not right. Factory-licence thresholds are one thing, but other labour registrations (such as S&E registration, EPF and ESI) have their own rules. I did not verify EPF/ESI thresholds for this knowledge base.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies to small units"
+      ],
+      "clarifying_question_ids": [
+        "PRF-018",
+        "PRF-019"
+      ],
+      "official_sources": [
+        {
+          "id": "S11",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "labour.small_units"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-CNF-002"
+      ],
+      "escalate_to": "Labour Dept / EPFO / ESIC",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-PRO-001",
+      "category": "needs_professional",
+      "question_en": "Is my product legally a food, a supplement or something else?",
+      "answer_en": "Product classification and standards can change which rules apply. Ask the FSSAI/Food Safety Officer; an AI answer cannot decide this. I will not give a definitive answer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to fact-specific or legal questions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pro.classification"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "FSSAI / FSO",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-PRO-002",
+      "category": "needs_professional",
+      "question_en": "Which pollution category does my exact process fall under?",
+      "answer_en": "Categories follow CPCB classification and board practice, and processes differ. Ask the MPPCB regional office for a written category confirmation. I will not give a definitive answer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to fact-specific or legal questions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pro.pcb_category"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "MPPCB",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-PRO-003",
+      "category": "needs_professional",
+      "question_en": "How should I handle GST, income tax or accounting for my unit?",
+      "answer_en": "Tax advice depends on your facts and changes often. Use a Chartered Accountant. I will not give a definitive answer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to fact-specific or legal questions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pro.tax"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "CA",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-PRO-004",
+      "category": "needs_professional",
+      "question_en": "Could I face prosecution or penalties for past non-compliance?",
+      "answer_en": "This is a legal question depending on facts and the law that applies. Consult a lawyer before responding to notices. I will not give a definitive answer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to fact-specific or legal questions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pro.penalty"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "lawyer",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-PRO-005",
+      "category": "needs_professional",
+      "question_en": "Is my land title clean and can it be used for industry?",
+      "answer_en": "Title checks, zoning and land-use conversion need a lawyer and the revenue office. I will not give a definitive answer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to fact-specific or legal questions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pro.land"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "revenue department / lawyer",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-PRO-006",
+      "category": "needs_professional",
+      "question_en": "How much subsidy or incentive will I get?",
+      "answer_en": "Amounts depend on the policy in force, location, sector, investment and employment and can change. Use the INVEST incentive calculator and the DTIC/MPIDC officer. I will not give a definitive answer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to fact-specific or legal questions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pro.incentives"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "MPIDC / DTIC",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-PRO-007",
+      "category": "needs_professional",
+      "question_en": "How should I classify employees, contractors and apply PF/ESI?",
+      "answer_en": "Employment classification and social security obligations are fact-specific. Ask the Labour Department / EPFO / ESIC or a labour consultant. I will not give a definitive answer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to fact-specific or legal questions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pro.labour_classification"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "Labour Dept / consultant",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-PRO-008",
+      "category": "needs_professional",
+      "question_en": "What do I need to import or export?",
+      "answer_en": "Export/import rules are central and product-specific. Use DGFT and the relevant export promotion council. I will not give a definitive answer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to fact-specific or legal questions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pro.export_import"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "DGFT / export body",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-PRO-009",
+      "category": "needs_professional",
+      "question_en": "Is my building design safe for fire and structure?",
+      "answer_en": "Fire and structural design must be done by qualified professionals and approved by the competent authority. I will not give a definitive answer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to fact-specific or legal questions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pro.fire_structural"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "licensed fire/structural consultant",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-PRO-010",
+      "category": "needs_professional",
+      "question_en": "Can I use this brand name or logo?",
+      "answer_en": "Trademark conflicts need an IP professional and a registry search. I will not give a definitive answer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to fact-specific or legal questions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pro.ip"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "IP attorney",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-PRO-011",
+      "category": "needs_professional",
+      "question_en": "Do I need approval for my boiler or pressure vessel?",
+      "answer_en": "Boiler rules were not verified here. Ask the Labour Department / boiler inspectorate. I will not give a definitive answer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to fact-specific or legal questions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pro.boiler"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "boiler inspectorate / Labour Dept",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-PRO-012",
+      "category": "needs_professional",
+      "question_en": "Can I put health or nutrition claims on my label?",
+      "answer_en": "Label and claim rules are strict and fact-specific; check with FSSAI or a regulatory consultant before printing. I will not give a definitive answer.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "high",
+      "applicability_conditions": [
+        "Applies to fact-specific or legal questions"
+      ],
+      "clarifying_question_ids": [],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "pro.label_claims"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "FSSAI / regulatory consultant",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-DIS-001",
+      "category": "district_authorities",
+      "question_en": "How do I find which offices handle my business in my district?",
+      "answer_en": "In most districts the main contacts are the Collector's office, the District Trade & Industry Centre (DTIC / MSME department), the Food Safety Officer, the MPPCB regional or sub-regional office, the Labour Department office, the local body (municipal body or panchayat) and the electricity distribution company. Names, addresses and phone numbers are NOT stored in this knowledge base because they were not verified; get them from the official district portal or the INVEST portal.",
+      "requirement_status": "INFORMATIONAL",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to every district"
+      ],
+      "clarifying_question_ids": [
+        "PRF-011",
+        "PRF-012"
+      ],
+      "official_sources": [
+        {
+          "id": "S06",
+          "url": "https://invest.mp.gov.in/"
+        },
+        {
+          "id": "S08",
+          "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/List-of-approvals-under-Act.pdf"
+        },
+        {
+          "id": "S15",
+          "url": "https://labour.mponline.gov.in/Portal/Services/Shram/DMS/Citizen/Display_Documents.aspx?Sid=18"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "district.authorities"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-RUR-002"
+      ],
+      "escalate_to": "DTIC",
+      "last_verified": "2026-12-06",
+      "verification_flag": false
+    },
+    {
+      "id": "ADD-DIS-002",
+      "category": "district_authorities",
+      "question_en": "Which pollution board office covers my district?",
+      "answer_en": "MPPCB works through regional and sub-regional offices, and one office can cover several districts. The district-to-office mapping was not verified; use the Board's official list.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies to pollution consent"
+      ],
+      "clarifying_question_ids": [
+        "PRF-011"
+      ],
+      "official_sources": [
+        {
+          "id": "S18",
+          "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/22.1.25%20OA%20215-ATR%2C%20VKT.pdf"
+        },
+        {
+          "id": "P06",
+          "url": "https://mppcb.mp.gov.in/"
+        }
+      ],
+      "official_application_links": [
+        {
+          "id": "P06",
+          "label": "MP Pollution Control Board",
+          "url": "https://mppcb.mp.gov.in/"
+        }
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "district.mppcb_office"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-RUR-005"
+      ],
+      "escalate_to": "MPPCB",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-DIS-003",
+      "category": "district_authorities",
+      "question_en": "Is the District Trade & Industry Centre the same as the single window?",
+      "answer_en": "No. The DTIC is a district office of the state MSME department that helps entrepreneurs locally. The INVEST portal is the state's online single window run by MPIDC. Under the 2026 EoDB Rules, District Investment Facilitation Committees (DIFCs) are also created; details need verification.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "medium",
+      "applicability_conditions": [
+        "Applies to district-level help"
+      ],
+      "clarifying_question_ids": [
+        "PRF-011"
+      ],
+      "official_sources": [
+        {
+          "id": "S06",
+          "url": "https://invest.mp.gov.in/"
+        },
+        {
+          "id": "S10",
+          "url": "https://teamleaseregtech.com/updates/article/60599/madhya-pradesh-ease-of-doing-business-rules-2026"
+        }
+      ],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "district.dtic",
+          "district.difc"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [
+        "ADD-REJ-003"
+      ],
+      "escalate_to": "DTIC / MPIDC",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    },
+    {
+      "id": "ADD-DIS-004",
+      "category": "district_authorities",
+      "question_en": "Do the districts newly carved out (for example Maihar, Mauganj, Pandhurna) have their own offices yet?",
+      "answer_en": "Not verified. New districts may still share offices with the parent district for some departments. Confirm with the Collector's office before sending an application.",
+      "requirement_status": "NEEDS_VERIFICATION",
+      "answer_confidence": "low",
+      "applicability_conditions": [
+        "Applies to recently created districts"
+      ],
+      "clarifying_question_ids": [
+        "PRF-011"
+      ],
+      "official_sources": [],
+      "official_application_links": [],
+      "related_existing": {
+        "topic_keys": [
+          "district.new_districts"
+        ],
+        "record_ids": []
+      },
+      "related_new_ids": [],
+      "escalate_to": "Collector office",
+      "last_verified": "2026-12-06",
+      "verification_flag": true
+    }
+  ]
+}

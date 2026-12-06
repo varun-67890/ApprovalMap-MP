@@ -1,0 +1,505 @@
+[
+  {
+    "faq_id": "FAQ-CB-001",
+    "business_category": "Common Business",
+    "subcategory": "Getting started",
+    "topic": "How to start a business in Madhya Pradesh",
+    "question": "How do I start a food, manufacturing or agro-processing business in Madhya Pradesh, and what should I do first?",
+    "alternative_questions": [
+      "MP mein factory kaise shuru karein",
+      "business shuru karne ke liye pehla registration kaun sa hai",
+      "I want to open a small factory where should I start",
+      "minimum investment for a small unit in MP",
+      "can I start without registering a company"
+    ],
+    "simple_answer": "There is no single mandatory first licence. A common order: decide the product and scale, choose a business structure, get PAN and a business bank account, register on Udyam (optional but useful), secure premises, then take the approvals your activity needs (FSSAI for food, pollution consent, fire, labour, GST when required). You can start as a proprietor without forming a company.",
+    "detailed_answer": "No legal minimum investment is set for most small units; investment and turnover only decide your MSME category (micro up to Rs 2.5 crore investment and Rs 10 crore turnover). Structure options in plain terms (general guidance, verify with MCA/ROC and a professional): proprietorship - simplest, owner personally liable, no separate incorporation; partnership - two or more people under a deed, partners personally liable; LLP - registered body with limited liability and annual filings; private limited company - separate legal entity with the most compliance. Students and individuals can start; there is no general age/qualification bar for manufacturing, but loans and some subsidies have their own conditions. Which approvals apply depends on the product, location, building, workers and turnover - the assistant should collect those before giving a list (FAQ-CB-011).",
+    "applicability_conditions": [
+      "Individuals, groups and companies can start; approvals depend on the profile."
+    ],
+    "required_documents": [
+      "PAN and Aadhaar of owner (commonly asked)",
+      "Business bank account details",
+      "Premises proof",
+      "See specific approval FAQs"
+    ],
+    "application_steps": [
+      "1. Define product, scale and location.",
+      "2. Choose structure.",
+      "3. PAN and bank account.",
+      "4. Udyam registration (optional).",
+      "5. Land/building permissions.",
+      "6. Sector approvals (FSSAI, MPPCB, fire, labour).",
+      "7. GST and other registrations when thresholds apply.",
+      "8. Explore subsidies before buying machinery."
+    ],
+    "responsible_authority": "Multiple departments; see FAQ-CB-005.",
+    "official_portal": "https://invest.mp.gov.in/ ; https://udyamregistration.gov.in/",
+    "fees": "Varies; see FAQ-CB-008.",
+    "processing_time": "Varies.",
+    "validity": "Varies.",
+    "renewal_information": "Varies.",
+    "legal_reference": "Depends on structure and activity (Companies Act, LLP Act, Partnership Act - not retrieved this round).",
+    "related_faq_ids": [
+      "FAQ-CB-002",
+      "FAQ-CB-003",
+      "FAQ-CB-005",
+      "FAQ-CB-008",
+      "FAQ-CB-011",
+      "FAQ-MF-002"
+    ],
+    "source_urls": [
+      "https://udyamregistration.gov.in/Important.aspx",
+      "https://pib.gov.in/Pressreleaseshare.aspx?PRID=2098389",
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-CB-002",
+    "business_category": "Common Business",
+    "subcategory": "Udyam",
+    "topic": "Is Udyam registration compulsory?",
+    "question": "Is Udyam (MSME) registration compulsory, what does it cost and what documents does it need?",
+    "alternative_questions": [
+      "udyam registration zaroori hai kya",
+      "MSME registration free hai?",
+      "udyog aadhaar vs udyam",
+      "how to get MSME certificate"
+    ],
+    "simple_answer": "Udyam registration is not a legal pre-condition to run a small business, but you need it to be recognised as an MSME and to claim MSME-linked benefits and many subsidies. It is online, based on self-declaration, and no document upload is required, according to the Udyam portal.",
+    "detailed_answer": "The Udyam portal states that any person who intends to establish a micro, small or medium enterprise may register online on a self-declaration basis with no requirement to upload documents, and that an enterprise cannot hold more than one Udyam registration (but can list many activities). Enterprises registered under other MSME Ministry schemes must register on Udyam. A ClearTax guide states registration is not mandatory. The portal text retrieved does not state a fee; to our knowledge the registration is free - confirm on the portal and avoid paying agents for it.",
+    "applicability_conditions": [
+      "Voluntary for operating; practically needed for MSME benefits."
+    ],
+    "required_documents": [
+      "Aadhaar of proprietor/authorised signatory (commonly asked)",
+      "PAN/GST details (as asked on the portal)",
+      "Bank details",
+      "Business activity (NIC) details"
+    ],
+    "application_steps": [
+      "Open the Udyam portal.",
+      "Enter Aadhaar and PAN details as prompted.",
+      "Declare activity, investment and turnover.",
+      "Download the certificate."
+    ],
+    "responsible_authority": "Ministry of MSME, Government of India.",
+    "official_portal": "https://udyamregistration.gov.in/",
+    "fees": "No fee found on the portal text; confirm.",
+    "processing_time": "Not verified.",
+    "validity": "Not verified (confirm on portal).",
+    "renewal_information": "Not verified.",
+    "legal_reference": "MSMED Act 2006; MSME classification notification S.O. 1364(E) dated 21.03.2025.",
+    "related_faq_ids": [
+      "FAQ-CB-003",
+      "FAQ-CB-001",
+      "FAQ-GS-001"
+    ],
+    "source_urls": [
+      "https://udyamregistration.gov.in/Important.aspx",
+      "https://udyamregistration.gov.in/",
+      "SECONDARY: https://cleartax.in/s/msme-registration-india"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-CB-003",
+    "business_category": "Common Business",
+    "subcategory": "Udyam",
+    "topic": "MSME classification limits",
+    "question": "How are micro, small and medium enterprises classified now?",
+    "alternative_questions": [
+      "MSME limits 2026",
+      "micro enterprise investment limit",
+      "new MSME definition April 2025",
+      "small enterprise turnover limit"
+    ],
+    "simple_answer": "From 1 April 2025: Micro - investment up to Rs 2.5 crore and turnover up to Rs 10 crore; Small - up to Rs 25 crore and Rs 100 crore; Medium - up to Rs 125 crore and Rs 500 crore. If your investment fits one category but your turnover fits a higher one, the higher category applies.",
+    "detailed_answer": "Investment is measured in plant and machinery/equipment. The limits were raised from Rs 1/10/50 crore (investment) and Rs 5/50/250 crore (turnover), announced in Union Budget 2025-26 and notified vide S.O. 1364(E). Some MP schemes and policies use their own size definitions on top of this.",
+    "applicability_conditions": [
+      "Applies to manufacturing and services alike."
+    ],
+    "required_documents": [
+      "Not applicable."
+    ],
+    "application_steps": [
+      "Declare investment and turnover on Udyam; the portal classifies."
+    ],
+    "responsible_authority": "Ministry of MSME.",
+    "official_portal": "https://udyamregistration.gov.in/",
+    "fees": "Not applicable.",
+    "processing_time": "Not applicable.",
+    "validity": "Reclassify when investment/turnover change.",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "MSMED Act 2006; S.O. 1364(E) of 21.03.2025.",
+    "related_faq_ids": [
+      "FAQ-CB-002",
+      "FAQ-GS-001"
+    ],
+    "source_urls": [
+      "https://udyamregistration.gov.in/Important.aspx",
+      "https://pib.gov.in/Pressreleaseshare.aspx?PRID=2098389"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "high"
+  },
+  {
+    "faq_id": "FAQ-CB-004",
+    "business_category": "Common Business",
+    "subcategory": "GST",
+    "topic": "GST registration thresholds",
+    "question": "Do I need GST registration to start, and from what turnover?",
+    "alternative_questions": [
+      "GST kab lena zaroori hai",
+      "can I start without GST registration",
+      "GST limit 40 lakh MP",
+      "do manufacturers need GST below 40 lakh"
+    ],
+    "simple_answer": "You do not need GST registration to start. In Madhya Pradesh (a normal-category State) suppliers of goods generally must register once aggregate turnover crosses Rs 40 lakh; suppliers of services (or mixed goods and services) cross at Rs 20 lakh. Some businesses must register regardless of turnover, and makers of ice cream, pan masala and tobacco products do not get the Rs 40 lakh relaxation.",
+    "detailed_answer": "Sources describe Rs 40 lakh for goods-only suppliers and Rs 20 lakh for services in most States, with exclusions for ice cream, pan masala and tobacco and for certain compulsory-registration cases under Section 24 of the CGST Act (for example some e-commerce and inter-State situations). The composition scheme for small goods suppliers (up to Rs 1.5 crore turnover per secondary sources) has its own conditions and no input tax credit. Voluntary registration is allowed and is often needed to sell to registered businesses or claim input tax credit. Exact compulsory cases should be checked before advising a user.",
+    "applicability_conditions": [
+      "Depends on turnover, goods vs services, inter-State supply, e-commerce use and product."
+    ],
+    "required_documents": [
+      "PAN",
+      "Aadhaar",
+      "Proof of business address (rent agreement/ownership)",
+      "Bank account proof",
+      "Photograph"
+    ],
+    "application_steps": [
+      "Apply on the GST portal.",
+      "Complete Aadhaar authentication if asked.",
+      "Track the application with the ARN."
+    ],
+    "responsible_authority": "Commercial Tax Department (State) / GST Council administration; GST portal.",
+    "official_portal": "https://reg.gst.gov.in/registration/",
+    "fees": "No government fee is charged for GST registration to our knowledge; confirm on the portal.",
+    "processing_time": "Invest MP lists 1 day (indicative).",
+    "validity": "Until cancelled.",
+    "renewal_information": "Returns must be filed on schedule.",
+    "legal_reference": "CGST Act 2017 s.22-24; Notification 10/2019-Central Tax (threshold).",
+    "related_faq_ids": [
+      "FAQ-CB-001",
+      "FAQ-FP-005"
+    ],
+    "source_urls": [
+      "https://gstcouncil.gov.in/sites/default/files/2024-10/32nd_gst_press_information_bureau.pdf",
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf",
+      "SECONDARY: https://tallysolutions.com/gst/gst-limit-registration-threshold-india",
+      "SECONDARY: https://taxguru.in/goods-and-service-tax/gst-registration-guide-register-matters.html"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-CB-005",
+    "business_category": "Common Business",
+    "subcategory": "Departments",
+    "topic": "Which department handles which approval",
+    "question": "Which department handles which approval in Madhya Pradesh?",
+    "alternative_questions": [
+      "kaun sa department kaun sa license deta hai",
+      "which office for factory registration",
+      "where to apply for fire NOC MP",
+      "electricity load approval kahan se"
+    ],
+    "simple_answer": "In short: MPIDC - land, building plan (industrial areas) and water in MP industrial areas; local body (urban) or Panchayat and Rural Development (rural) - building permission, trade licence; DTCP/Revenue - land-use change/diversion; Labour Department - factory plan/licence, Shop and Establishment; MPPCB - Consent to Establish/Operate; Discoms and Electrical Inspector - power; Commercial Tax Department - GST and Professional Tax; FSSAI/State Food Safety - food licences.",
+    "detailed_answer": "This map is based on Invest MP's common and food/dairy clearance lists (July 2024) and may lag behind 2025-26 reforms: Land allotment - MPIDC; Building plan - MPIDC / local body / Panchayat and Rural Development Dept; Change of land use - DTCP (planning area) or Commissioner Land Records (non-planning area); Fire NOC - local body (planning area incl. MP industrial areas) or district administration (non-planning); Factory plan/licence - Labour Dept; Water - MPIDC / ULB / Water Resources Dept; CTE/CTO - MPPCB; Power - Discom; HV/DG approval - Electrical Inspector; Trade licence - local body; Professional Tax and GST - Commercial Tax Department; Shop and Establishment - Labour Dept; FSSAI - FSSAI with NoC from the ULB for State licence (as listed).",
+    "applicability_conditions": [
+      "Authority can change with location (industrial area vs urban vs rural)."
+    ],
+    "required_documents": [
+      "Not applicable."
+    ],
+    "application_steps": [
+      "Use the portal links in FAQ-CB-006."
+    ],
+    "responsible_authority": "As above.",
+    "official_portal": "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf",
+    "fees": "Varies.",
+    "processing_time": "Varies.",
+    "validity": "Varies.",
+    "renewal_information": "Varies.",
+    "legal_reference": "Varies by act listed in Invest MP's documents.",
+    "related_faq_ids": [
+      "FAQ-CB-006",
+      "FAQ-MF-002"
+    ],
+    "source_urls": [
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-CB-006",
+    "business_category": "Common Business",
+    "subcategory": "Portals",
+    "topic": "What the portals are",
+    "question": "What are MP Invest, MPIDC, e-Nagar Palika, MPPCB/XGN, FoSCoS, Udyam and NSWS?",
+    "alternative_questions": [
+      "MP Invest portal kya hai",
+      "what is MPIDC",
+      "what is FoSCoS",
+      "what is NSWS",
+      "XGN portal kya hai",
+      "where is my nearest DIC"
+    ],
+    "simple_answer": "MP Invest (invest.mp.gov.in) is the state's investment-promotion and single-window services portal; MPIDC is the Madhya Pradesh Industrial Development Corporation that allots land in industrial areas; e-Nagar Palika is the urban local bodies' portal (fire NOC, trade licence, tree felling and more); MPPCB is the pollution board and XGN is its online consent system; FoSCoS is FSSAI's licensing portal; Udyam is the MSME registration portal; NSWS is the national single-window system.",
+    "detailed_answer": "The District Industries Centre (DIC) is the district-level office of the state MSME/industries machinery that helps with registrations and subsidies; the DIC address list was not retrieved - ask the user for the district and check the MP MSME Department site (mpmsme.gov.in). If a portal is not working, note the error, try later, check for notices, and use the department's helpdesk; see FAQ-PS-003.",
+    "applicability_conditions": [
+      "Not applicable."
+    ],
+    "required_documents": [
+      "Not applicable."
+    ],
+    "application_steps": [
+      "Not applicable."
+    ],
+    "responsible_authority": "As listed.",
+    "official_portal": "https://invest.mp.gov.in/ ; https://www.mpenagarpalika.gov.in ; https://xgn.mp.nic.in/ ; https://foscos.fssai.gov.in/ ; https://udyamregistration.gov.in/",
+    "fees": "Not applicable.",
+    "processing_time": "Not applicable.",
+    "validity": "Not applicable.",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "Not applicable.",
+    "related_faq_ids": [
+      "FAQ-CB-005",
+      "FAQ-PS-003"
+    ],
+    "source_urls": [
+      "https://invest.mp.gov.in/services/",
+      "https://xgn.mp.nic.in/",
+      "https://foscos.fssai.gov.in/",
+      "https://udyamregistration.gov.in/",
+      "https://www.mppcb.mp.gov.in/"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-CB-007",
+    "business_category": "Common Business",
+    "subcategory": "Practical",
+    "topic": "Do I need a CA or consultant?",
+    "question": "Do I need a CA or consultant, and can I complete all applications myself online?",
+    "alternative_questions": [
+      "consultant zaroori hai kya",
+      "agent ko paise dene padte hain kya",
+      "can I apply myself FSSAI Udyam",
+      "is government registration difficult"
+    ],
+    "simple_answer": "No. You are allowed to apply yourself; FSSAI, Udyam and GST are online. A professional is useful for complex items (pollution consent, project reports, legal structure, subsidy files) but is not legally required for most registrations. Be cautious about anyone charging fees for 'government' registrations that the portal does not charge for.",
+    "detailed_answer": "Fees shown on the official schedules (for example FSSAI Rs 100 / Rs 5,000 / Rs 7,500 per annum, FAQ-FP-001) are separate from consultant charges, which vary and are not regulated by these portals. Not every approval is fully online or fully paperless; some (inspection, local body) involve visits.",
+    "applicability_conditions": [
+      "Not applicable."
+    ],
+    "required_documents": [
+      "Not applicable."
+    ],
+    "application_steps": [
+      "Compare consultant quotes with the official fee table."
+    ],
+    "responsible_authority": "Not applicable.",
+    "official_portal": "Not applicable.",
+    "fees": "Consultant fees: not verified.",
+    "processing_time": "Not applicable.",
+    "validity": "Not applicable.",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "Not applicable.",
+    "related_faq_ids": [
+      "FAQ-CB-008",
+      "FAQ-PS-002"
+    ],
+    "source_urls": [
+      "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf",
+      "https://udyamregistration.gov.in/Important.aspx"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-CB-008",
+    "business_category": "Common Business",
+    "subcategory": "Costs",
+    "topic": "Government fees and hidden costs",
+    "question": "How much do government registrations cost, and what costs do people forget?",
+    "alternative_questions": [
+      "total licence cost for food factory",
+      "are government registrations free",
+      "fire NOC fee MP",
+      "pollution consent fee MP",
+      "factory licence fee MP"
+    ],
+    "simple_answer": "Verified: FSSAI Rs 100 (Registration), Rs 5,000 (State), Rs 7,500 (Central) per annum; Udyam and GST registrations carry no government fee to our knowledge. Not verified: MPPCB consent fees, factory licence/OSH fees, fire NOC fees, trade licence fees, electricity deposits and land premium - these depend on category, size or location.",
+    "detailed_answer": "Commonly forgotten costs: architect/fire consultant, lab tests and water analysis, pollution control equipment, electricity security deposit and inspection, stamp duty and registration for lease/land, packaging design and printing, insurance, and professional fees. A secondary guide says Fire NOC fee varies by unit (about Rs 2,000 to Rs 10,000) - unverified. Never state a fee the assistant has not verified.",
+    "applicability_conditions": [
+      "Fees vary by category, investment and location."
+    ],
+    "required_documents": [
+      "Not applicable."
+    ],
+    "application_steps": [
+      "Request fee schedules from each authority."
+    ],
+    "responsible_authority": "Various.",
+    "official_portal": "Not applicable.",
+    "fees": "See detailed answer.",
+    "processing_time": "Not applicable.",
+    "validity": "Not applicable.",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "Not applicable.",
+    "related_faq_ids": [
+      "FAQ-FP-001",
+      "FAQ-CB-007",
+      "FAQ-CB-010"
+    ],
+    "source_urls": [
+      "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf",
+      "https://www.mppcb.mp.gov.in/"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-CB-009",
+    "business_category": "Common Business",
+    "subcategory": "Premises",
+    "topic": "Rented premises, home and shop",
+    "question": "Can I start from rented premises, from my home, or on a shop?",
+    "alternative_questions": [
+      "kiraye ki jagah par license mil sakta hai?",
+      "ghar se food business kar sakte hain?",
+      "rent agreement accepted for FSSAI",
+      "can I start food business from home MP"
+    ],
+    "simple_answer": "Often yes. Rented premises are commonly accepted as proof of possession for registrations such as FSSAI and GST if you have a valid rent agreement and the owner's consent. Home-based and shop-based units are possible only if the local rules allow the activity at that location; zoning, building use, fire, pollution and neighbourhood rules still apply.",
+    "detailed_answer": "FSSAI's document checklist (check on FoSCoS) asks for proof of possession; GST accepts rent agreements for the principal place of business. Local body permission, land-use/zoning and building rules decide whether manufacturing is permitted in a residential or commercial building; these local rules were not verified for any specific MP city. For manufacturing with machinery or workers, a residential flat is often unsuitable.",
+    "applicability_conditions": [
+      "Depends on zoning, building type, activity and owner's consent."
+    ],
+    "required_documents": [
+      "Rent agreement",
+      "Owner's NOC/consent",
+      "Electricity bill (commonly used as address proof)"
+    ],
+    "application_steps": [
+      "Check zoning with the local body.",
+      "Sign a registered rent agreement.",
+      "Apply for approvals in the entity's name."
+    ],
+    "responsible_authority": "Local body; FSSAI; GST.",
+    "official_portal": "https://foscos.fssai.gov.in/ ; https://reg.gst.gov.in/registration/",
+    "fees": "Not applicable.",
+    "processing_time": "Not applicable.",
+    "validity": "Not applicable.",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "Local municipal/building rules.",
+    "related_faq_ids": [
+      "FAQ-FP-005",
+      "FAQ-FP-002"
+    ],
+    "source_urls": [
+      "https://foscos.fssai.gov.in/",
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "low"
+  },
+  {
+    "faq_id": "FAQ-CB-010",
+    "business_category": "Common Business",
+    "subcategory": "Fire",
+    "topic": "Fire NOC and the new MP fire rules",
+    "question": "Do I need a Fire NOC, where do I apply, and have the rules changed recently?",
+    "alternative_questions": [
+      "fire NOC kahan se milega MP",
+      "fire NOC for factory in Bhopal",
+      "MP fire rules 2026",
+      "fire safety certificate industrial building"
+    ],
+    "simple_answer": "Fire clearance is a listed pre-establishment approval in MP, normally applied for online on e-Nagar Palika (or with the district administration in non-planning areas). MP brought the Fire and Emergency Services General Rules, 2026 into force on 12 Oct 2026, so older checklists and fees may be outdated - confirm the current procedure with your local body.",
+    "detailed_answer": "Invest MP's list (July 2024) shows Fire NoC with the concerned local body in planning areas (including MP industrial areas) and the district administration in non-planning areas, 30 days indicative, applied via the e-Nagar Palika portal (an older Invest MP list shows 60 days). A news summary says the 2026 Rules require building owners to submit annual fire-audit reports by 30 June, require a Fire Safety Certificate for buildings from 24 metres height, and levy a fire tax of at least 2% of property tax; another report says the Assembly passed a Bill making fire plan approval and a Fire NOC mandatory before construction of any building, with fines up to Rs 5 lakh. These are secondary sources; read the Gazette text. Fees were not verified.",
+    "applicability_conditions": [
+      "Depends on building height, use, area and the new Rules."
+    ],
+    "required_documents": [
+      "Approved building plan",
+      "Fire safety plan/layout",
+      "Fire consultant/checklist as required",
+      "Ownership/lease documents"
+    ],
+    "application_steps": [
+      "Prepare fire plan with the architect/consultant.",
+      "Apply on e-Nagar Palika (or with district administration).",
+      "Complete inspection and install equipment.",
+      "Keep the NOC and file annual audits if required."
+    ],
+    "responsible_authority": "Urban Development and Housing Department / local body fire services; District Administration (non-planning areas).",
+    "official_portal": "https://www.mpenagarpalika.gov.in",
+    "fees": "Not verified.",
+    "processing_time": "Indicative 30 days (Invest MP 2024); older list 60 days.",
+    "validity": "Not verified.",
+    "renewal_information": "Annual fire audit reported (30 June).",
+    "legal_reference": "MP Bhumi Vikas Rules 2012 (as listed by Invest MP); MP Fire and Emergency Services General Rules, 2026 (reported).",
+    "related_faq_ids": [
+      "FAQ-MF-002",
+      "FAQ-PS-006"
+    ],
+    "source_urls": [
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf",
+      "SECONDARY: https://www.gktoday.in/madhya-pradesh-brings-fire-safety-rules-into-force/",
+      "SECONDARY: https://www.freepressjournal.in/bhopal/mp-assembly-passes-fire-safety-bill-fines-up-to-5-lakh-for-norm-violations"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "low"
+  },
+  {
+    "faq_id": "FAQ-CB-011",
+    "business_category": "Common Business",
+    "subcategory": "Single window",
+    "topic": "Finding all applicable licences; applying together",
+    "question": "What is the easiest way to find all my applicable licences, and can I apply for several approvals together?",
+    "alternative_questions": [
+      "mere business ke liye kaun kaun si licence lagegi",
+      "single window MP industry",
+      "Intention to Invest acknowledgement certificate",
+      "apply multiple approvals one portal"
+    ],
+    "simple_answer": "Describe your profile (product, location type, premises, scale, workers, ownership, whether you sell outside MP) and check it against Invest MP's sector-wise clearance lists. Many approvals can be filed in parallel through their own portals; Invest MP also describes an 'Intention to Invest' acknowledgement certificate valid for three years for specified approvals.",
+    "detailed_answer": "Invest MP publishes sector-specific clearance lists (for example Food and Dairy, Automobile, Healthcare, Tourism) giving the authority, governing law, indicative timeline and application link for each clearance. An EoDB brochure on the same site says a unit can file 'Intention to Invest' on the Invest portal and receive an acknowledgement certificate that has the effect of an approval for three years for approvals under seven departments; the scope is not fully clear from the text retrieved and should be checked. The assistant should not claim a user is exempt from an approval on this basis without confirming.",
+    "applicability_conditions": [
+      "Depends on profile."
+    ],
+    "required_documents": [
+      "Not applicable."
+    ],
+    "application_steps": [
+      "Collect profile details.",
+      "Match against sector clearance list.",
+      "File applications in a sensible order (FAQ-MF-002)."
+    ],
+    "responsible_authority": "Invest MP / Department of Industrial Policy and Investment Promotion.",
+    "official_portal": "https://invest.mp.gov.in/services/",
+    "fees": "Not applicable.",
+    "processing_time": "Not applicable.",
+    "validity": "Acknowledgement certificate: three years (per brochure).",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "As described in Invest MP's EoDB brochure.",
+    "related_faq_ids": [
+      "FAQ-MF-002",
+      "FAQ-CB-005"
+    ],
+    "source_urls": [
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf",
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/EODB-Brochure-text.pdf",
+      "https://www.nsws.gov.in/s3fs/2026-01/Madhya_Pradesh_Investment_Promotion_Scheme_2025.pdf"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  }
+]

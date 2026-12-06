@@ -1,0 +1,311 @@
+{
+  "meta": {
+    "project": "ApprovalMap MP",
+    "as_of": "2026-12-06",
+    "scope": "Additional knowledge base (gap-filling). Existing FAQ database was NOT available to this run; see related_existing handling.",
+    "id_scheme": "ADD-<CAT>-NNN; related_existing.record_ids left empty for later join on topic_keys",
+    "status_values": [
+      "REQUIRED",
+      "CONDITIONAL",
+      "NEEDS_VERIFICATION",
+      "NOT_APPLICABLE",
+      "INFORMATIONAL"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "FSSAI order dated 13 Mar 2026 - revised turnover thresholds",
+      "reliability": "primary",
+      "publisher": "FSSAI",
+      "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf",
+      "opened_in_this_run": true,
+      "used_for": "Registration up to Rs 1.5 cr; State licence above 1.5 cr up to 50 cr; Central above 50 cr"
+    },
+    {
+      "id": "S02",
+      "title": "FSSAI order dated 27 Mar 2026 - thresholds effective 1 Apr 2026",
+      "reliability": "primary",
+      "publisher": "FSSAI",
+      "url": "https://www.fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf",
+      "opened_in_this_run": true,
+      "used_for": "Confirms effective date 1 April 2026 for all FBOs"
+    },
+    {
+      "id": "S03",
+      "title": "FoSCoS Kind-of-Business eligibility matrix (updated 01.04.2026)",
+      "reliability": "primary",
+      "publisher": "FSSAI / FoSCoS",
+      "url": "https://foscos.fssai.gov.in/assets/docs/Revised_2ndApril2026KindofBusinessEligibility.pdf",
+      "opened_in_this_run": true,
+      "used_for": "Per-activity category and fee table (e.g. State licence Rs 5,000 and Central Rs 7,500 for several manufacturing kinds; Registration Rs 100). Some activities (e.g. 100% export oriented units, petty milk vendors) have special rows"
+    },
+    {
+      "id": "S04",
+      "title": "FSSAI press release on reforms (13 Mar 2026)",
+      "reliability": "primary",
+      "publisher": "FSSAI",
+      "url": "https://fssai.gov.in/upload/uploadfiles/files/Press%20Release_FSSAI%20Reforms_130326.pdf",
+      "opened_in_this_run": true,
+      "used_for": "Announces threshold increase"
+    },
+    {
+      "id": "S05",
+      "title": "Business Standard: Maharashtra moved Bombay HC against FSSAI regulations (Nov 2026)",
+      "reliability": "secondary-news",
+      "publisher": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/maharashtra-government-bombay-hc-fssai-food-safety-regulations-india-rules-126110300975_1.html",
+      "opened_in_this_run": true,
+      "used_for": "Shows the revised FSSAI limits are being legally challenged by a state; outcome not checked"
+    },
+    {
+      "id": "S06",
+      "title": "INVEST MP single window portal (MPIDC)",
+      "reliability": "primary",
+      "publisher": "MP Industrial Development Corporation",
+      "url": "https://invest.mp.gov.in/",
+      "opened_in_this_run": true,
+      "used_for": "Intention to Invest, pre-establishment and pre-operational approvals, incentive CAF"
+    },
+    {
+      "id": "S07",
+      "title": "EODB brochure: MP Udyogon Ki Sthapna Evam Parichalan Ka Saralikaran Adhiniyam, 2023",
+      "reliability": "primary",
+      "publisher": "Dept of Industrial Policy & Investment Promotion, MP",
+      "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/EODB-Brochure-text.pdf",
+      "opened_in_this_run": true,
+      "used_for": "Act published 17 Mar 2023; applies in notified industrial areas; Acknowledgement Certificate via Intention to Invest; inspections under the Act"
+    },
+    {
+      "id": "S08",
+      "title": "List of approvals exempted under the 2023 Act",
+      "reliability": "primary",
+      "publisher": "Dept of Industrial Policy & Investment Promotion, MP",
+      "url": "https://invest.mp.gov.in/wp-content/uploads/2024/07/List-of-approvals-under-Act.pdf",
+      "opened_in_this_run": true,
+      "used_for": "Lists exempted approvals incl. factory licence, factory plan layout, S&E registration, fire plan approval, building permission in industrial areas"
+    },
+    {
+      "id": "S09",
+      "title": "MP Best Practice 01: Start Your Business in 30 Days",
+      "reliability": "primary",
+      "publisher": "Govt of MP",
+      "url": "https://invest.mp.gov.in/wp-content/uploads/2025/01/Best-Practice-01_Start-Your-Business-in-30-Days.pdf",
+      "opened_in_this_run": true,
+      "used_for": "45 services across nine departments; deemed approvals and auto-generation provisions"
+    },
+    {
+      "id": "S10",
+      "title": "TeamLease RegTech: MP Ease of Doing Business Rules, 2026 (notified 14 Oct 2026)",
+      "reliability": "secondary-legal-update",
+      "publisher": "TeamLease RegTech",
+      "url": "https://teamleaseregtech.com/updates/article/60599/madhya-pradesh-ease-of-doing-business-rules-2026",
+      "opened_in_this_run": true,
+      "used_for": "SIFC, DIFCs, MPIDC as state nodal agency, API-integrated single window, self-declaration for low-risk, grievance redressal. Primary gazette text not read"
+    },
+    {
+      "id": "S11",
+      "title": "PIB explainer: OSH Code 2020 (22 Nov 2025)",
+      "reliability": "primary",
+      "publisher": "PIB / Ministry of Labour",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+      "opened_in_this_run": true,
+      "used_for": "Factory licence threshold 10->20 workers with power, 20->40 without power"
+    },
+    {
+      "id": "S12",
+      "title": "Ministry of Labour release: four Labour Codes in force from 21 Nov 2025",
+      "reliability": "primary",
+      "publisher": "Ministry of Labour & Employment",
+      "url": "https://labour.gov.in/sites/default/files/pib2192463.pdf",
+      "opened_in_this_run": true,
+      "used_for": "29 laws rationalised into four Codes"
+    },
+    {
+      "id": "S13",
+      "title": "Khaitan ELB Bulletin Dec 2025: MP Labour Laws (Amendment) and Miscellaneous Provisions Act, 2025",
+      "reliability": "secondary-legal-update",
+      "publisher": "Khaitan & Co via Mondaq",
+      "url": "https://www.mondaq.com/india/employment-litigation-tribunals/1734428/elb-e-bulletin-december-2025-%7c-volume-vii-%7c-issue-xii",
+      "opened_in_this_run": true,
+      "used_for": "MP Act gazetted 27 Nov 2025; contract labour threshold 50; factory 20 (power) / 40 (no power)"
+    },
+    {
+      "id": "S14",
+      "title": "King Stubb & Kasiva via Legal500: central rules under four Codes notified 8 May 2026",
+      "reliability": "secondary-legal-update",
+      "publisher": "Legal500",
+      "url": "https://www.legal500.com/developments/?p=56472",
+      "opened_in_this_run": true,
+      "used_for": "Central rules notified 8 May 2026; state rules still evolving"
+    },
+    {
+      "id": "S15",
+      "title": "MP Labour Dept document management system (Shram Seva / MPOnline)",
+      "reliability": "primary",
+      "publisher": "Labour Commissioner, Indore",
+      "url": "https://labour.mponline.gov.in/Portal/Services/Shram/DMS/Citizen/Display_Documents.aspx?Sid=18",
+      "opened_in_this_run": true,
+      "used_for": "Lists notifications incl. S&E Second Amendment Act 2025 (15 Dec 2025), 27 Mar 2026 notification under Factories Act ss.41-B/112, 10 Jul 2026 appointment of IH&S Assistant Directors as Inspector-cum-Facilitators"
+    },
+    {
+      "id": "S16",
+      "title": "SCC Online: MP Shops & Establishments (Second Amendment) Act 2025 explained",
+      "reliability": "secondary-legal-update",
+      "publisher": "SCC Online",
+      "url": "https://www.scconline.com/blog/post/2025/12/19/madhya-pradesh-shops-and-establishments-second-amendment-2025-explained/",
+      "opened_in_this_run": true,
+      "used_for": "Central inspection system and digital registration; notified 15 Dec 2025"
+    },
+    {
+      "id": "S17",
+      "title": "Rajya Sabha/Parliament answer on CPCB categories and white-category exemption",
+      "reliability": "primary",
+      "publisher": "Parliament of India",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2986200/1/AS288_gUTqy2.pdf",
+      "opened_in_this_run": true,
+      "used_for": "White category (PI<=20) exempt from consent to establish/operate; other categories need CTO"
+    },
+    {
+      "id": "S18",
+      "title": "NGT record: MPPCB action taken report on jaggery units",
+      "reliability": "primary",
+      "publisher": "National Green Tribunal / MPPCB",
+      "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/22.1.25%20OA%20215-ATR%2C%20VKT.pdf",
+      "opened_in_this_run": true,
+      "used_for": "MPPCB states jaggery units are white category; units with boilers have taken CTE/CTO"
+    },
+    {
+      "id": "S19",
+      "title": "MP Labour Dept circular 09 Apr 2026 on cancelling auto-generated S&E registrations based on false documents",
+      "reliability": "primary",
+      "publisher": "Labour Commissioner, Indore",
+      "url": "https://labour.mponline.gov.in/Portal/Services/Shram/DMS/Citizen/Display_Documents.aspx?Sid=4",
+      "opened_in_this_run": true,
+      "used_for": "Registrations issued on incorrect/false documents can be cancelled"
+    },
+    {
+      "id": "S20",
+      "title": "India TV: MP Workplace Empowerment Code 2026 (24x7 shops) - news report",
+      "reliability": "secondary-news",
+      "publisher": "India TV",
+      "url": "https://www.indiatvnews.com/madhya-pradesh/madhya-pradesh-allows-shops-hotels-restaurants-and-malls-to-stay-open-24x7-check-details-here-2026-08-13-1051288",
+      "opened_in_this_run": true,
+      "used_for": "Reported Aug 2026; official notification not read"
+    },
+    {
+      "id": "S21",
+      "title": "MP old INVEST portal service-timeline document (2021)",
+      "reliability": "primary-possibly-outdated",
+      "publisher": "MPTRIFAC / MPIDC",
+      "url": "https://invest.mp.gov.in/old_portal/wp-content/uploads/2021/06/Service.pdf",
+      "opened_in_this_run": true,
+      "used_for": "Timelines notified under the state Public Service Guarantee Act; 2021 vintage - may be outdated"
+    },
+    {
+      "id": "S22",
+      "title": "MP Best Practice 02: exemption from approvals for 3 years",
+      "reliability": "primary",
+      "publisher": "Govt of MP",
+      "url": "https://invest.mp.gov.in/wp-content/uploads/2025/01/Best-Practice-02_Exemption-to-Industries-from-taking-approvals-for-a-period-of-3-years.pdf",
+      "opened_in_this_run": true,
+      "used_for": "Intention to Invest with Acknowledgement Certificate enables commencement; time-bound exemption"
+    },
+    {
+      "id": "S23",
+      "title": "Khaitan ELB Bulletin Jan 2026: MP draft rules under labour codes",
+      "reliability": "secondary-legal-update",
+      "publisher": "Khaitan & Co",
+      "url": "https://www.khaitanco.com/sites/default/files/2026-02/ELB%20Bulletin-January%202026.pdf",
+      "opened_in_this_run": true,
+      "used_for": "MP released draft rules under the Codes by Jan 2026; final status not checked"
+    },
+    {
+      "id": "S24",
+      "title": "MP Shram Seva portal (Labour Dept)",
+      "reliability": "primary-portal",
+      "publisher": "MP Labour Department / MPOnline",
+      "url": "https://labour.mponline.gov.in/",
+      "opened_in_this_run": true,
+      "used_for": "Online S&E registration and other labour services"
+    },
+    {
+      "id": "P01",
+      "title": "FoSCoS - FSSAI licensing and registration portal",
+      "reliability": "application-portal",
+      "publisher": "FSSAI",
+      "url": "https://foscos.fssai.gov.in/",
+      "opened_in_this_run": false,
+      "used_for": "Apply for FSSAI registration/licence"
+    },
+    {
+      "id": "P02",
+      "title": "Udyam Registration portal",
+      "reliability": "application-portal",
+      "publisher": "Ministry of MSME",
+      "url": "https://udyamregistration.gov.in/",
+      "opened_in_this_run": false,
+      "used_for": "MSME registration (recognition, not an operating licence)"
+    },
+    {
+      "id": "P03",
+      "title": "GST portal",
+      "reliability": "application-portal",
+      "publisher": "GSTN",
+      "url": "https://www.gst.gov.in/",
+      "opened_in_this_run": false,
+      "used_for": "GST registration"
+    },
+    {
+      "id": "P04",
+      "title": "Shram Suvidha portal",
+      "reliability": "application-portal",
+      "publisher": "Ministry of Labour",
+      "url": "https://shramsuvidha.gov.in/",
+      "opened_in_this_run": false,
+      "used_for": "Central labour services portal"
+    },
+    {
+      "id": "P05",
+      "title": "MPOnline",
+      "reliability": "application-portal",
+      "publisher": "MP Online Ltd",
+      "url": "https://www.mponline.gov.in/",
+      "opened_in_this_run": false,
+      "used_for": "State e-services gateway"
+    },
+    {
+      "id": "P06",
+      "title": "MP Pollution Control Board",
+      "reliability": "application-portal",
+      "publisher": "MPPCB",
+      "url": "https://mppcb.mp.gov.in/",
+      "opened_in_this_run": false,
+      "used_for": "Domain not re-verified this run; do NOT confuse with Maharashtra's mpcb.gov.in"
+    },
+    {
+      "id": "P07",
+      "title": "StartUp MP",
+      "reliability": "application-portal",
+      "publisher": "Govt of MP",
+      "url": "https://startup.mp.gov.in/",
+      "opened_in_this_run": false,
+      "used_for": "Startup policy portal (listed on NeGD directory); URL not opened"
+    },
+    {
+      "id": "P08",
+      "title": "National Single Window System",
+      "reliability": "application-portal",
+      "publisher": "DPIIT",
+      "url": "https://www.nsws.gov.in/",
+      "opened_in_this_run": false,
+      "used_for": "Central approvals guide/applications"
+    }
+  ],
+  "precedence": [
+    "primary official (dated, newest)",
+    "official portal/FAQ",
+    "gazette via reputable legal update",
+    "news/blog (never sole basis for REQUIRED)"
+  ]
+}

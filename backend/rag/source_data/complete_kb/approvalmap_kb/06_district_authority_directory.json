@@ -1,0 +1,5513 @@
+{
+  "meta": {
+    "project": "ApprovalMap MP",
+    "as_of": "2026-12-06",
+    "scope": "Additional knowledge base (gap-filling). Existing FAQ database was NOT available to this run; see related_existing handling.",
+    "id_scheme": "ADD-<CAT>-NNN; related_existing.record_ids left empty for later join on topic_keys",
+    "status_values": [
+      "REQUIRED",
+      "CONDITIONAL",
+      "NEEDS_VERIFICATION",
+      "NOT_APPLICABLE",
+      "INFORMATIONAL"
+    ]
+  },
+  "warning": "Contact details intentionally NOT filled: none were verified. Division mapping and district count (55) must be rechecked against official lists; new districts may still share offices.",
+  "statewide_authorities": [
+    {
+      "id": "AUTH-001",
+      "name": "MP Industrial Development Corporation (MPIDC) / INVEST single window",
+      "role": "State nodal agency and single-window secretariat (older documents name MPTRIFAC; conflict noted)",
+      "portal": "https://invest.mp.gov.in/",
+      "sources": [
+        "S06",
+        "S10",
+        "S21"
+      ],
+      "verified": "partly"
+    },
+    {
+      "id": "AUTH-002",
+      "name": "State and District Investment Facilitation Committees (SIFC/DIFC)",
+      "role": "Created under MP Ease of Doing Business Rules 2026 (secondary report)",
+      "portal": null,
+      "sources": [
+        "S10"
+      ],
+      "verified": "secondary-only"
+    },
+    {
+      "id": "AUTH-003",
+      "name": "Department of Micro, Small & Medium Enterprises / DTIC",
+      "role": "District entrepreneur support; building permission in some industrial areas",
+      "portal": null,
+      "sources": [
+        "S08"
+      ],
+      "verified": "partly"
+    },
+    {
+      "id": "AUTH-004",
+      "name": "Labour Department (Labour Commissioner, Indore) - Shram Seva",
+      "role": "S&E registration, labour laws, factory inspection",
+      "portal": "https://labour.mponline.gov.in/",
+      "sources": [
+        "S15",
+        "S16",
+        "S24"
+      ],
+      "verified": "yes"
+    },
+    {
+      "id": "AUTH-005",
+      "name": "Industrial Health & Safety (Assistant Directors as Inspector-cum-Facilitators)",
+      "role": "Factory safety inspection and facilitation",
+      "portal": null,
+      "sources": [
+        "S15"
+      ],
+      "verified": "yes"
+    },
+    {
+      "id": "AUTH-006",
+      "name": "Madhya Pradesh Pollution Control Board (MPPCB)",
+      "role": "Consent to Establish/Operate, waste authorisations",
+      "portal": "https://mppcb.mp.gov.in/",
+      "sources": [
+        "S17",
+        "S18",
+        "P06"
+      ],
+      "verified": "domain-not-verified"
+    },
+    {
+      "id": "AUTH-007",
+      "name": "Commissioner Food Safety, MP / FSSAI (FoSCoS)",
+      "role": "Food registrations and licences",
+      "portal": "https://foscos.fssai.gov.in/",
+      "sources": [
+        "S03",
+        "P01"
+      ],
+      "verified": "yes"
+    },
+    {
+      "id": "AUTH-008",
+      "name": "Urban Development & Housing Department / urban local bodies",
+      "role": "Building and fire plan approvals in planning areas",
+      "portal": null,
+      "sources": [
+        "S08"
+      ],
+      "verified": "partly"
+    },
+    {
+      "id": "AUTH-009",
+      "name": "Panchayat & Rural Development Department / Gram Panchayats",
+      "role": "Building permission in non-planning areas",
+      "portal": null,
+      "sources": [
+        "S08"
+      ],
+      "verified": "partly"
+    },
+    {
+      "id": "AUTH-010",
+      "name": "Energy Department / electricity distribution companies",
+      "role": "Power connection and electrical safety",
+      "portal": null,
+      "sources": [
+        "S08"
+      ],
+      "verified": "partly"
+    },
+    {
+      "id": "AUTH-011",
+      "name": "Revenue department (Tehsil / Collector)",
+      "role": "Land records and land-use conversion",
+      "portal": null,
+      "sources": [],
+      "verified": "no"
+    }
+  ],
+  "role_templates": [
+    {
+      "role_id": "collector_office",
+      "role": "Collector / District Magistrate office",
+      "purpose": "District administration; land and revenue matters"
+    },
+    {
+      "role_id": "dtic",
+      "role": "District Trade & Industry Centre (MSME dept)",
+      "purpose": "Local entrepreneur support; INVEST portal help"
+    },
+    {
+      "role_id": "food_safety_officer",
+      "role": "Food Safety Officer / Designated Officer",
+      "purpose": "FSSAI registration and licences at district level"
+    },
+    {
+      "role_id": "pcb_office",
+      "role": "MPPCB regional or sub-regional office covering the district",
+      "purpose": "Pollution consents"
+    },
+    {
+      "role_id": "labour_office",
+      "role": "Labour Department office",
+      "purpose": "S&E, labour registrations and inspections"
+    },
+    {
+      "role_id": "local_body",
+      "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+      "purpose": "Local permissions and building rules"
+    },
+    {
+      "role_id": "fire_service",
+      "role": "Fire service / local body fire cell",
+      "purpose": "Fire safety"
+    },
+    {
+      "role_id": "electricity_discom",
+      "role": "Electricity distribution company for the area",
+      "purpose": "Power connection"
+    }
+  ],
+  "district_count": 55,
+  "districts": [
+    {
+      "id": "DIST-001",
+      "name_en": "Agar Malwa",
+      "name_hi": "आगर मालवा",
+      "division_unverified": "Ujjain",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-002",
+      "name_en": "Alirajpur",
+      "name_hi": "अलीराजपुर",
+      "division_unverified": "Indore",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-003",
+      "name_en": "Anuppur",
+      "name_hi": "अनूपपुर",
+      "division_unverified": "Shahdol",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-004",
+      "name_en": "Ashoknagar",
+      "name_hi": "अशोकनगर",
+      "division_unverified": "Gwalior",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-005",
+      "name_en": "Balaghat",
+      "name_hi": "बालाघाट",
+      "division_unverified": "Jabalpur",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-006",
+      "name_en": "Barwani",
+      "name_hi": "बड़वानी",
+      "division_unverified": "Indore",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-007",
+      "name_en": "Betul",
+      "name_hi": "बैतूल",
+      "division_unverified": "Narmadapuram",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-008",
+      "name_en": "Bhind",
+      "name_hi": "भिंड",
+      "division_unverified": "Chambal",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-009",
+      "name_en": "Bhopal",
+      "name_hi": "भोपाल",
+      "division_unverified": "Bhopal",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-010",
+      "name_en": "Burhanpur",
+      "name_hi": "बुरहानपुर",
+      "division_unverified": "Indore",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-011",
+      "name_en": "Chhatarpur",
+      "name_hi": "छतरपुर",
+      "division_unverified": "Sagar",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-012",
+      "name_en": "Chhindwara",
+      "name_hi": "छिंदवाड़ा",
+      "division_unverified": "Jabalpur",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-013",
+      "name_en": "Damoh",
+      "name_hi": "दमोह",
+      "division_unverified": "Sagar",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-014",
+      "name_en": "Datia",
+      "name_hi": "दतिया",
+      "division_unverified": "Gwalior",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-015",
+      "name_en": "Dewas",
+      "name_hi": "देवास",
+      "division_unverified": "Ujjain",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-016",
+      "name_en": "Dhar",
+      "name_hi": "धार",
+      "division_unverified": "Indore",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-017",
+      "name_en": "Dindori",
+      "name_hi": "डिंडोरी",
+      "division_unverified": "Jabalpur",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-018",
+      "name_en": "Guna",
+      "name_hi": "गुना",
+      "division_unverified": "Gwalior",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-019",
+      "name_en": "Gwalior",
+      "name_hi": "ग्वालियर",
+      "division_unverified": "Gwalior",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-020",
+      "name_en": "Harda",
+      "name_hi": "हरदा",
+      "division_unverified": "Narmadapuram",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-021",
+      "name_en": "Indore",
+      "name_hi": "इंदौर",
+      "division_unverified": "Indore",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-022",
+      "name_en": "Jabalpur",
+      "name_hi": "जबलपुर",
+      "division_unverified": "Jabalpur",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-023",
+      "name_en": "Jhabua",
+      "name_hi": "झाबुआ",
+      "division_unverified": "Indore",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-024",
+      "name_en": "Katni",
+      "name_hi": "कटनी",
+      "division_unverified": "Jabalpur",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-025",
+      "name_en": "Khandwa",
+      "name_hi": "खंडवा",
+      "division_unverified": "Indore",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-026",
+      "name_en": "Khargone",
+      "name_hi": "खरगोन",
+      "division_unverified": "Indore",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-027",
+      "name_en": "Maihar",
+      "name_hi": "मैहर",
+      "division_unverified": "Rewa",
+      "recently_created": true,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-028",
+      "name_en": "Mandla",
+      "name_hi": "मंडला",
+      "division_unverified": "Jabalpur",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-029",
+      "name_en": "Mandsaur",
+      "name_hi": "मंदसौर",
+      "division_unverified": "Ujjain",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-030",
+      "name_en": "Mauganj",
+      "name_hi": "मऊगंज",
+      "division_unverified": "Rewa",
+      "recently_created": true,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-031",
+      "name_en": "Morena",
+      "name_hi": "मुरैना",
+      "division_unverified": "Chambal",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-032",
+      "name_en": "Narmadapuram",
+      "name_hi": "नर्मदापुरम",
+      "division_unverified": "Narmadapuram",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-033",
+      "name_en": "Narsinghpur",
+      "name_hi": "नरसिंहपुर",
+      "division_unverified": "Jabalpur",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-034",
+      "name_en": "Neemuch",
+      "name_hi": "नीमच",
+      "division_unverified": "Ujjain",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-035",
+      "name_en": "Niwari",
+      "name_hi": "निवाड़ी",
+      "division_unverified": "Sagar",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-036",
+      "name_en": "Pandhurna",
+      "name_hi": "पांढुर्णा",
+      "division_unverified": "Jabalpur",
+      "recently_created": true,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-037",
+      "name_en": "Panna",
+      "name_hi": "पन्ना",
+      "division_unverified": "Sagar",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-038",
+      "name_en": "Raisen",
+      "name_hi": "रायसेन",
+      "division_unverified": "Bhopal",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-039",
+      "name_en": "Rajgarh",
+      "name_hi": "राजगढ़",
+      "division_unverified": "Bhopal",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-040",
+      "name_en": "Ratlam",
+      "name_hi": "रतलाम",
+      "division_unverified": "Ujjain",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-041",
+      "name_en": "Rewa",
+      "name_hi": "रीवा",
+      "division_unverified": "Rewa",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-042",
+      "name_en": "Sagar",
+      "name_hi": "सागर",
+      "division_unverified": "Sagar",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-043",
+      "name_en": "Satna",
+      "name_hi": "सतना",
+      "division_unverified": "Rewa",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-044",
+      "name_en": "Sehore",
+      "name_hi": "सीहोर",
+      "division_unverified": "Bhopal",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-045",
+      "name_en": "Seoni",
+      "name_hi": "सिवनी",
+      "division_unverified": "Jabalpur",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-046",
+      "name_en": "Shahdol",
+      "name_hi": "शहडोल",
+      "division_unverified": "Shahdol",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-047",
+      "name_en": "Shajapur",
+      "name_hi": "शाजापुर",
+      "division_unverified": "Ujjain",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-048",
+      "name_en": "Sheopur",
+      "name_hi": "श्योपुर",
+      "division_unverified": "Chambal",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-049",
+      "name_en": "Shivpuri",
+      "name_hi": "शिवपुरी",
+      "division_unverified": "Gwalior",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-050",
+      "name_en": "Sidhi",
+      "name_hi": "सीधी",
+      "division_unverified": "Rewa",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-051",
+      "name_en": "Singrauli",
+      "name_hi": "सिंगरौली",
+      "division_unverified": "Rewa",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-052",
+      "name_en": "Tikamgarh",
+      "name_hi": "टीकमगढ़",
+      "division_unverified": "Sagar",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-053",
+      "name_en": "Ujjain",
+      "name_hi": "उज्जैन",
+      "division_unverified": "Ujjain",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-054",
+      "name_en": "Umaria",
+      "name_hi": "उमरिया",
+      "division_unverified": "Shahdol",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    },
+    {
+      "id": "DIST-055",
+      "name_en": "Vidisha",
+      "name_hi": "विदिशा",
+      "division_unverified": "Bhopal",
+      "recently_created": false,
+      "authority_slots": [
+        {
+          "role_id": "collector_office",
+          "role": "Collector / District Magistrate office",
+          "purpose": "District administration; land and revenue matters",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "dtic",
+          "role": "District Trade & Industry Centre (MSME dept)",
+          "purpose": "Local entrepreneur support; INVEST portal help",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "food_safety_officer",
+          "role": "Food Safety Officer / Designated Officer",
+          "purpose": "FSSAI registration and licences at district level",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "pcb_office",
+          "role": "MPPCB regional or sub-regional office covering the district",
+          "purpose": "Pollution consents",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "labour_office",
+          "role": "Labour Department office",
+          "purpose": "S&E, labour registrations and inspections",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "local_body",
+          "role": "Municipal Corporation / Council / Nagar Parishad / Gram Panchayat",
+          "purpose": "Local permissions and building rules",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "fire_service",
+          "role": "Fire service / local body fire cell",
+          "purpose": "Fire safety",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        },
+        {
+          "role_id": "electricity_discom",
+          "role": "Electricity distribution company for the area",
+          "purpose": "Power connection",
+          "contact_name": null,
+          "address": null,
+          "phone": null,
+          "email": null,
+          "verified": false,
+          "source_id": null
+        }
+      ]
+    }
+  ]
+}

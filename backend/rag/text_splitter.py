@@ -1,22 +1,21 @@
 
-def split_documents(documents, chunk_size=1000, overlap=200):
-    chunks = []
+"""LangChain-based text chunking for ApprovalMap source documents."""
 
-    for document in documents:
-        text = document["text"]
-        start = 0
+from langchain_core.documents import Document
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-        while start < len(text):
-            end = start + chunk_size
-            chunk_text = text[start:end]
 
-            if chunk_text.strip():
-                chunks.append({
-                    "text": chunk_text,
-                    "source": document["source"],
-                    "page": document["page"]
-                })
+def split_documents(
+    documents: list[Document],
+    chunk_size: int = 1000,
+    overlap: int = 200,
+) -> list[Document]:
+    splitter = RecursiveCharacterTextSplitter(
+        chunk_size=chunk_size,
+        chunk_overlap=overlap,
+        length_function=len,
+        separators=["\n\n", "\n", ". ", " ", ""],
+        add_start_index=True,
+    )
 
-            start += chunk_size - overlap
-
-    return chunks
+    return splitter.split_documents(documents)

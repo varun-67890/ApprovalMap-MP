@@ -1,0 +1,335 @@
+[
+  {
+    "faq_id": "FAQ-MF-001",
+    "business_category": "Manufacturing",
+    "subcategory": "Labour/Factory",
+    "topic": "Factory licence and worker thresholds",
+    "question": "Do I need a factory licence for my manufacturing unit?",
+    "alternative_questions": [
+      "factory license kitne workers par lagta hai",
+      "factory act 10 workers or 20 workers",
+      "OSH Code factory threshold",
+      "do I need factory registration with 12 workers"
+    ],
+    "simple_answer": "It depends on your worker count and the state rules. Since the Labour Codes came into force on 21 Nov 2025, the OSH Code defines a 'factory' as 20 or more workers with power (40 or more without) - higher than the old 10/20. But Madhya Pradesh's own rules/forms are still being rolled out and sources conflict, so confirm with the MP Labour Department before assuming you are exempt.",
+    "detailed_answer": "Secondary sources agree that the OSH Code, 2020 came into force on 21 November 2025, replaced the Factories Act, 1948 and raised the factory threshold from 10/20 to 20/40 (with/without power, s.2(w)) unless a State notifies otherwise; establishments with 10 or more workers need a single electronic registration, and a common licence is deemed issued if not granted in 45 days. Central OSH Rules were notified on 8 May 2026. On Madhya Pradesh, sources conflict: one April 2026 snapshot lists MP among States that notified final rules under at least one Code, while another article says MP's own OSH rules were still at draft stage when written. Before the Code, MP required factory plan approval (about 7 days) and a factory licence from the Labour Department under the MP Factories Rules, 1962, per Invest MP's 2024 list. Because applicability is worker- and process-specific, never tell a user they are exempt without asking worker count, use of power and the manufacturing process.",
+    "applicability_conditions": [
+      "Depends on: number of workers on any day, use of power, a 'manufacturing process', and MP's notified rules."
+    ],
+    "required_documents": [
+      "Factory plan/layout drawings",
+      "Proof of land/building possession",
+      "Details of machinery and workers",
+      "Identity/constitution documents (indicative; MP forms not verified)"
+    ],
+    "application_steps": [
+      "Confirm applicability with the MP Labour Department.",
+      "Get factory plan approval before building/installation (as per the Department's process).",
+      "Apply for registration/licence on the Labour Department/Shram portal.",
+      "Display and maintain registers as required."
+    ],
+    "responsible_authority": "Labour Department, Government of Madhya Pradesh; Ministry of Labour and Employment (OSH Code).",
+    "official_portal": "https://labour.mponline.gov.in/Portal/Services/Shram/default.aspx ; https://registration.shramsuvidha.gov.in/user/login",
+    "fees": "Not verified (MP OSH fee schedule not found).",
+    "processing_time": "Invest MP (2024, old Act): factory plan approval 7 days, factory licence 7 days - indicative only.",
+    "validity": "Not verified under the OSH Code.",
+    "renewal_information": "Not verified.",
+    "legal_reference": "OSH Code, 2020 ss.2(w), 3, 79, 119; Factories Act 1948 (repealed per secondary sources); MP Factories Rules, 1962 (pre-Code).",
+    "related_faq_ids": [
+      "FAQ-MF-002",
+      "FAQ-PS-006",
+      "FAQ-CB-005"
+    ],
+    "source_urls": [
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf",
+      "SECONDARY: https://factohr.com/occupational-safety-health-and-working-conditions-code/",
+      "SECONDARY: https://omnivoo.com/blog/india-labour-codes-implementation-2026",
+      "SECONDARY: https://aliftechsecure.in/factory-act-attendance-register-mp/",
+      "SECONDARY: https://www.indianhrm.com/guides/osh-code-vs-factories-act",
+      "SECONDARY: https://veritect.ai/osh-whs-law/factory-registration-factories-act-1948-sop"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-MF-002",
+    "business_category": "Manufacturing",
+    "subcategory": "Sequence",
+    "topic": "Order of approvals",
+    "question": "I want to start production next month. Which approvals should I take first, and can I apply for several together?",
+    "alternative_questions": [
+      "factory shuru karne se pehle kaun si approvals chahiye",
+      "approval order for new factory in MP",
+      "can I apply for multiple licences simultaneously",
+      "Madhya Pradesh industrial clearances list"
+    ],
+    "simple_answer": "There is no single compulsory 'first licence'. Invest MP groups clearances into pre-establishment (land, building plan, fire NOC, factory plan, power/water, pollution consent to establish) and pre-operational (consent to operate, electrical inspection, permanent power, GST, trade licence, Shop and Establishment, factory licence, contract-labour licences). Many can be filed in parallel, but some depend on earlier outputs.",
+    "detailed_answer": "Based on Invest MP's common and food/dairy clearance lists (July 2024, may be partly out of date after the 2025-26 labour-code and FSSAI changes): Pre-establishment - land allotment (MPIDC, 29 days) or private land with change of land use (DTCP in planning areas; Commissioner Land Records for diversion in non-planning areas); building plan approval (MPIDC 10 days in MP industrial areas; local body 45 days; Panchayat and Rural Development 45 days elsewhere); fire NOC (local body 30 days); factory plan/layout approval (Labour Dept 7 days); temporary power connection (7 days); water connection (15 days); Consent to Establish (MPPCB 30 days). Pre-operational - Consent to Operate (30 days); electrical inspector approval for HV/DG installations (7 days); permanent power connection (7 days); Professional Tax and GST registration (1 day each); Shop and Establishment (1 day); factory licence (7 days); contract-labour licences (3 days); trade licence (30 days); for food units, FSSAI (60 days) and ULB NOC for State licence (30 days). Timelines are the portal's indicative figures, not guarantees. Invest MP also describes an 'Intention to Invest' acknowledgement certificate that can act as approval for three years for specified clearances; its scope and eligibility should be checked on invest.mp.gov.in.",
+    "applicability_conditions": [
+      "Sequence depends on industrial area vs private land, urban vs rural, product and scale."
+    ],
+    "required_documents": [
+      "See individual FAQs."
+    ],
+    "application_steps": [
+      "Choose site and confirm land use.",
+      "File building/factory plan and fire plan.",
+      "Apply for CTE before construction/installation.",
+      "Install machinery, then apply for CTO, electrical inspection and permanent connections.",
+      "Complete tax and labour registrations; start production only after mandatory consents are in place."
+    ],
+    "responsible_authority": "Multiple: MPIDC, Local body/Panchayat, DTCP/Revenue, Labour Dept, MPPCB, Discoms, Commercial Tax Dept.",
+    "official_portal": "https://invest.mp.gov.in/services/ ; https://xgn.mp.nic.in/ ; https://www.mpenagarpalika.gov.in",
+    "fees": "Varies by clearance; not verified.",
+    "processing_time": "Indicative figures above (Invest MP, 2024).",
+    "validity": "Varies.",
+    "renewal_information": "Varies.",
+    "legal_reference": "Varies by clearance (see individual FAQs).",
+    "related_faq_ids": [
+      "FAQ-MF-001",
+      "FAQ-MF-003",
+      "FAQ-MF-004",
+      "FAQ-CB-005",
+      "FAQ-CB-010",
+      "FAQ-CB-011"
+    ],
+    "source_urls": [
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf",
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/EODB-Brochure-text.pdf"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-MF-003",
+    "business_category": "Manufacturing",
+    "subcategory": "Pollution",
+    "topic": "Consent to Establish / Consent to Operate",
+    "question": "What are Consent to Establish and Consent to Operate, and can I start production before getting them?",
+    "alternative_questions": [
+      "CTE CTO kya hota hai",
+      "pollution NOC for factory MP",
+      "do I need MPPCB approval",
+      "can I start factory before pollution consent"
+    ],
+    "simple_answer": "Consent to Establish (CTE) is the Pollution Control Board's permission before you build or install a unit; Consent to Operate (CTO) is permission to start operating once the unit is ready. They apply to Red, Orange and Green category industries. White category industries do not need consent (only an intimation). Do not start production without CTO where it applies.",
+    "detailed_answer": "MPPCB categorises industries as Red, Orange, Green and White by pollution potential. Invest MP's list shows CTE (any area in the State) and CTO under the Water Act, 1974 and Air Act, 1981, both with an indicative 30 days, applied online on XGN. MPPCB's website lists a notification dated 10-12-2021 exempting 750 types of white category industries from the Board's consent. A secondary source says White-category units must intimate MPPCB within 30 days of starting with an undertaking. Validity periods and fees depend on category/investment and were not verified (secondary sources report longer validity for less polluting categories). Note: MPPCB is the Madhya Pradesh board; do not confuse it with Maharashtra's MPCB.",
+    "applicability_conditions": [
+      "Depends on the industry's category in the current MPPCB list, process, investment and location."
+    ],
+    "required_documents": [
+      "Project report/DPR",
+      "Land and layout documents",
+      "Process flow and raw material/product details",
+      "Pollution control arrangement details (ETP/APC) where applicable",
+      "Identity/constitution documents"
+    ],
+    "application_steps": [
+      "Find your activity in MPPCB's categorisation list.",
+      "Register on XGN and apply for CTE before construction/installation.",
+      "After installation, apply for CTO before commencing production.",
+      "Renew/amend consent as per the Board's rules."
+    ],
+    "responsible_authority": "Madhya Pradesh Pollution Control Board (MPPCB).",
+    "official_portal": "https://xgn.mp.nic.in/ ; https://www.mppcb.mp.gov.in/",
+    "fees": "Depends on category and investment; MPPCB publishes a fee-details page (not retrieved).",
+    "processing_time": "Indicative 30 days each (Invest MP, 2024).",
+    "validity": "Not verified (varies by category).",
+    "renewal_information": "Not verified.",
+    "legal_reference": "Water (Prevention and Control of Pollution) Act, 1974; Air (Prevention and Control of Pollution) Act, 1981; CPCB categorisation directions.",
+    "related_faq_ids": [
+      "FAQ-MF-002",
+      "FAQ-MF-006",
+      "FAQ-AP-002",
+      "FAQ-PS-001"
+    ],
+    "source_urls": [
+      "https://www.mppcb.mp.gov.in/",
+      "https://xgn.mp.nic.in/",
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf",
+      "SECONDARY: https://oer.enviraj.com/legal/procedure-for-obtaining-cte-cto-cca-in-madhya-pradesh/"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-MF-004",
+    "business_category": "Manufacturing",
+    "subcategory": "Electricity",
+    "topic": "Industrial power connection",
+    "question": "How do I get an industrial electricity connection and do I need electrical inspector approval?",
+    "alternative_questions": [
+      "factory ke liye bijli connection kaise milega",
+      "HT connection industry MP",
+      "do I need approval for DG set",
+      "electrical inspector approval factory MP"
+    ],
+    "simple_answer": "Apply for a new service connection to your area's Discom (East, West or Central zone). Temporary and permanent connections are separate applications. High-voltage installations and diesel generator sets need drawing approval and inspection by the Electrical Inspector.",
+    "detailed_answer": "Invest MP lists temporary and permanent New Service Connection applications (7 days indicative each) with Discom-specific portals, and 'Drawing approval' and 'Inspection and approval' of HV/EHV/DG/non-conventional installations by the Electrical Inspector (7 days each) through the MP Online electrical services portal. Load, tariff, security deposit and capacity limits were not verified.",
+    "applicability_conditions": [
+      "Depends on connected load, voltage level and whether you install DG sets."
+    ],
+    "required_documents": [
+      "Application form",
+      "Proof of premises",
+      "Single-line diagram/drawings for HV/DG",
+      "Identity and constitution documents"
+    ],
+    "application_steps": [
+      "Apply for temporary connection for construction if needed.",
+      "Get electrical drawings approved where HV/DG is involved.",
+      "Get installation inspected.",
+      "Apply for the permanent connection."
+    ],
+    "responsible_authority": "Concerned Discom (East/West/Central zone); Electrical Inspector (Energy Department).",
+    "official_portal": "https://smartbijlee.mpez.co.in/ ; https://mpwzservices.mpwin.co.in/mpeb_english/home ; https://portal.mpcz.in/web/eodb/ ; https://esd.mponline.gov.in/portal/services/home.aspx",
+    "fees": "Not verified.",
+    "processing_time": "Indicative 7 days per step (Invest MP, 2024).",
+    "validity": "Not applicable.",
+    "renewal_information": "Not applicable.",
+    "legal_reference": "Electricity Act, 2003 ss.42-43; MP electrical inspection rules (as listed by Invest MP).",
+    "related_faq_ids": [
+      "FAQ-MF-002"
+    ],
+    "source_urls": [
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "medium"
+  },
+  {
+    "faq_id": "FAQ-MF-005",
+    "business_category": "Manufacturing",
+    "subcategory": "Certification",
+    "topic": "BIS certification",
+    "question": "Do I need BIS (ISI) certification for my product?",
+    "alternative_questions": [
+      "ISI mark kab zaroori hota hai",
+      "BIS certification manufacturing unit",
+      "is BIS compulsory for plastic products"
+    ],
+    "simple_answer": "Only if your product is on the Government's list of products under compulsory BIS certification (through Quality Control Orders). Otherwise BIS certification is voluntary. The list changes, so check your exact product against the current official list.",
+    "detailed_answer": "Compulsory certification is product-specific and has been revised several times; a current official product list was not retrieved this round, so no product should be declared 'exempt' or 'covered' from this record. Voluntary certification can still help with tenders and buyers. Ask the user for the exact product and HS code, then verify.",
+    "applicability_conditions": [
+      "Depends on the exact product."
+    ],
+    "required_documents": [
+      "Not verified."
+    ],
+    "application_steps": [
+      "Identify product/standard.",
+      "Check BIS compulsory-certification list.",
+      "If covered, apply for BIS licence before selling."
+    ],
+    "responsible_authority": "Bureau of Indian Standards (BIS).",
+    "official_portal": "Official BIS portal - deep link not verified in this round.",
+    "fees": "Not verified in this research round - confirm on the official portal/department before relying on it.",
+    "processing_time": "Not verified in this research round - confirm on the official portal/department before relying on it.",
+    "validity": "Not verified in this research round - confirm on the official portal/department before relying on it.",
+    "renewal_information": "Not verified in this research round - confirm on the official portal/department before relying on it.",
+    "legal_reference": "BIS Act, 2016 and Quality Control Orders (not retrieved).",
+    "related_faq_ids": [
+      "FAQ-MF-006"
+    ],
+    "source_urls": [
+      "UNVERIFIED-PENDING: BIS compulsory certification product list"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "low"
+  },
+  {
+    "faq_id": "FAQ-MF-006",
+    "business_category": "Manufacturing",
+    "subcategory": "Scenario C",
+    "topic": "Plastic manufacturing unit in an industrial area",
+    "question": "I want to set up a plastic products manufacturing unit in an industrial area of Madhya Pradesh. What approvals apply?",
+    "alternative_questions": [
+      "plastic factory license MP",
+      "plastic manufacturing unit approvals industrial area",
+      "plastic bag unit permission MPPCB"
+    ],
+    "simple_answer": "In an MP industrial area, expect land allotment and building plan approval through MPIDC, Consent to Establish/Operate from MPPCB, power and water connections, factory plan/licence (as applicable), tax registrations and, depending on the product, plastic-waste registrations. Some plastic products are banned or restricted, so check your product first.",
+    "detailed_answer": "Within MP industrial areas Invest MP lists MPIDC for land allotment (29 days), building plan approval (10 days) and water connection (15 days); fire NOC from the local body; factory plan approval from the Labour Department; CTE and CTO from MPPCB. MPPCB's XGN portal lists plastic registration among its services, and the MPPCB website carries a general notice on the ban on production, storage, transportation, sale and use of plastic bags - verify that your product is allowed and which registration (if any) applies. Extended Producer Responsibility registration for plastic packaging manufacturers/producers may apply under the Plastic Waste Management Rules - not verified here. Pollution category for your specific plastic process was not verified; check the categorisation list. BIS may apply to specific products (FAQ-MF-005).",
+    "applicability_conditions": [
+      "Missing information: exact product (bags, pipes, packaging, moulded goods), virgin vs recycled material, capacity, workers, power load."
+    ],
+    "required_documents": [
+      "See FAQ-MF-002 and FAQ-MF-003."
+    ],
+    "application_steps": [
+      "Confirm product legality and category.",
+      "Secure land/plot in industrial area.",
+      "Building plan, fire, factory plan.",
+      "CTE, install, CTO.",
+      "Registrations and tax."
+    ],
+    "responsible_authority": "MPIDC; MPPCB; Labour Dept; Discom; Commercial Tax Dept.",
+    "official_portal": "https://invest.mp.gov.in/services/ ; https://xgn.mp.nic.in/",
+    "fees": "Not verified.",
+    "processing_time": "See FAQ-MF-002.",
+    "validity": "Not verified.",
+    "renewal_information": "Not verified.",
+    "legal_reference": "Water Act 1974; Air Act 1981; Plastic Waste Management Rules (applicability not verified); OSH Code 2020.",
+    "related_faq_ids": [
+      "FAQ-MF-001",
+      "FAQ-MF-002",
+      "FAQ-MF-003",
+      "FAQ-MF-005"
+    ],
+    "source_urls": [
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf",
+      "https://www.mppcb.mp.gov.in/",
+      "https://xgn.mp.nic.in/"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "low"
+  },
+  {
+    "faq_id": "FAQ-MF-007",
+    "business_category": "Manufacturing",
+    "subcategory": "Scenario F",
+    "topic": "Existing factory doubling production capacity",
+    "question": "My existing factory wants to double its production capacity. Do I need fresh approvals?",
+    "alternative_questions": [
+      "factory expansion approval MP",
+      "capacity badhane par kya naya license lagega",
+      "add new production line permission",
+      "expansion consent MPPCB"
+    ],
+    "simple_answer": "Probably several. Doubling capacity usually touches pollution consent (production quantity limits), factory/building plans, power load, fire safety, and possibly your MSME classification and subsidy position. Check each before adding machines.",
+    "detailed_answer": "Likely checks (none individually verified for MP in this round): (1) MPPCB - consent conditions normally limit production quantity, so seek amendment/expansion consent before increasing output; (2) Labour Department - approval of plan changes and updated registration/licence details; (3) Discom/Electrical Inspector - load enhancement and inspection of new HV/DG equipment; (4) Fire NOC for new construction and under the new MP fire rules; (5) FSSAI - modify licence if food, and re-check category if turnover crosses a band; (6) GST - amend registration for new places of business; (7) Udyam - update investment/turnover; the classification uses both limits; (8) subsidies - MP policies are reported to cover expansion/diversification units but conditions (such as when to apply) must be confirmed before you invest. Information needed: what exactly is expanding (building, machines, products), current consent conditions and licence details.",
+    "applicability_conditions": [
+      "Depends on consent conditions, building changes, new products and worker count."
+    ],
+    "required_documents": [
+      "Revised plans/DPR",
+      "Existing consent and licence copies",
+      "Machinery list"
+    ],
+    "application_steps": [
+      "Review existing consent/licence conditions.",
+      "File amendments/expansion applications before installing.",
+      "Update registrations after commissioning."
+    ],
+    "responsible_authority": "MPPCB; Labour Dept; Discom; Local body; FSSAI; Commercial Tax Dept; MSME Dept.",
+    "official_portal": "https://xgn.mp.nic.in/ ; https://invest.mp.gov.in/services/",
+    "fees": "Not verified.",
+    "processing_time": "Not verified.",
+    "validity": "Not verified.",
+    "renewal_information": "Not verified.",
+    "legal_reference": "Water Act 1974; Air Act 1981; OSH Code 2020; FSS Act 2006 (as applicable).",
+    "related_faq_ids": [
+      "FAQ-MF-001",
+      "FAQ-MF-003",
+      "FAQ-FP-007",
+      "FAQ-GS-001",
+      "FAQ-CB-003"
+    ],
+    "source_urls": [
+      "SECONDARY: https://bizastra.com/madhya-pradesh/",
+      "https://invest.mp.gov.in/wp-content/uploads/2024/07/food-dairy-products-clearances.pdf"
+    ],
+    "verification_date": "2026-12-06",
+    "confidence_level": "low"
+  }
+]

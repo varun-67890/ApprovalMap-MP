@@ -1,0 +1,879 @@
+{
+  "meta": {
+    "project": "ApprovalMap MP",
+    "as_of": "2026-12-06",
+    "scope": "Additional knowledge base (gap-filling). Existing FAQ database was NOT available to this run; see related_existing handling.",
+    "id_scheme": "ADD-<CAT>-NNN; related_existing.record_ids left empty for later join on topic_keys",
+    "status_values": [
+      "REQUIRED",
+      "CONDITIONAL",
+      "NEEDS_VERIFICATION",
+      "NOT_APPLICABLE",
+      "INFORMATIONAL"
+    ]
+  },
+  "count": 30,
+  "intents": [
+    {
+      "id": "INT-001",
+      "intent": "starting_where_to_begin",
+      "canonical_question": "I want to start a food processing unit in MP. Where do I start?",
+      "variations_en": [
+        "how to start food business mp",
+        "kya kya chahiye food unit ke liye",
+        "new unit kholna hai, pehle kya karu",
+        "step by step process to open processing unit in madhya pradesh",
+        "starting a small food factory, what first?"
+      ],
+      "likely_follow_ups": [
+        "What will you make?",
+        "Is it a village or city?",
+        "Do you already have a place?"
+      ],
+      "related_faq_ids": [
+        "ADD-MIS-002",
+        "ADD-RUR-001"
+      ],
+      "required_profile_question_ids": [
+        "PRF-001",
+        "PRF-003",
+        "PRF-012"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "start.first_steps"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-002",
+      "intent": "fssai_which_type",
+      "canonical_question": "Which FSSAI type do I need?",
+      "variations_en": [
+        "registration or licence?",
+        "fssai registration vs license difference",
+        "do i need state licence",
+        "fssai kitna turnover pe kaunsa",
+        "what is the limit for fssai registration now"
+      ],
+      "likely_follow_ups": [
+        "What is your turnover?",
+        "What exactly do you make?"
+      ],
+      "related_faq_ids": [
+        "ADD-CNF-001",
+        "ADD-MIS-005"
+      ],
+      "required_profile_question_ids": [
+        "PRF-007",
+        "PRF-002"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "fssai.categories"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-003",
+      "intent": "fssai_old_limit",
+      "canonical_question": "Is the 12 lakh limit still valid?",
+      "variations_en": [
+        "12 lakh wali limit abhi hai kya",
+        "20 crore state licence limit",
+        "old fssai limits",
+        "is fssai turnover limit changed",
+        "fssai new rule april 2026"
+      ],
+      "likely_follow_ups": [
+        "Does it apply to my existing licence?"
+      ],
+      "related_faq_ids": [
+        "ADD-CNF-001",
+        "ADD-UNR-003"
+      ],
+      "required_profile_question_ids": [
+        "PRF-007",
+        "PRF-045"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "fssai.categories"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-004",
+      "intent": "fssai_fees",
+      "canonical_question": "What is the fee?",
+      "variations_en": [
+        "fssai fees",
+        "how much to pay for registration",
+        "state licence fee kitni",
+        "cost of food licence",
+        "licence ka kharcha"
+      ],
+      "likely_follow_ups": [
+        "Do I pay every year?"
+      ],
+      "related_faq_ids": [
+        "ADD-CNF-005"
+      ],
+      "required_profile_question_ids": [
+        "PRF-002",
+        "PRF-007"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "fssai.fees"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-005",
+      "intent": "pollution_need",
+      "canonical_question": "Do I need pollution board permission?",
+      "variations_en": [
+        "pcb noc",
+        "kya pollution board se permission lagegi",
+        "consent to establish zaroori hai?",
+        "do small units need pollution consent",
+        "white category kya hota hai"
+      ],
+      "likely_follow_ups": [
+        "What process do you use?",
+        "Do you have a boiler?"
+      ],
+      "related_faq_ids": [
+        "ADD-RUR-005",
+        "ADD-MIS-007",
+        "ADD-EXC-001"
+      ],
+      "required_profile_question_ids": [
+        "PRF-022",
+        "PRF-023",
+        "PRF-025"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "pcb.consent"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-006",
+      "intent": "factory_licence",
+      "canonical_question": "Do I need a factory licence?",
+      "variations_en": [
+        "factory license kab chahiye",
+        "workers kitne ho to factory act lagta hai",
+        "10 workers wala rule",
+        "factory registration limit",
+        "do i need labour department approval"
+      ],
+      "likely_follow_ups": [
+        "How many workers and do you use power?"
+      ],
+      "related_faq_ids": [
+        "ADD-CNF-002",
+        "ADD-EXC-008"
+      ],
+      "required_profile_question_ids": [
+        "PRF-018",
+        "PRF-019"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "labour.factory_threshold"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-007",
+      "intent": "shop_registration",
+      "canonical_question": "Do I need shop and establishment registration?",
+      "variations_en": [
+        "dukan aur sthapna registration",
+        "S&E registration mp online",
+        "shram seva portal registration",
+        "is shop act needed for factory",
+        "how to register on shram seva"
+      ],
+      "likely_follow_ups": [
+        "Is it a shop or a factory?"
+      ],
+      "related_faq_ids": [
+        "ADD-UNR-004",
+        "ADD-EXC-010"
+      ],
+      "required_profile_question_ids": [
+        "PRF-001",
+        "PRF-018"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "labour.shops_establishment"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-008",
+      "intent": "local_permission",
+      "canonical_question": "Do I need panchayat or municipal permission?",
+      "variations_en": [
+        "nagar nigam noc",
+        "gram panchayat NOC for factory",
+        "trade licence kaha se",
+        "local body permission for small unit",
+        "building permission for shed"
+      ],
+      "likely_follow_ups": [
+        "Is the land in a village or city?"
+      ],
+      "related_faq_ids": [
+        "ADD-RUR-002",
+        "ADD-RUR-003"
+      ],
+      "required_profile_question_ids": [
+        "PRF-012",
+        "PRF-013",
+        "PRF-015"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "local_body.trade_licence"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-009",
+      "intent": "agri_land",
+      "canonical_question": "Can I build on agricultural land?",
+      "variations_en": [
+        "kheti ki zameen par factory",
+        "land diversion kaise",
+        "agri land to industrial",
+        "can i start unit on my farm land",
+        "zameen ka use badalna"
+      ],
+      "likely_follow_ups": [
+        "Is the land in your name?"
+      ],
+      "related_faq_ids": [
+        "ADD-RUR-004",
+        "ADD-PRO-005"
+      ],
+      "required_profile_question_ids": [
+        "PRF-014",
+        "PRF-015"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "land_use.diversion"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-010",
+      "intent": "single_window",
+      "canonical_question": "What is the INVEST portal?",
+      "variations_en": [
+        "invest mp portal kya hai",
+        "single window clearance mp",
+        "intention to invest kya hota hai",
+        "one portal for all approvals?",
+        "mp me online approval kaise milta hai"
+      ],
+      "likely_follow_ups": [
+        "Can I get everything there?"
+      ],
+      "related_faq_ids": [
+        "ADD-MIS-008"
+      ],
+      "required_profile_question_ids": [
+        "PRF-012"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "single_window.scope"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-011",
+      "intent": "three_year_exemption",
+      "canonical_question": "I heard about 3-year exemption. Is it true?",
+      "variations_en": [
+        "3 saal ki chhoot",
+        "exemption from approvals in industrial area",
+        "acknowledgement certificate kya hai",
+        "can i start without licences for 3 years",
+        "udyog saralikaran adhiniyam"
+      ],
+      "likely_follow_ups": [
+        "Is my unit in a notified area?"
+      ],
+      "related_faq_ids": [
+        "ADD-MIS-009",
+        "ADD-EXC-003",
+        "ADD-UNR-006"
+      ],
+      "required_profile_question_ids": [
+        "PRF-012",
+        "PRF-016"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "mp_eodb_act_2023"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-012",
+      "intent": "running_without",
+      "canonical_question": "I'm already running without registration.",
+      "variations_en": [
+        "bina licence chal raha hai",
+        "operating without fssai",
+        "late registration penalty",
+        "kya jurmana lagega",
+        "mujhe notice aaya hai"
+      ],
+      "likely_follow_ups": [
+        "Did you receive a notice?"
+      ],
+      "related_faq_ids": [
+        "ADD-UNR-001",
+        "ADD-UNR-002",
+        "ADD-UNR-005"
+      ],
+      "required_profile_question_ids": [
+        "PRF-005",
+        "PRF-006"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "unregistered"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-013",
+      "intent": "relocation",
+      "canonical_question": "I'm shifting my unit.",
+      "variations_en": [
+        "dusri jagah shift kar raha hoon",
+        "address change fssai",
+        "relocate factory licence",
+        "new premises ke liye naya licence?",
+        "moving my kitchen unit"
+      ],
+      "likely_follow_ups": [
+        "Same district or different?"
+      ],
+      "related_faq_ids": [
+        "ADD-CHG-001"
+      ],
+      "required_profile_question_ids": [
+        "PRF-037"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "changes.relocation"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-014",
+      "intent": "expansion",
+      "canonical_question": "I'm expanding.",
+      "variations_en": [
+        "capacity badhana hai",
+        "new machine lagani hai",
+        "expansion consent",
+        "add new line",
+        "adding another shed"
+      ],
+      "likely_follow_ups": [
+        "Will workers cross 20?"
+      ],
+      "related_faq_ids": [
+        "ADD-CHG-002",
+        "ADD-CHG-007"
+      ],
+      "required_profile_question_ids": [
+        "PRF-037",
+        "PRF-018"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "changes.expansion"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-015",
+      "intent": "ownership",
+      "canonical_question": "Changing from proprietorship to company.",
+      "variations_en": [
+        "firm ko company banana",
+        "partner badal raha hai",
+        "ownership transfer licence",
+        "sell my unit to someone",
+        "hissedari badli"
+      ],
+      "likely_follow_ups": [
+        "Are you selling or converting?"
+      ],
+      "related_faq_ids": [
+        "ADD-CHG-003",
+        "ADD-CHG-008"
+      ],
+      "required_profile_question_ids": [
+        "PRF-004",
+        "PRF-037"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "changes.ownership"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-016",
+      "intent": "closure",
+      "canonical_question": "I want to close my business.",
+      "variations_en": [
+        "band karna hai",
+        "how to cancel licence",
+        "surrender fssai",
+        "close shop registration",
+        "unit band karne ki process"
+      ],
+      "likely_follow_ups": [
+        "Temporary or permanent?"
+      ],
+      "related_faq_ids": [
+        "ADD-CHG-005",
+        "ADD-CHG-006"
+      ],
+      "required_profile_question_ids": [
+        "PRF-037"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "changes.closure"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-017",
+      "intent": "rejection",
+      "canonical_question": "My application got rejected.",
+      "variations_en": [
+        "application reject ho gaya",
+        "rejected fssai",
+        "why rejected",
+        "appeal kaise kare",
+        "dobara apply kar sakta hoon?"
+      ],
+      "likely_follow_ups": [
+        "Which authority and what reason?"
+      ],
+      "related_faq_ids": [
+        "ADD-REJ-001",
+        "ADD-REJ-004",
+        "ADD-REJ-005"
+      ],
+      "required_profile_question_ids": [
+        "PRF-036"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "rejection.reapply"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-018",
+      "intent": "delay",
+      "canonical_question": "It's been pending for long.",
+      "variations_en": [
+        "file atki hai",
+        "approval me der",
+        "kitne din lagte hai",
+        "complaint kaha kare",
+        "deemed approval hota hai kya"
+      ],
+      "likely_follow_ups": [
+        "Which service?",
+        "How many days?"
+      ],
+      "related_faq_ids": [
+        "ADD-REJ-002",
+        "ADD-REJ-003",
+        "ADD-REJ-006"
+      ],
+      "required_profile_question_ids": [
+        "PRF-036"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "delay.deemed_approval"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-019",
+      "intent": "bribe",
+      "canonical_question": "Officer is asking for money.",
+      "variations_en": [
+        "rishwat maang raha hai",
+        "paise maange",
+        "bribe complaint",
+        "corruption report",
+        "sarkari afsar paise"
+      ],
+      "likely_follow_ups": [
+        "Do you have proof?"
+      ],
+      "related_faq_ids": [
+        "ADD-REJ-007"
+      ],
+      "required_profile_question_ids": [],
+      "related_existing": {
+        "topic_keys": [
+          "corruption.reporting"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-020",
+      "intent": "multi_activity",
+      "canonical_question": "I do more than one thing.",
+      "variations_en": [
+        "banata bhi hoon bechta bhi hoon",
+        "two units",
+        "one licence for both",
+        "multiple locations licence",
+        "manufacturing and shop together"
+      ],
+      "likely_follow_ups": [
+        "Same place or different?"
+      ],
+      "related_faq_ids": [
+        "ADD-MUL-001",
+        "ADD-MUL-002",
+        "ADD-MUL-005"
+      ],
+      "required_profile_question_ids": [
+        "PRF-033",
+        "PRF-034"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "multi_activity"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-021",
+      "intent": "export",
+      "canonical_question": "I want to export.",
+      "variations_en": [
+        "export license",
+        "bahar bhejna hai",
+        "export oriented unit",
+        "IEC kya hai",
+        "exporting spices"
+      ],
+      "likely_follow_ups": [
+        "Which product and country?"
+      ],
+      "related_faq_ids": [
+        "ADD-MUL-003",
+        "ADD-PRO-008"
+      ],
+      "required_profile_question_ids": [
+        "PRF-031"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "export"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-022",
+      "intent": "online_sale",
+      "canonical_question": "I'll sell online.",
+      "variations_en": [
+        "amazon par bechna",
+        "instagram se bechna",
+        "ecommerce fssai",
+        "online food selling",
+        "whatsapp se order"
+      ],
+      "likely_follow_ups": [
+        "Which platform?"
+      ],
+      "related_faq_ids": [
+        "ADD-MUL-007"
+      ],
+      "required_profile_question_ids": [
+        "PRF-039"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "ecommerce"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-023",
+      "intent": "contract_manufacturing",
+      "canonical_question": "I will make for another brand.",
+      "variations_en": [
+        "job work",
+        "private label",
+        "third party manufacturing",
+        "dusre brand ke liye banana",
+        "co-packing"
+      ],
+      "likely_follow_ups": [
+        "Who prints the label?"
+      ],
+      "related_faq_ids": [
+        "ADD-MUL-006"
+      ],
+      "required_profile_question_ids": [
+        "PRF-030"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "contract_manufacturing"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-024",
+      "intent": "udyam",
+      "canonical_question": "Is Udyam enough?",
+      "variations_en": [
+        "udyam kya hai",
+        "udyam se licence",
+        "udyam registration needed",
+        "MSME certificate",
+        "udyog aadhaar"
+      ],
+      "likely_follow_ups": [
+        "Do you have food products?"
+      ],
+      "related_faq_ids": [
+        "ADD-MIS-001"
+      ],
+      "required_profile_question_ids": [
+        "PRF-044"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "udyam.misconception"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-025",
+      "intent": "gst",
+      "canonical_question": "Do I need GST?",
+      "variations_en": [
+        "gst number zaroori",
+        "gst vs fssai",
+        "gst limit",
+        "tax registration",
+        "gst lena padega kya"
+      ],
+      "likely_follow_ups": [
+        "Are you selling goods?"
+      ],
+      "related_faq_ids": [
+        "ADD-MIS-004",
+        "ADD-PRO-003"
+      ],
+      "required_profile_question_ids": [
+        "PRF-043"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "pro.tax"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-026",
+      "intent": "subsidy",
+      "canonical_question": "What subsidy can I get?",
+      "variations_en": [
+        "sabsidy",
+        "mp incentive",
+        "scheme for food processing",
+        "loan subsidy",
+        "mahila udyami yojana"
+      ],
+      "likely_follow_ups": [
+        "Which sector and district?"
+      ],
+      "related_faq_ids": [
+        "ADD-PRO-006"
+      ],
+      "required_profile_question_ids": [
+        "PRF-040",
+        "PRF-010"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "pro.incentives"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-027",
+      "intent": "district_help",
+      "canonical_question": "Who do I meet in my district?",
+      "variations_en": [
+        "jila udyog kendra",
+        "dtic kaha hai",
+        "food safety officer contact",
+        "kisse milna hai",
+        "district office list"
+      ],
+      "likely_follow_ups": [
+        "Which district?"
+      ],
+      "related_faq_ids": [
+        "ADD-DIS-001",
+        "ADD-DIS-003"
+      ],
+      "required_profile_question_ids": [
+        "PRF-011"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "district.authorities"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-028",
+      "intent": "outdated_info",
+      "canonical_question": "The website says something different.",
+      "variations_en": [
+        "internet pe alag likha hai",
+        "chatgpt ne kuch aur bataya",
+        "friend ne purana rule bataya",
+        "website down hai",
+        "officer ne kuch aur kaha"
+      ],
+      "likely_follow_ups": [
+        "Which source and when?"
+      ],
+      "related_faq_ids": [
+        "ADD-CNF-001",
+        "ADD-CNF-006",
+        "ADD-CNF-007"
+      ],
+      "required_profile_question_ids": [],
+      "related_existing": {
+        "topic_keys": [
+          "official_conflict"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-029",
+      "intent": "fire",
+      "canonical_question": "Do I need fire permission?",
+      "variations_en": [
+        "fire noc",
+        "agni suraksha",
+        "fire plan approval",
+        "fire extinguisher kaafi hai?",
+        "fire department permission"
+      ],
+      "likely_follow_ups": [
+        "How big is the building?"
+      ],
+      "related_faq_ids": [
+        "ADD-PRO-009",
+        "ADD-EXC-003"
+      ],
+      "required_profile_question_ids": [
+        "PRF-017",
+        "PRF-047"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "pro.fire_structural"
+        ],
+        "record_ids": []
+      }
+    },
+    {
+      "id": "INT-030",
+      "intent": "labour_basic",
+      "canonical_question": "Which labour registrations apply?",
+      "variations_en": [
+        "pf esi lena padega",
+        "mazdoor registration",
+        "contract labour licence",
+        "kitne workers par pf",
+        "labour law small unit"
+      ],
+      "likely_follow_ups": [
+        "How many workers and contractors?"
+      ],
+      "related_faq_ids": [
+        "ADD-MIS-012",
+        "ADD-PRO-007",
+        "ADD-EXC-009"
+      ],
+      "required_profile_question_ids": [
+        "PRF-018",
+        "PRF-020"
+      ],
+      "related_existing": {
+        "topic_keys": [
+          "labour.small_units"
+        ],
+        "record_ids": []
+      }
+    }
+  ]
+}
