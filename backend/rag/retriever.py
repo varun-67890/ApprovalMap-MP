@@ -54,6 +54,7 @@ def get_qdrant_client() -> QdrantClient:
         url=QDRANT_URL,
         api_key=QDRANT_API_KEY,
         timeout=60,
+        check_compatibility=False,
     )
 
 
@@ -101,7 +102,6 @@ def _document_id(document: Document) -> str:
         stable.encode("utf-8")
     ).hexdigest()
 
-    # Qdrant point IDs must be UUIDs or unsigned integers.
     return str(uuid.UUID(hex=digest[:32]))
 
 
